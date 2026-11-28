@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T12:49:56.101434+00:00",
+  "collected_at": "2026-11-28T18:39:23.050435+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4219,7 +4219,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Syracuse Orange",
       "away_team": "Notre Dame Fighting Irish",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4228,7 +4228,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Miami Hurricanes",
       "away_team": "Boston College Eagles",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4237,7 +4237,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Kentucky Wildcats",
       "away_team": "Louisville Cardinals",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4246,7 +4246,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Ohio State Buckeyes",
       "away_team": "Michigan Wolverines",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4255,7 +4255,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "North Carolina Tar Heels",
       "away_team": "NC State Wolfpack",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4264,7 +4264,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Wyoming Cowboys",
       "away_team": "UConn Huskies",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4273,7 +4273,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Charlotte 49ers",
       "away_team": "Navy Midshipmen",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4282,7 +4282,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Ball State Cardinals",
       "away_team": "Central Michigan Chippewas",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4291,7 +4291,7 @@
       "date": "2026-11-28T17:00Z",
       "home_team": "Georgia Southern Eagles",
       "away_team": "Louisiana Tech Bulldogs",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4300,7 +4300,7 @@
       "date": "2026-11-28T17:30Z",
       "home_team": "Northwestern Wildcats",
       "away_team": "Illinois Fighting Illini",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4309,7 +4309,7 @@
       "date": "2026-11-28T17:45Z",
       "home_team": "Arkansas Razorbacks",
       "away_team": "LSU Tigers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4318,7 +4318,7 @@
       "date": "2026-11-28T18:00Z",
       "home_team": "East Carolina Pirates",
       "away_team": "Florida Atlantic Owls",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4327,7 +4327,7 @@
       "date": "2026-11-28T18:00Z",
       "home_team": "Western Kentucky Hilltoppers",
       "away_team": "Kennesaw State Owls",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4336,7 +4336,7 @@
       "date": "2026-11-28T18:00Z",
       "home_team": "UL Monroe Warhawks",
       "away_team": "Marshall Thundering Herd",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -4345,7 +4345,7 @@
       "date": "2026-11-28T18:00Z",
       "home_team": "Old Dominion Monarchs",
       "away_team": "Southern Miss Golden Eagles",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
@@ -5243,7 +5243,7 @@
       "sport": "CFB",
       "game_id": "401874049",
       "date": "2026-12-05T02:00Z",
-      "home_team": "TBD",
+      "home_team": "New Mexico Lobos",
       "away_team": "TBD",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261204&limit=500&groups=80"
@@ -5280,7 +5280,7 @@
       "game_id": "401869545",
       "date": "2026-12-05T21:00Z",
       "home_team": "Georgia Bulldogs",
-      "away_team": "TBD",
+      "away_team": "Texas Longhorns",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261205&limit=500&groups=80"
     },
@@ -5297,7 +5297,7 @@
       "sport": "CFB",
       "game_id": "401869532",
       "date": "2026-12-06T01:00Z",
-      "home_team": "TBD",
+      "home_team": "UTSA Roadrunners",
       "away_team": "TBD",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261205&limit=500&groups=80"

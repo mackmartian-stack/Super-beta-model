@@ -1,17 +1,6 @@
 {
   "games": [
     {
-      "sport": "CFB",
-      "game_id": "401862837",
-      "date": "2026-11-28T18:00Z",
-      "home_team": "East Carolina Pirates",
-      "away_team": "Florida Atlantic Owls",
-      "home_rating": 97.7,
-      "away_rating": 114.614,
-      "home_advantage_points": 2.5,
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401910046",
       "date": "2026-11-28T22:00Z",
@@ -12184,7 +12173,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-11-28T12:49:56.101434+00:00",
+  "generated_at": "2026-11-28T18:39:23.050435+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",

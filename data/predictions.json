@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-11-28T18:28:52.614192+00:00",
+  "generated_at": "2026-11-28T18:40:27.571013+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -18,19 +18,6 @@
       "projected_home_margin": 16.86,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401862837",
-      "date": "2026-11-28T18:00Z",
-      "home_team": "East Carolina Pirates",
-      "away_team": "Florida Atlantic Owls",
-      "predicted_winner": "Florida Atlantic Owls",
-      "home_win_probability": 0.1416,
-      "away_win_probability": 0.8584,
-      "projected_home_margin": -14.41,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -159,6 +146,19 @@
       "home_win_probability": 0.7773,
       "away_win_probability": 0.2227,
       "projected_home_margin": 10.0,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910088",
+      "date": "2026-12-03T01:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Toronto Raptors",
+      "predicted_winner": "San Antonio Spurs",
+      "home_win_probability": 0.7723,
+      "away_win_probability": 0.2277,
+      "projected_home_margin": 9.77,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202&limit=500"
     }
