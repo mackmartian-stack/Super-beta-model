@@ -2039,7 +2039,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-22T00:46:33.928183+00:00",
-      "result": null
+      "result": {
+        "home_score": 31.0,
+        "away_score": 17.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-11-29T00:48:55.301663+00:00"
+      }
     },
     "NBA:401909336": {
       "forecast": {
@@ -2079,7 +2085,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 63.0,
+        "away_score": 0.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-11-29T00:48:55.301677+00:00"
+      }
     },
     "CFB:401862838": {
       "forecast": {
@@ -2136,7 +2148,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 31.0,
+        "away_score": 7.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-11-29T00:48:55.301680+00:00"
+      }
     },
     "CFB:401864547": {
       "forecast": {
@@ -2216,7 +2234,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 45.0,
+        "away_score": 11.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-11-29T00:48:55.301657+00:00"
+      }
     },
     "CFB:401856765": {
       "forecast": {
@@ -2267,7 +2291,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 17.0,
+        "away_score": 52.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-11-29T00:48:55.301648+00:00"
+      }
     },
     "CFB:401871063": {
       "forecast": {
@@ -2284,7 +2314,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 29.0,
+        "away_score": 52.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-11-29T00:48:55.301674+00:00"
+      }
     },
     "NFL:401873090": {
       "forecast": {
@@ -2773,7 +2809,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-28T00:57:24.595907+00:00",
-      "result": null
+      "result": {
+        "home_score": 16.0,
+        "away_score": 42.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-11-29T00:48:55.301669+00:00"
+      }
     },
     "NBA:401910089": {
       "forecast": {
