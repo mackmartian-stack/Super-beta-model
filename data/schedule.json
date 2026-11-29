@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T12:49:49.065749+00:00",
+  "collected_at": "2026-11-29T18:40:56.026597+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4300,7 +4300,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Cincinnati Bengals",
       "away_team": "New Orleans Saints",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4309,7 +4309,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Indianapolis Colts",
       "away_team": "New York Giants",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_END_PERIOD",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4318,7 +4318,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Miami Dolphins",
       "away_team": "New York Jets",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4327,7 +4327,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Minnesota Vikings",
       "away_team": "Atlanta Falcons",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4336,7 +4336,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Jacksonville Jaguars",
       "away_team": "Tennessee Titans",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4345,7 +4345,7 @@
       "date": "2026-11-29T18:00Z",
       "home_team": "Houston Texans",
       "away_team": "Baltimore Ravens",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -4756,7 +4756,7 @@
     {
       "sport": "CFB",
       "game_id": "401869535",
-      "date": "2026-12-05T00:00Z",
+      "date": "2026-12-04T23:00Z",
       "home_team": "Liberty Flames",
       "away_team": "Jacksonville State Gamecocks",
       "status": "STATUS_SCHEDULED",
@@ -4803,7 +4803,7 @@
       "game_id": "401874049",
       "date": "2026-12-05T02:00Z",
       "home_team": "New Mexico Lobos",
-      "away_team": "TBD",
+      "away_team": "North Dakota State Bison",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261204&limit=500&groups=80"
     },
