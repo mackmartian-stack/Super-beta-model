@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:56:05.301575+00:00",
+  "generated_at": "2026-11-29T12:49:49.065749+00:00",
   "ratings": {
     "NFL": {
       "Buffalo Bills": {
@@ -595,13 +595,13 @@
         "avg_allowed": 19.5
       },
       "Sacramento State Hornets": {
-        "rating": 115.395,
-        "games": 1,
-        "avg_scored": 31.0,
-        "avg_allowed": 10.0
+        "rating": 103.902,
+        "games": 2,
+        "avg_scored": 22.0,
+        "avg_allowed": 13.0
       },
       "Kent State Golden Flashes": {
-        "rating": 93.139,
+        "rating": 92.337,
         "games": 2,
         "avg_scored": 11.0,
         "avg_allowed": 24.0
@@ -709,7 +709,7 @@
         "avg_allowed": 41.5
       },
       "Eastern Michigan Eagles": {
-        "rating": 102.595,
+        "rating": 102.448,
         "games": 1,
         "avg_scored": 17.0,
         "avg_allowed": 12.0
@@ -1175,6 +1175,12 @@
         "games": 1,
         "avg_scored": 38.0,
         "avg_allowed": 10.0
+      },
+      "Hawai'i Rainbow Warriors": {
+        "rating": 103.194,
+        "games": 1,
+        "avg_scored": 16.0,
+        "avg_allowed": 13.0
       }
     }
   },

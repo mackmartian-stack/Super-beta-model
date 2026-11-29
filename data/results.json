@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:56:05.301575+00:00",
+  "generated_at": "2026-11-29T12:49:49.065749+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5234,6 +5234,17 @@
       "away_team": "Oregon State Beavers",
       "home_score": 10.0,
       "away_score": 38.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401864547",
+      "date": "2026-11-29T04:00Z",
+      "home_team": "Hawai'i Rainbow Warriors",
+      "away_team": "Sacramento State Hornets",
+      "home_score": 16.0,
+      "away_score": 13.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     }

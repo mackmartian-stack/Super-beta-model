@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T06:56:05.301575+00:00",
+  "collected_at": "2026-11-29T12:49:49.065749+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4291,7 +4291,7 @@
       "date": "2026-11-29T04:00Z",
       "home_team": "Hawai'i Rainbow Warriors",
       "away_team": "Sacramento State Hornets",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
     },
     {

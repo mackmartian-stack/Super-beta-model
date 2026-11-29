@@ -2177,7 +2177,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=500&groups=80"
       },
       "first_recorded_at": "2026-11-23T00:50:41.755386+00:00",
-      "result": null
+      "result": {
+        "home_score": 16.0,
+        "away_score": 13.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-11-29T12:50:40.453069+00:00"
+      }
     },
     "CFB:401856762": {
       "forecast": {
