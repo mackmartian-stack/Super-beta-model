@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T00:54:26.260689+00:00",
+  "collected_at": "2026-11-30T07:19:26.031675+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -8224,7 +8224,7 @@
       "date": "2026-11-29T23:00Z",
       "home_team": "Detroit Pistons",
       "away_team": "Orlando Magic",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8233,7 +8233,7 @@
       "date": "2026-11-29T23:00Z",
       "home_team": "New York Knicks",
       "away_team": "Atlanta Hawks",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8242,7 +8242,7 @@
       "date": "2026-11-29T23:00Z",
       "home_team": "Toronto Raptors",
       "away_team": "Denver Nuggets",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8251,7 +8251,7 @@
       "date": "2026-11-29T23:00Z",
       "home_team": "Portland Trail Blazers",
       "away_team": "New Orleans Pelicans",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8260,7 +8260,7 @@
       "date": "2026-11-30T01:20Z",
       "home_team": "Cleveland Browns",
       "away_team": "Las Vegas Raiders",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8269,7 +8269,7 @@
       "date": "2026-11-30T01:30Z",
       "home_team": "Golden State Warriors",
       "away_team": "LA Clippers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
@@ -8278,7 +8278,7 @@
       "date": "2026-11-30T02:00Z",
       "home_team": "Sacramento Kings",
       "away_team": "Minnesota Timberwolves",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=500"
     },
     {
