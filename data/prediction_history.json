@@ -2499,7 +2499,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=500"
       },
       "first_recorded_at": "2026-11-24T07:00:57.810310+00:00",
-      "result": null
+      "result": {
+        "home_score": 132.0,
+        "away_score": 125.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-01T08:16:20.481671+00:00"
+      }
     },
     "NFL:401873092": {
       "forecast": {
@@ -2608,7 +2614,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=500"
       },
       "first_recorded_at": "2026-11-25T00:57:23.898458+00:00",
-      "result": null
+      "result": {
+        "home_score": 101.0,
+        "away_score": 109.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-01T08:16:20.481662+00:00"
+      }
     },
     "NBA:401909332": {
       "forecast": {
@@ -3171,6 +3183,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
+      "result": null
+    },
+    "NFL:401873102": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873102",
+        "date": "2026-12-06T18:00Z",
+        "home_team": "Tennessee Titans",
+        "away_team": "Washington Commanders",
+        "predicted_winner": "Washington Commanders",
+        "home_win_probability": 0.228,
+        "away_win_probability": 0.772,
+        "projected_home_margin": -9.76,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+      },
+      "first_recorded_at": "2026-12-01T08:16:20.435238+00:00",
       "result": null
     }
   },
