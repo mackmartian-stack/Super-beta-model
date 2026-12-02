@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-02T01:42:39.816994+00:00",
+  "collected_at": "2026-12-02T08:09:47.826871+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -4165,7 +4165,7 @@
       "date": "2026-12-02T00:00Z",
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4174,7 +4174,7 @@
       "date": "2026-12-02T00:00Z",
       "home_team": "Philadelphia 76ers",
       "away_team": "Memphis Grizzlies",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4183,7 +4183,7 @@
       "date": "2026-12-02T00:30Z",
       "home_team": "Miami Heat",
       "away_team": "Atlanta Hawks",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4192,7 +4192,7 @@
       "date": "2026-12-02T01:00Z",
       "home_team": "Chicago Bulls",
       "away_team": "New York Knicks",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4201,7 +4201,7 @@
       "date": "2026-12-02T01:30Z",
       "home_team": "Houston Rockets",
       "away_team": "Toronto Raptors",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4210,7 +4210,7 @@
       "date": "2026-12-02T02:00Z",
       "home_team": "Phoenix Suns",
       "away_team": "LA Clippers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4219,7 +4219,7 @@
       "date": "2026-12-02T03:00Z",
       "home_team": "Golden State Warriors",
       "away_team": "Utah Jazz",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {
@@ -4228,7 +4228,7 @@
       "date": "2026-12-02T04:00Z",
       "home_team": "Portland Trail Blazers",
       "away_team": "Minnesota Timberwolves",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
     },
     {

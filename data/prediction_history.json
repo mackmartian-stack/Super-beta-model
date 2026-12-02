@@ -2729,7 +2729,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
       },
       "first_recorded_at": "2026-11-25T07:05:31.975802+00:00",
-      "result": null
+      "result": {
+        "home_score": 94.0,
+        "away_score": 104.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-02T08:10:59.105942+00:00"
+      }
     },
     "NBA:401910072": {
       "forecast": {
@@ -2746,7 +2752,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=500"
       },
       "first_recorded_at": "2026-11-25T07:05:31.975802+00:00",
-      "result": null
+      "result": {
+        "home_score": 119.0,
+        "away_score": 114.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-02T08:10:59.105936+00:00"
+      }
     },
     "NBA:401910055": {
       "forecast": {
@@ -3217,6 +3229,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204&limit=500"
       },
       "first_recorded_at": "2026-12-02T01:43:54.216895+00:00",
+      "result": null
+    },
+    "NBA:401910087": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910087",
+        "date": "2026-12-04T01:00Z",
+        "home_team": "Chicago Bulls",
+        "away_team": "Cleveland Cavaliers",
+        "predicted_winner": "Chicago Bulls",
+        "home_win_probability": 0.7666,
+        "away_win_probability": 0.2334,
+        "projected_home_margin": 9.51,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203&limit=500"
+      },
+      "first_recorded_at": "2026-12-02T08:10:59.074552+00:00",
       "result": null
     }
   },
