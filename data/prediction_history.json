@@ -3247,6 +3247,40 @@
       },
       "first_recorded_at": "2026-12-02T08:10:59.074552+00:00",
       "result": null
+    },
+    "NBA:401937104": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401937104",
+        "date": "2026-12-08T00:30Z",
+        "home_team": "Toronto Raptors",
+        "away_team": "Charlotte Hornets",
+        "predicted_winner": "Toronto Raptors",
+        "home_win_probability": 0.6898,
+        "away_win_probability": 0.3102,
+        "projected_home_margin": 6.39,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207&limit=500"
+      },
+      "first_recorded_at": "2026-12-03T02:01:35.263524+00:00",
+      "result": null
+    },
+    "NBA:401909451": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401909451",
+        "date": "2026-12-05T02:30Z",
+        "home_team": "Dallas Mavericks",
+        "away_team": "San Antonio Spurs",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.3276,
+        "away_win_probability": 0.6724,
+        "projected_home_margin": -5.75,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204&limit=500"
+      },
+      "first_recorded_at": "2026-12-03T02:01:35.263524+00:00",
+      "result": null
     }
   },
   "players": {},
