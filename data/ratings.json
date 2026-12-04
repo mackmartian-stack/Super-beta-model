@@ -1,42 +1,18 @@
 {
-  "generated_at": "2026-12-03T08:14:25.145723+00:00",
+  "generated_at": "2026-12-04T07:33:08.743598+00:00",
   "ratings": {
     "NFL": {
-      "Detroit Lions": {
-        "rating": 97.344,
-        "games": 1,
-        "avg_scored": 35.0,
-        "avg_allowed": 39.0
+      "Los Angeles Rams": {
+        "rating": 99.779,
+        "games": 2,
+        "avg_scored": 18.0,
+        "avg_allowed": 15.0
       },
-      "Chicago Bears": {
-        "rating": 102.656,
-        "games": 1,
-        "avg_scored": 39.0,
-        "avg_allowed": 35.0
-      },
-      "Dallas Cowboys": {
-        "rating": 99.336,
-        "games": 1,
-        "avg_scored": 38.0,
-        "avg_allowed": 39.0
-      },
-      "Philadelphia Eagles": {
-        "rating": 100.664,
-        "games": 1,
-        "avg_scored": 39.0,
-        "avg_allowed": 38.0
-      },
-      "Buffalo Bills": {
-        "rating": 101.992,
+      "Green Bay Packers": {
+        "rating": 89.555,
         "games": 1,
         "avg_scored": 13.0,
-        "avg_allowed": 10.0
-      },
-      "Kansas City Chiefs": {
-        "rating": 98.008,
-        "games": 1,
-        "avg_scored": 10.0,
-        "avg_allowed": 13.0
+        "avg_allowed": 26.0
       },
       "Pittsburgh Steelers": {
         "rating": 114.608,
@@ -181,65 +157,71 @@
         "games": 1,
         "avg_scored": 38.0,
         "avg_allowed": 20.0
+      },
+      "Kansas City Chiefs": {
+        "rating": 105.555,
+        "games": 1,
+        "avg_scored": 17.0,
+        "avg_allowed": 10.0
       }
     },
     "NBA": {
       "Toronto Raptors": {
-        "rating": 100.123,
+        "rating": 100.136,
         "games": 26,
         "avg_scored": 108.08,
         "avg_allowed": 110.58
       },
       "Miami Heat": {
-        "rating": 104.863,
-        "games": 25,
-        "avg_scored": 119.0,
-        "avg_allowed": 113.58
+        "rating": 104.609,
+        "games": 26,
+        "avg_scored": 121.08,
+        "avg_allowed": 113.67
       },
       "Denver Nuggets": {
-        "rating": 96.143,
+        "rating": 96.094,
         "games": 25,
         "avg_scored": 113.42,
         "avg_allowed": 116.58
       },
       "Utah Jazz": {
-        "rating": 98.685,
-        "games": 26,
+        "rating": 97.975,
+        "games": 27,
         "avg_scored": 110.0,
-        "avg_allowed": 112.33
+        "avg_allowed": 112.58
       },
       "LA Clippers": {
-        "rating": 96.167,
+        "rating": 96.159,
         "games": 24,
         "avg_scored": 107.42,
         "avg_allowed": 114.58
       },
       "Golden State Warriors": {
-        "rating": 94.073,
+        "rating": 94.058,
         "games": 27,
         "avg_scored": 105.75,
         "avg_allowed": 110.92
       },
       "Atlanta Hawks": {
-        "rating": 103.137,
+        "rating": 103.114,
         "games": 26,
         "avg_scored": 115.0,
         "avg_allowed": 111.67
       },
       "Memphis Grizzlies": {
-        "rating": 102.225,
+        "rating": 102.252,
         "games": 27,
         "avg_scored": 114.92,
         "avg_allowed": 107.0
       },
       "Detroit Pistons": {
-        "rating": 104.549,
+        "rating": 104.555,
         "games": 25,
         "avg_scored": 111.33,
         "avg_allowed": 106.83
       },
       "Phoenix Suns": {
-        "rating": 100.607,
+        "rating": 100.577,
         "games": 26,
         "avg_scored": 113.67,
         "avg_allowed": 109.58
@@ -251,7 +233,7 @@
         "avg_allowed": 114.75
       },
       "New York Knicks": {
-        "rating": 98.173,
+        "rating": 98.165,
         "games": 27,
         "avg_scored": 108.33,
         "avg_allowed": 109.25
@@ -263,7 +245,7 @@
         "avg_allowed": 116.92
       },
       "Minnesota Timberwolves": {
-        "rating": 105.696,
+        "rating": 105.697,
         "games": 29,
         "avg_scored": 114.25,
         "avg_allowed": 105.92
@@ -275,234 +257,198 @@
         "avg_allowed": 116.08
       },
       "Los Angeles Lakers": {
-        "rating": 102.573,
+        "rating": 102.547,
         "games": 27,
         "avg_scored": 113.5,
         "avg_allowed": 109.42
       },
       "Charlotte Hornets": {
-        "rating": 97.216,
+        "rating": 97.215,
         "games": 24,
         "avg_scored": 105.5,
         "avg_allowed": 111.5
       },
       "Brooklyn Nets": {
-        "rating": 94.335,
+        "rating": 94.312,
         "games": 25,
         "avg_scored": 112.25,
         "avg_allowed": 121.17
       },
       "Oklahoma City Thunder": {
-        "rating": 97.654,
+        "rating": 97.651,
         "games": 27,
         "avg_scored": 113.0,
         "avg_allowed": 116.17
       },
       "New Orleans Pelicans": {
-        "rating": 96.437,
+        "rating": 96.44,
         "games": 27,
         "avg_scored": 111.17,
         "avg_allowed": 119.33
       },
       "Indiana Pacers": {
-        "rating": 99.175,
+        "rating": 99.219,
         "games": 26,
         "avg_scored": 113.75,
         "avg_allowed": 115.5
       },
       "Orlando Magic": {
-        "rating": 101.981,
+        "rating": 102.02,
         "games": 24,
         "avg_scored": 109.17,
         "avg_allowed": 106.5
       },
       "Chicago Bulls": {
-        "rating": 102.901,
-        "games": 25,
-        "avg_scored": 119.42,
-        "avg_allowed": 116.08
+        "rating": 101.045,
+        "games": 26,
+        "avg_scored": 118.0,
+        "avg_allowed": 115.17
       },
       "Portland Trail Blazers": {
-        "rating": 104.427,
-        "games": 25,
-        "avg_scored": 113.33,
-        "avg_allowed": 106.58
+        "rating": 104.643,
+        "games": 26,
+        "avg_scored": 112.92,
+        "avg_allowed": 107.08
       },
       "Cleveland Cavaliers": {
-        "rating": 95.385,
-        "games": 24,
-        "avg_scored": 115.25,
-        "avg_allowed": 119.92
+        "rating": 97.387,
+        "games": 25,
+        "avg_scored": 116.83,
+        "avg_allowed": 119.5
       },
       "Boston Celtics": {
-        "rating": 102.786,
+        "rating": 102.804,
         "games": 26,
         "avg_scored": 107.75,
         "avg_allowed": 101.83
       },
       "Washington Wizards": {
-        "rating": 93.36,
-        "games": 25,
-        "avg_scored": 107.75,
-        "avg_allowed": 119.0
+        "rating": 94.305,
+        "games": 26,
+        "avg_scored": 111.58,
+        "avg_allowed": 119.92
       },
       "San Antonio Spurs": {
-        "rating": 106.305,
+        "rating": 106.3,
         "games": 28,
         "avg_scored": 116.0,
         "avg_allowed": 106.58
       },
       "Dallas Mavericks": {
-        "rating": 97.534,
+        "rating": 97.54,
         "games": 25,
         "avg_scored": 111.0,
         "avg_allowed": 112.75
       },
       "Houston Rockets": {
-        "rating": 108.052,
+        "rating": 108.051,
         "games": 25,
         "avg_scored": 120.17,
         "avg_allowed": 110.83
       },
       "London Lions": {
-        "rating": 58.485,
+        "rating": 58.528,
         "games": 1,
         "avg_scored": 66.0,
         "avg_allowed": 119.0
       }
     },
     "CFB": {
-      "Troy Trojans": {
-        "rating": 99.754,
-        "games": 2,
-        "avg_scored": 31.0,
+      "Kennesaw State Owls": {
+        "rating": 104.662,
+        "games": 4,
+        "avg_scored": 31.5,
         "avg_allowed": 27.5
       },
-      "Southern Miss Golden Eagles": {
-        "rating": 101.657,
-        "games": 2,
-        "avg_scored": 30.5,
-        "avg_allowed": 32.5
-      },
-      "Middle Tennessee Blue Raiders": {
-        "rating": 106.09,
-        "games": 3,
-        "avg_scored": 36.0,
-        "avg_allowed": 29.33
-      },
-      "Delaware Blue Hens": {
-        "rating": 102.591,
-        "games": 4,
-        "avg_scored": 35.0,
-        "avg_allowed": 30.0
-      },
       "Jacksonville State Gamecocks": {
-        "rating": 108.824,
-        "games": 2,
-        "avg_scored": 27.5,
-        "avg_allowed": 19.0
+        "rating": 110.691,
+        "games": 3,
+        "avg_scored": 26.33,
+        "avg_allowed": 13.33
       },
       "Florida International Panthers": {
-        "rating": 103.108,
-        "games": 3,
+        "rating": 109.747,
+        "games": 2,
         "avg_scored": 25.0,
-        "avg_allowed": 23.0
+        "avg_allowed": 9.5
+      },
+      "New Mexico State Aggies": {
+        "rating": 89.911,
+        "games": 4,
+        "avg_scored": 17.0,
+        "avg_allowed": 29.75
       },
       "Missouri State Bears": {
-        "rating": 94.359,
-        "games": 3,
-        "avg_scored": 30.33,
-        "avg_allowed": 38.67
-      },
-      "Marshall Thundering Herd": {
-        "rating": 106.4,
+        "rating": 91.083,
         "games": 2,
-        "avg_scored": 23.5,
-        "avg_allowed": 15.0
-      },
-      "South Alabama Jaguars": {
-        "rating": 101.593,
-        "games": 2,
-        "avg_scored": 16.5,
-        "avg_allowed": 16.5
-      },
-      "Western Kentucky Hilltoppers": {
-        "rating": 94.598,
-        "games": 2,
-        "avg_scored": 26.0,
-        "avg_allowed": 35.0
+        "avg_scored": 26.5,
+        "avg_allowed": 36.5
       },
       "Sam Houston Bearkats": {
-        "rating": 88.032,
-        "games": 2,
-        "avg_scored": 9.5,
-        "avg_allowed": 26.0
-      },
-      "Akron Zips": {
-        "rating": 88.929,
+        "rating": 92.218,
         "games": 3,
         "avg_scored": 14.33,
-        "avg_allowed": 29.0
+        "avg_allowed": 24.67
       },
-      "Ohio Bobcats": {
-        "rating": 98.592,
+      "Western Kentucky Hilltoppers": {
+        "rating": 101.434,
+        "games": 2,
+        "avg_scored": 23.5,
+        "avg_allowed": 19.0
+      },
+      "Middle Tennessee Blue Raiders": {
+        "rating": 102.154,
+        "games": 2,
+        "avg_scored": 38.5,
+        "avg_allowed": 39.5
+      },
+      "Massachusetts Minutemen": {
+        "rating": 96.691,
         "games": 4,
-        "avg_scored": 27.75,
-        "avg_allowed": 29.0
-      },
-      "Miami (OH) RedHawks": {
-        "rating": 107.818,
-        "games": 4,
-        "avg_scored": 28.25,
-        "avg_allowed": 19.5
-      },
-      "Buffalo Bulls": {
-        "rating": 104.109,
-        "games": 2,
-        "avg_scored": 25.5,
-        "avg_allowed": 20.0
-      },
-      "Western Michigan Broncos": {
-        "rating": 104.43,
-        "games": 3,
-        "avg_scored": 33.33,
-        "avg_allowed": 23.0
-      },
-      "Bowling Green Falcons": {
-        "rating": 99.594,
-        "games": 2,
-        "avg_scored": 23.0,
-        "avg_allowed": 22.0
-      },
-      "Kent State Golden Flashes": {
-        "rating": 93.334,
-        "games": 3,
-        "avg_scored": 14.33,
-        "avg_allowed": 23.33
-      },
-      "Eastern Michigan Eagles": {
-        "rating": 100.2,
-        "games": 2,
-        "avg_scored": 22.0,
-        "avg_allowed": 23.0
+        "avg_scored": 20.0,
+        "avg_allowed": 25.25
       },
       "Ball State Cardinals": {
-        "rating": 94.927,
+        "rating": 92.337,
+        "games": 3,
+        "avg_scored": 15.67,
+        "avg_allowed": 25.33
+      },
+      "Sacramento State Hornets": {
+        "rating": 93.341,
+        "games": 3,
+        "avg_scored": 12.33,
+        "avg_allowed": 21.33
+      },
+      "Toledo Rockets": {
+        "rating": 107.458,
+        "games": 3,
+        "avg_scored": 26.0,
+        "avg_allowed": 16.0
+      },
+      "Eastern Michigan Eagles": {
+        "rating": 78.128,
+        "games": 1,
+        "avg_scored": 7.0,
+        "avg_allowed": 35.0
+      },
+      "Central Michigan Chippewas": {
+        "rating": 102.599,
+        "games": 4,
+        "avg_scored": 25.25,
+        "avg_allowed": 16.0
+      },
+      "Buffalo Bulls": {
+        "rating": 110.703,
+        "games": 3,
+        "avg_scored": 28.33,
+        "avg_allowed": 12.33
+      },
+      "Akron Zips": {
+        "rating": 97.212,
         "games": 2,
-        "avg_scored": 19.0,
-        "avg_allowed": 26.0
-      },
-      "Texas Tech Red Raiders": {
-        "rating": 113.944,
-        "games": 1,
-        "avg_scored": 48.0,
-        "avg_allowed": 27.0
-      },
-      "TCU Horned Frogs": {
-        "rating": 86.056,
-        "games": 1,
-        "avg_scored": 27.0,
-        "avg_allowed": 48.0
+        "avg_scored": 21.5,
+        "avg_allowed": 25.0
       },
       "Ole Miss Rebels": {
         "rating": 115.936,
@@ -528,11 +474,11 @@
         "avg_scored": 22.0,
         "avg_allowed": 28.0
       },
-      "Toledo Rockets": {
-        "rating": 102.122,
+      "Ohio Bobcats": {
+        "rating": 99.105,
         "games": 1,
-        "avg_scored": 34.0,
-        "avg_allowed": 31.0
+        "avg_scored": 31.0,
+        "avg_allowed": 34.0
       },
       "Iowa Hawkeyes": {
         "rating": 115.936,
@@ -546,8 +492,14 @@
         "avg_scored": 7.0,
         "avg_allowed": 31.0
       },
+      "South Alabama Jaguars": {
+        "rating": 104.648,
+        "games": 1,
+        "avg_scored": 20.0,
+        "avg_allowed": 13.0
+      },
       "App State Mountaineers": {
-        "rating": 94.717,
+        "rating": 95.352,
         "games": 1,
         "avg_scored": 13.0,
         "avg_allowed": 20.0
@@ -720,12 +672,6 @@
         "avg_scored": 28.0,
         "avg_allowed": 26.0
       },
-      "Central Michigan Chippewas": {
-        "rating": 104.573,
-        "games": 1,
-        "avg_scored": 17.0,
-        "avg_allowed": 10.0
-      },
       "Georgia Southern Eagles": {
         "rating": 125.232,
         "games": 1,
@@ -774,23 +720,29 @@
         "avg_scored": 42.0,
         "avg_allowed": 16.0
       },
-      "Kennesaw State Owls": {
-        "rating": 102.107,
-        "games": 1,
-        "avg_scored": 35.0,
-        "avg_allowed": 31.0
-      },
       "UL Monroe Warhawks": {
-        "rating": 93.295,
+        "rating": 93.36,
         "games": 1,
         "avg_scored": 17.0,
         "avg_allowed": 27.0
       },
+      "Marshall Thundering Herd": {
+        "rating": 106.64,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 17.0
+      },
       "Old Dominion Monarchs": {
-        "rating": 86.758,
+        "rating": 88.712,
         "games": 1,
         "avg_scored": 10.0,
         "avg_allowed": 27.0
+      },
+      "Southern Miss Golden Eagles": {
+        "rating": 111.288,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 10.0
       },
       "Colorado Buffaloes": {
         "rating": 112.616,
@@ -853,16 +805,10 @@
         "avg_allowed": 38.0
       },
       "Liberty Flames": {
-        "rating": 117.259,
+        "rating": 116.583,
         "games": 1,
         "avg_scored": 52.0,
         "avg_allowed": 29.0
-      },
-      "New Mexico State Aggies": {
-        "rating": 90.027,
-        "games": 1,
-        "avg_scored": 35.0,
-        "avg_allowed": 49.0
       },
       "Virginia Tech Hokies": {
         "rating": 84.064,
@@ -877,10 +823,16 @@
         "avg_allowed": 13.0
       },
       "Arkansas State Red Wolves": {
-        "rating": 111.127,
+        "rating": 109.296,
         "games": 1,
         "avg_scored": 21.0,
         "avg_allowed": 7.0
+      },
+      "Troy Trojans": {
+        "rating": 90.704,
+        "games": 1,
+        "avg_scored": 7.0,
+        "avg_allowed": 21.0
       },
       "Clemson Tigers": {
         "rating": 102.656,
@@ -990,11 +942,17 @@
         "avg_scored": 24.0,
         "avg_allowed": 31.0
       },
-      "Massachusetts Minutemen": {
-        "rating": 102.323,
+      "Bowling Green Falcons": {
+        "rating": 96.94,
         "games": 1,
-        "avg_scored": 16.0,
-        "avg_allowed": 13.0
+        "avg_scored": 13.0,
+        "avg_allowed": 16.0
+      },
+      "Delaware Blue Hens": {
+        "rating": 90.965,
+        "games": 1,
+        "avg_scored": 14.0,
+        "avg_allowed": 28.0
       },
       "North Texas Mean Green": {
         "rating": 109.96,
@@ -1189,16 +1147,10 @@
         "avg_allowed": 10.0
       },
       "Hawai'i Rainbow Warriors": {
-        "rating": 101.992,
+        "rating": 101.051,
         "games": 1,
         "avg_scored": 16.0,
         "avg_allowed": 13.0
-      },
-      "Sacramento State Hornets": {
-        "rating": 98.008,
-        "games": 1,
-        "avg_scored": 13.0,
-        "avg_allowed": 16.0
       }
     }
   },
