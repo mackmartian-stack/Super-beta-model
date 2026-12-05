@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:13:57.636893+00:00",
+  "generated_at": "2026-12-05T19:54:58.419909+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5421,6 +5421,17 @@
       "away_team": "San Diego State Aztecs",
       "home_score": 28.0,
       "away_score": 17.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261204&limit=500&groups=80"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874049",
+      "date": "2026-12-05T02:00Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "North Dakota State Bison",
+      "home_score": 30.0,
+      "away_score": 27.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261204&limit=500&groups=80"
     },

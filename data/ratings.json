@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:13:57.636893+00:00",
+  "generated_at": "2026-12-05T19:54:58.419909+00:00",
   "ratings": {
     "NFL": {
       "Cleveland Browns": {
@@ -1073,6 +1073,18 @@
         "games": 1,
         "avg_scored": 34.0,
         "avg_allowed": 33.0
+      },
+      "New Mexico Lobos": {
+        "rating": 101.992,
+        "games": 1,
+        "avg_scored": 30.0,
+        "avg_allowed": 27.0
+      },
+      "North Dakota State Bison": {
+        "rating": 98.008,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 30.0
       }
     }
   },

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T06:13:57.636893+00:00",
+  "collected_at": "2026-12-05T19:54:58.419909+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4444,7 +4444,7 @@
       "date": "2026-12-05T02:00Z",
       "home_team": "New Mexico Lobos",
       "away_team": "North Dakota State Bison",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261204&limit=500&groups=80"
     },
     {
@@ -4462,7 +4462,7 @@
       "date": "2026-12-05T17:00Z",
       "home_team": "Miami Hurricanes",
       "away_team": "Wake Forest Demon Deacons",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261205&limit=500&groups=80"
     },
     {
@@ -4471,7 +4471,7 @@
       "date": "2026-12-05T17:00Z",
       "home_team": "Buffalo Bulls",
       "away_team": "Toledo Rockets",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261205&limit=500&groups=80"
     },
     {
