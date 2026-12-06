@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:30:09.323615+00:00",
+  "generated_at": "2026-12-06T23:57:11.786064+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5115,6 +5115,94 @@
       "away_score": 102.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873098",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Detroit Lions",
+      "home_score": 12.0,
+      "away_score": 20.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873100",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "Chicago Bears",
+      "away_team": "Jacksonville Jaguars",
+      "home_score": 27.0,
+      "away_score": 9.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873097",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "Cleveland Browns",
+      "away_team": "Cincinnati Bengals",
+      "home_score": 27.0,
+      "away_score": 10.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873102",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "Tennessee Titans",
+      "away_team": "Washington Commanders",
+      "home_score": 27.0,
+      "away_score": 20.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873099",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "New Orleans Saints",
+      "away_team": "Green Bay Packers",
+      "home_score": 20.0,
+      "away_score": 33.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873095",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "New York Giants",
+      "away_team": "San Francisco 49ers",
+      "home_score": 23.0,
+      "away_score": 33.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873101",
+      "date": "2026-12-06T18:00Z",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Chargers",
+      "home_score": 20.0,
+      "away_score": 12.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401937096",
+      "date": "2026-12-06T20:30Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Phoenix Suns",
+      "home_score": 121.0,
+      "away_score": 110.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
     }
   ]
 }

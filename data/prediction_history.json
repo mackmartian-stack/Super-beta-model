@@ -3217,7 +3217,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
-      "result": null
+      "result": {
+        "home_score": 20.0,
+        "away_score": 12.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-06T23:58:35.504852+00:00"
+      }
     },
     "NFL:401873098": {
       "forecast": {
@@ -3234,7 +3240,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
-      "result": null
+      "result": {
+        "home_score": 12.0,
+        "away_score": 20.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-06T23:58:35.504838+00:00"
+      }
     },
     "NBA:401937105": {
       "forecast": {
@@ -3268,7 +3280,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
-      "result": null
+      "result": {
+        "home_score": 27.0,
+        "away_score": 10.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-06T23:58:35.504846+00:00"
+      }
     },
     "NBA:401937096": {
       "forecast": {
@@ -3285,7 +3303,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
-      "result": null
+      "result": {
+        "home_score": 121.0,
+        "away_score": 110.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-06T23:58:35.504854+00:00"
+      }
     },
     "NFL:401873102": {
       "forecast": {
@@ -3302,7 +3326,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-01T08:16:20.435238+00:00",
-      "result": null
+      "result": {
+        "home_score": 27.0,
+        "away_score": 20.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-06T23:58:35.504849+00:00"
+      }
     },
     "NBA:401909450": {
       "forecast": {
@@ -3604,6 +3634,40 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
       },
       "first_recorded_at": "2026-12-06T05:58:54.232770+00:00",
+      "result": null
+    },
+    "NBA:401910098": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910098",
+        "date": "2026-12-13T20:00Z",
+        "home_team": "Brooklyn Nets",
+        "away_team": "Boston Celtics",
+        "predicted_winner": "Boston Celtics",
+        "home_win_probability": 0.2785,
+        "away_win_probability": 0.7215,
+        "projected_home_margin": -7.62,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-06T23:58:35.466399+00:00",
+      "result": null
+    },
+    "NBA:401910101": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910101",
+        "date": "2026-12-13T23:00Z",
+        "home_team": "Chicago Bulls",
+        "away_team": "Houston Rockets",
+        "predicted_winner": "Houston Rockets",
+        "home_win_probability": 0.3441,
+        "away_win_probability": 0.6559,
+        "projected_home_margin": -5.16,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-06T23:58:35.466399+00:00",
       "result": null
     }
   },
