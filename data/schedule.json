@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T05:58:07.543768+00:00",
+  "collected_at": "2026-12-06T15:30:09.323615+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4554,15 +4554,6 @@
       "away_team": "TBD",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401874421",
-      "date": "2026-12-12T17:00Z",
-      "home_team": "South Carolina State Bulldogs",
-      "away_team": "Prairie View A&M Panthers",
-      "status": "STATUS_SCHEDULED",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261212&limit=500&groups=80"
     },
     {
       "sport": "CFB",
