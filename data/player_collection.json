@@ -1,7 +1,5 @@
 {
   "boxscores_requested": 120,
-  "eligible_player_metrics": 1188,
-  "errors": [
-    "CFB 401864533: URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>"
-  ]
+  "eligible_player_metrics": 1000,
+  "errors": []
 }

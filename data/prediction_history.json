@@ -3051,7 +3051,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-11-30T00:55:18.201409+00:00",
-      "result": null
+      "result": {
+        "home_score": 105.0,
+        "away_score": 104.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-07T07:17:42.659283+00:00"
+      }
     },
     "CFB:401869545": {
       "forecast": {
@@ -3114,7 +3120,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-11-30T00:55:18.201409+00:00",
-      "result": null
+      "result": {
+        "home_score": 112.0,
+        "away_score": 115.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-07T07:17:42.659280+00:00"
+      }
     },
     "CFB:401869535": {
       "forecast": {
@@ -3200,7 +3212,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-11-30T07:20:30.895663+00:00",
-      "result": null
+      "result": {
+        "home_score": 115.0,
+        "away_score": 102.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-07T07:17:42.659286+00:00"
+      }
     },
     "NFL:401873101": {
       "forecast": {
@@ -3435,7 +3453,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500"
       },
       "first_recorded_at": "2026-12-03T08:15:43.766066+00:00",
-      "result": null
+      "result": {
+        "home_score": 105.0,
+        "away_score": 118.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-07T07:17:42.659270+00:00"
+      }
     },
     "NBA:401937106": {
       "forecast": {
@@ -3668,6 +3692,57 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=500"
       },
       "first_recorded_at": "2026-12-06T23:58:35.466399+00:00",
+      "result": null
+    },
+    "NBA:401910102": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910102",
+        "date": "2026-12-14T00:00Z",
+        "home_team": "San Antonio Spurs",
+        "away_team": "LA Clippers",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.7947,
+        "away_win_probability": 0.2053,
+        "projected_home_margin": 10.83,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
+      "result": null
+    },
+    "NBA:401910096": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910096",
+        "date": "2026-12-13T02:30Z",
+        "home_team": "Utah Jazz",
+        "away_team": "Denver Nuggets",
+        "predicted_winner": "Utah Jazz",
+        "home_win_probability": 0.6716,
+        "away_win_probability": 0.3284,
+        "projected_home_margin": 5.73,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
+      },
+      "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
+      "result": null
+    },
+    "CFB:401862844": {
+      "forecast": {
+        "sport": "CFB",
+        "game_id": "401862844",
+        "date": "2026-12-12T20:00Z",
+        "home_team": "Army Black Knights",
+        "away_team": "Navy Midshipmen",
+        "predicted_winner": "Army Black Knights",
+        "home_win_probability": 0.6671,
+        "away_win_probability": 0.3329,
+        "projected_home_margin": 5.56,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261212&limit=500&groups=80"
+      },
+      "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
       "result": null
     }
   },
