@@ -3744,6 +3744,125 @@
       },
       "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
       "result": null
+    },
+    "NFL:401873117": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873117",
+        "date": "2026-12-13T18:00Z",
+        "home_team": "Detroit Lions",
+        "away_team": "Tennessee Titans",
+        "predicted_winner": "Detroit Lions",
+        "home_win_probability": 0.8907,
+        "away_win_probability": 0.1093,
+        "projected_home_margin": 16.78,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NFL:401873111": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873111",
+        "date": "2026-12-13T18:00Z",
+        "home_team": "Miami Dolphins",
+        "away_team": "Chicago Bears",
+        "predicted_winner": "Chicago Bears",
+        "home_win_probability": 0.153,
+        "away_win_probability": 0.847,
+        "projected_home_margin": -13.69,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NFL:401873112": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873112",
+        "date": "2026-12-13T18:00Z",
+        "home_team": "New York Jets",
+        "away_team": "Denver Broncos",
+        "predicted_winner": "Denver Broncos",
+        "home_win_probability": 0.1674,
+        "away_win_probability": 0.8326,
+        "projected_home_margin": -12.83,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NFL:401873110": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873110",
+        "date": "2026-12-13T18:00Z",
+        "home_team": "Cleveland Browns",
+        "away_team": "Atlanta Falcons",
+        "predicted_winner": "Cleveland Browns",
+        "home_win_probability": 0.7976,
+        "away_win_probability": 0.2024,
+        "projected_home_margin": 10.97,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NBA:401910110": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910110",
+        "date": "2026-12-15T01:00Z",
+        "home_team": "Memphis Grizzlies",
+        "away_team": "Golden State Warriors",
+        "predicted_winner": "Memphis Grizzlies",
+        "home_win_probability": 0.7948,
+        "away_win_probability": 0.2052,
+        "projected_home_margin": 10.83,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NBA:401910107": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910107",
+        "date": "2026-12-15T00:30Z",
+        "home_team": "Boston Celtics",
+        "away_team": "Washington Wizards",
+        "predicted_winner": "Boston Celtics",
+        "home_win_probability": 0.7847,
+        "away_win_probability": 0.2153,
+        "projected_home_margin": 10.35,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NBA:401910105": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910105",
+        "date": "2026-12-15T00:00Z",
+        "home_team": "Detroit Pistons",
+        "away_team": "Brooklyn Nets",
+        "predicted_winner": "Detroit Pistons",
+        "home_win_probability": 0.7819,
+        "away_win_probability": 0.2181,
+        "projected_home_margin": 10.22,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
     }
   },
   "players": {},
