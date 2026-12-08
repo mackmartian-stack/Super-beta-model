@@ -3281,7 +3281,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207&limit=500"
       },
       "first_recorded_at": "2026-12-01T01:20:17.069186+00:00",
-      "result": null
+      "result": {
+        "home_score": 91.0,
+        "away_score": 118.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-08T17:45:03.706009+00:00"
+      }
     },
     "NFL:401873097": {
       "forecast": {
@@ -3413,7 +3419,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207&limit=500"
       },
       "first_recorded_at": "2026-12-03T02:01:35.263524+00:00",
-      "result": null
+      "result": {
+        "home_score": 117.0,
+        "away_score": 111.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-08T17:45:03.705999+00:00"
+      }
     },
     "NBA:401909451": {
       "forecast": {
@@ -3476,7 +3488,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207&limit=500"
       },
       "first_recorded_at": "2026-12-03T08:15:43.766066+00:00",
-      "result": null
+      "result": {
+        "home_score": 119.0,
+        "away_score": 120.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-08T17:45:03.706012+00:00"
+      }
     },
     "NBA:401937116": {
       "forecast": {
@@ -3862,6 +3880,40 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
       },
       "first_recorded_at": "2026-12-08T01:22:43.028126+00:00",
+      "result": null
+    },
+    "NBA:401910111": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910111",
+        "date": "2026-12-15T01:30Z",
+        "home_team": "Houston Rockets",
+        "away_team": "New York Knicks",
+        "predicted_winner": "Houston Rockets",
+        "home_win_probability": 0.8324,
+        "away_win_probability": 0.1676,
+        "projected_home_margin": 12.82,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T17:45:03.662579+00:00",
+      "result": null
+    },
+    "NFL:401873121": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873121",
+        "date": "2026-12-13T21:25Z",
+        "home_team": "Seattle Seahawks",
+        "away_team": "New York Giants",
+        "predicted_winner": "Seattle Seahawks",
+        "home_win_probability": 0.7703,
+        "away_win_probability": 0.2297,
+        "projected_home_margin": 9.68,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=500"
+      },
+      "first_recorded_at": "2026-12-08T17:45:03.662579+00:00",
       "result": null
     }
   },
