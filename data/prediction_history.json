@@ -3966,6 +3966,23 @@
       },
       "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
       "result": null
+    },
+    "NBA:401910116": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910116",
+        "date": "2026-12-16T04:00Z",
+        "home_team": "Portland Trail Blazers",
+        "away_team": "Denver Nuggets",
+        "predicted_winner": "Portland Trail Blazers",
+        "home_win_probability": 0.6948,
+        "away_win_probability": 0.3052,
+        "projected_home_margin": 6.58,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
+      },
+      "first_recorded_at": "2026-12-09T20:01:16.487791+00:00",
+      "result": null
     }
   },
   "players": {},

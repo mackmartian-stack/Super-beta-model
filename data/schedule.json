@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T03:17:02.742476+00:00",
+  "collected_at": "2026-12-09T20:00:25.564730+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -3949,7 +3949,7 @@
       "date": "2026-12-09T02:30Z",
       "home_team": "Memphis Grizzlies",
       "away_team": "San Antonio Spurs",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208&limit=500"
     },
     {
@@ -4082,8 +4082,8 @@
       "sport": "NBA",
       "game_id": "401909456",
       "date": "2026-12-12T01:00Z",
-      "home_team": "TBD",
-      "away_team": "TBD",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211&limit=500"
     },
