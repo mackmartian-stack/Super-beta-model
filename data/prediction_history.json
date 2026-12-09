@@ -3915,6 +3915,57 @@
       },
       "first_recorded_at": "2026-12-08T17:45:03.662579+00:00",
       "result": null
+    },
+    "NBA:401910115": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910115",
+        "date": "2026-12-16T01:00Z",
+        "home_team": "Cleveland Cavaliers",
+        "away_team": "San Antonio Spurs",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.2711,
+        "away_win_probability": 0.7289,
+        "projected_home_margin": -7.91,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
+      },
+      "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
+      "result": null
+    },
+    "NBA:401937108": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401937108",
+        "date": "2026-12-11T00:00Z",
+        "home_team": "Orlando Magic",
+        "away_team": "Chicago Bulls",
+        "predicted_winner": "Orlando Magic",
+        "home_win_probability": 0.7264,
+        "away_win_probability": 0.2736,
+        "projected_home_margin": 7.81,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
+      },
+      "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
+      "result": null
+    },
+    "NBA:401910114": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910114",
+        "date": "2026-12-15T03:00Z",
+        "home_team": "Los Angeles Lakers",
+        "away_team": "New Orleans Pelicans",
+        "predicted_winner": "Los Angeles Lakers",
+        "home_win_probability": 0.7174,
+        "away_win_probability": 0.2826,
+        "projected_home_margin": 7.45,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
+      "result": null
     }
   },
   "players": {},
