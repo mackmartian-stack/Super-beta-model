@@ -3983,6 +3983,91 @@
       },
       "first_recorded_at": "2026-12-09T20:01:16.487791+00:00",
       "result": null
+    },
+    "NBA:401910128": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910128",
+        "date": "2026-12-17T01:30Z",
+        "home_team": "Houston Rockets",
+        "away_team": "Milwaukee Bucks",
+        "predicted_winner": "Houston Rockets",
+        "home_win_probability": 0.8386,
+        "away_win_probability": 0.1614,
+        "projected_home_margin": 13.18,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
+    },
+    "NBA:401910117": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910117",
+        "date": "2026-12-17T00:00Z",
+        "home_team": "Boston Celtics",
+        "away_team": "Washington Wizards",
+        "predicted_winner": "Boston Celtics",
+        "home_win_probability": 0.8114,
+        "away_win_probability": 0.1886,
+        "projected_home_margin": 11.67,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
+    },
+    "NBA:401910127": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910127",
+        "date": "2026-12-17T01:00Z",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Sacramento Kings",
+        "predicted_winner": "Oklahoma City Thunder",
+        "home_win_probability": 0.7795,
+        "away_win_probability": 0.2205,
+        "projected_home_margin": 10.1,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
+    },
+    "NBA:401910120": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910120",
+        "date": "2026-12-17T00:00Z",
+        "home_team": "Indiana Pacers",
+        "away_team": "Golden State Warriors",
+        "predicted_winner": "Indiana Pacers",
+        "home_win_probability": 0.7745,
+        "away_win_probability": 0.2255,
+        "projected_home_margin": 9.87,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
+    },
+    "NBA:401910121": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910121",
+        "date": "2026-12-17T00:00Z",
+        "home_team": "Orlando Magic",
+        "away_team": "Cleveland Cavaliers",
+        "predicted_winner": "Orlando Magic",
+        "home_win_probability": 0.761,
+        "away_win_probability": 0.239,
+        "projected_home_margin": 9.26,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
     }
   },
   "players": {},

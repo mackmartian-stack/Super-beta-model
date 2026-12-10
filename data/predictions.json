@@ -1,11 +1,24 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-10T11:44:34.972495+00:00",
+  "generated_at": "2026-12-10T13:12:56.662957+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
   "team_predictions": [
+    {
+      "sport": "NBA",
+      "game_id": "401910128",
+      "date": "2026-12-17T01:30Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "predicted_winner": "Houston Rockets",
+      "home_win_probability": 0.8386,
+      "away_win_probability": 0.1614,
+      "projected_home_margin": 13.18,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
     {
       "sport": "NBA",
       "game_id": "401937116",
@@ -60,6 +73,45 @@
     },
     {
       "sport": "NBA",
+      "game_id": "401910117",
+      "date": "2026-12-17T00:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "predicted_winner": "Boston Celtics",
+      "home_win_probability": 0.8114,
+      "away_win_probability": 0.1886,
+      "projected_home_margin": 11.67,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910127",
+      "date": "2026-12-17T01:00Z",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Sacramento Kings",
+      "predicted_winner": "Oklahoma City Thunder",
+      "home_win_probability": 0.7795,
+      "away_win_probability": 0.2205,
+      "projected_home_margin": 10.1,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910120",
+      "date": "2026-12-17T00:00Z",
+      "home_team": "Indiana Pacers",
+      "away_team": "Golden State Warriors",
+      "predicted_winner": "Indiana Pacers",
+      "home_win_probability": 0.7745,
+      "away_win_probability": 0.2255,
+      "projected_home_margin": 9.87,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
+    {
+      "sport": "NBA",
       "game_id": "401937117",
       "date": "2026-12-11T03:30Z",
       "home_team": "LA Clippers",
@@ -70,6 +122,19 @@
       "projected_home_margin": -9.3,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910121",
+      "date": "2026-12-17T00:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Cleveland Cavaliers",
+      "predicted_winner": "Orlando Magic",
+      "home_win_probability": 0.761,
+      "away_win_probability": 0.239,
+      "projected_home_margin": 9.26,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
     },
     {
       "sport": "NBA",
@@ -96,71 +161,6 @@
       "projected_home_margin": -8.89,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401937108",
-      "date": "2026-12-11T00:00Z",
-      "home_team": "Orlando Magic",
-      "away_team": "Chicago Bulls",
-      "predicted_winner": "Orlando Magic",
-      "home_win_probability": 0.7264,
-      "away_win_probability": 0.2736,
-      "projected_home_margin": 7.81,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401910114",
-      "date": "2026-12-15T03:00Z",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "New Orleans Pelicans",
-      "predicted_winner": "Los Angeles Lakers",
-      "home_win_probability": 0.7162,
-      "away_win_probability": 0.2838,
-      "projected_home_margin": 7.41,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401910110",
-      "date": "2026-12-15T01:00Z",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Golden State Warriors",
-      "predicted_winner": "Memphis Grizzlies",
-      "home_win_probability": 0.716,
-      "away_win_probability": 0.284,
-      "projected_home_margin": 7.4,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401910116",
-      "date": "2026-12-16T04:00Z",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Denver Nuggets",
-      "predicted_winner": "Portland Trail Blazers",
-      "home_win_probability": 0.6948,
-      "away_win_probability": 0.3052,
-      "projected_home_margin": 6.58,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401937111",
-      "date": "2026-12-11T00:30Z",
-      "home_team": "Miami Heat",
-      "away_team": "Cleveland Cavaliers",
-      "predicted_winner": "Miami Heat",
-      "home_win_probability": 0.6863,
-      "away_win_probability": 0.3137,
-      "projected_home_margin": 6.26,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
     }
   ],
   "player_predictions": [
@@ -169,8 +169,8 @@
       "player": "Scottie Barnes",
       "team": "Toronto Raptors",
       "stat": "points",
-      "projection": 39.8,
-      "date": "2026-12-15T00:00Z",
+      "projection": 42.0,
+      "date": "2026-12-17T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -180,7 +180,7 @@
       "team": "San Antonio Spurs",
       "stat": "points",
       "projection": 36.33,
-      "date": "2026-12-16T01:00Z",
+      "date": "2026-12-17T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -190,7 +190,7 @@
       "team": "Los Angeles Lakers",
       "stat": "points",
       "projection": 32.5,
-      "date": "2026-12-15T03:00Z",
+      "date": "2026-12-17T02:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -199,8 +199,8 @@
       "player": "Shai Gilgeous-Alexander",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "projection": 31.33,
-      "date": "2026-12-13T20:30Z",
+      "projection": 30.0,
+      "date": "2026-12-17T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -210,7 +210,7 @@
       "team": "Miami Heat",
       "stat": "points",
       "projection": 29.2,
-      "date": "2026-12-15T01:00Z",
+      "date": "2026-12-17T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -220,7 +220,7 @@
       "team": "Dallas Mavericks",
       "stat": "points",
       "projection": 28.2,
-      "date": "2026-12-15T01:00Z",
+      "date": "2026-12-17T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -230,7 +230,7 @@
       "team": "Cleveland Cavaliers",
       "stat": "points",
       "projection": 27.5,
-      "date": "2026-12-16T01:00Z",
+      "date": "2026-12-17T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -240,7 +240,7 @@
       "team": "Orlando Magic",
       "stat": "points",
       "projection": 27.4,
-      "date": "2026-12-15T00:00Z",
+      "date": "2026-12-17T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -250,7 +250,7 @@
       "team": "Washington Wizards",
       "stat": "points",
       "projection": 27.25,
-      "date": "2026-12-15T00:30Z",
+      "date": "2026-12-17T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -259,8 +259,8 @@
       "player": "Zion Williamson",
       "team": "New Orleans Pelicans",
       "stat": "points",
-      "projection": 26.2,
-      "date": "2026-12-15T03:00Z",
+      "projection": 26.5,
+      "date": "2026-12-17T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -270,17 +270,17 @@
       "team": "Boston Celtics",
       "stat": "points",
       "projection": 26.14,
-      "date": "2026-12-15T00:30Z",
+      "date": "2026-12-17T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
     {
       "sport": "NBA",
-      "player": "Jamal Murray",
-      "team": "Denver Nuggets",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
       "stat": "points",
-      "projection": 25.6,
-      "date": "2026-12-16T04:00Z",
+      "projection": 25.67,
+      "date": "2026-12-17T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     }
