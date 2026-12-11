@@ -3511,7 +3511,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-04T07:33:55.421472+00:00",
-      "result": null
+      "result": {
+        "home_score": 109.0,
+        "away_score": 106.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-11T08:56:39.742218+00:00"
+      }
     },
     "NBA:401937117": {
       "forecast": {
@@ -3528,7 +3534,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-04T07:33:55.421472+00:00",
-      "result": null
+      "result": {
+        "home_score": 113.0,
+        "away_score": 127.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-11T08:56:39.742219+00:00"
+      }
     },
     "NBA:401937111": {
       "forecast": {
@@ -3545,7 +3557,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-04T07:33:55.421472+00:00",
-      "result": null
+      "result": {
+        "home_score": 139.0,
+        "away_score": 89.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-11T08:56:39.742212+00:00"
+      }
     },
     "NBA:401937115": {
       "forecast": {
@@ -3562,7 +3580,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-04T07:33:55.421472+00:00",
-      "result": null
+      "result": {
+        "home_score": 119.0,
+        "away_score": 120.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-11T08:56:39.742217+00:00"
+      }
     },
     "CFB:401869536": {
       "forecast": {
@@ -3602,7 +3626,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-04T07:33:55.421472+00:00",
-      "result": null
+      "result": {
+        "home_score": 104.0,
+        "away_score": 123.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-11T08:56:39.742215+00:00"
+      }
     },
     "NBA:401909453": {
       "forecast": {
@@ -3948,7 +3978,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=500"
       },
       "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
-      "result": null
+      "result": {
+        "home_score": 101.0,
+        "away_score": 106.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-11T08:56:39.742206+00:00"
+      }
     },
     "NBA:401910114": {
       "forecast": {
@@ -4067,6 +4103,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
       },
       "first_recorded_at": "2026-12-10T13:12:56.662957+00:00",
+      "result": null
+    },
+    "NBA:401910119": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910119",
+        "date": "2026-12-17T00:00Z",
+        "home_team": "Detroit Pistons",
+        "away_team": "Phoenix Suns",
+        "predicted_winner": "Detroit Pistons",
+        "home_win_probability": 0.7576,
+        "away_win_probability": 0.2424,
+        "projected_home_margin": 9.12,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+      },
+      "first_recorded_at": "2026-12-11T08:56:39.709546+00:00",
       "result": null
     }
   },
