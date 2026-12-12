@@ -4121,6 +4121,57 @@
       },
       "first_recorded_at": "2026-12-11T08:56:39.709546+00:00",
       "result": null
+    },
+    "NBA:401910138": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910138",
+        "date": "2026-12-19T00:30Z",
+        "home_team": "Detroit Pistons",
+        "away_team": "Cleveland Cavaliers",
+        "predicted_winner": "Detroit Pistons",
+        "home_win_probability": 0.8746,
+        "away_win_probability": 0.1254,
+        "projected_home_margin": 15.54,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218&limit=500"
+      },
+      "first_recorded_at": "2026-12-12T05:12:42.552373+00:00",
+      "result": null
+    },
+    "NBA:401910134": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910134",
+        "date": "2026-12-19T01:00Z",
+        "home_team": "Miami Heat",
+        "away_team": "LA Clippers",
+        "predicted_winner": "Miami Heat",
+        "home_win_probability": 0.804,
+        "away_win_probability": 0.196,
+        "projected_home_margin": 11.29,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218&limit=500"
+      },
+      "first_recorded_at": "2026-12-12T05:12:42.552373+00:00",
+      "result": null
+    },
+    "NBA:401910144": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910144",
+        "date": "2026-12-19T01:00Z",
+        "home_team": "San Antonio Spurs",
+        "away_team": "Chicago Bulls",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.7615,
+        "away_win_probability": 0.2385,
+        "projected_home_margin": 9.29,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218&limit=500"
+      },
+      "first_recorded_at": "2026-12-12T05:12:42.552373+00:00",
+      "result": null
     }
   },
   "players": {},
