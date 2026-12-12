@@ -12636,7 +12636,7 @@
       "player": "Anthony Davis",
       "team": "Washington Wizards",
       "stat": "assists",
-      "per_opportunity_rate": 5.5,
+      "per_opportunity_rate": 5.25,
       "projected_opportunities": 1,
       "date": "2026-12-19T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -12732,7 +12732,7 @@
       "player": "Kyshawn George",
       "team": "Washington Wizards",
       "stat": "assists",
-      "per_opportunity_rate": 4.6,
+      "per_opportunity_rate": 4.8,
       "projected_opportunities": 1,
       "date": "2026-12-19T00:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -17072,7 +17072,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-12T05:11:50.431186+00:00",
+  "generated_at": "2026-12-12T21:38:26.154533+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",
