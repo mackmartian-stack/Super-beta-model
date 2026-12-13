@@ -3672,7 +3672,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
       },
       "first_recorded_at": "2026-12-06T05:58:54.232770+00:00",
-      "result": null
+      "result": {
+        "home_score": 104.0,
+        "away_score": 98.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-13T11:52:55.894088+00:00"
+      }
     },
     "NBA:401910093": {
       "forecast": {
@@ -3689,7 +3695,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
       },
       "first_recorded_at": "2026-12-06T05:58:54.232770+00:00",
-      "result": null
+      "result": {
+        "home_score": 106.0,
+        "away_score": 116.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-13T11:52:55.894085+00:00"
+      }
     },
     "NBA:401910090": {
       "forecast": {
@@ -3706,7 +3718,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
       },
       "first_recorded_at": "2026-12-06T05:58:54.232770+00:00",
-      "result": null
+      "result": {
+        "home_score": 136.0,
+        "away_score": 103.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-13T11:52:55.894075+00:00"
+      }
     },
     "NBA:401910098": {
       "forecast": {
@@ -3774,7 +3792,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=500"
       },
       "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
-      "result": null
+      "result": {
+        "home_score": 123.0,
+        "away_score": 137.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-13T11:52:55.894092+00:00"
+      }
     },
     "CFB:401862844": {
       "forecast": {
@@ -4171,6 +4195,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218&limit=500"
       },
       "first_recorded_at": "2026-12-12T05:12:42.552373+00:00",
+      "result": null
+    },
+    "NBA:401910109": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910109",
+        "date": "2026-12-15T01:00Z",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Milwaukee Bucks",
+        "predicted_winner": "Dallas Mavericks",
+        "home_win_probability": 0.7987,
+        "away_win_probability": 0.2013,
+        "projected_home_margin": 11.03,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+      },
+      "first_recorded_at": "2026-12-13T11:52:55.841939+00:00",
       "result": null
     }
   },
