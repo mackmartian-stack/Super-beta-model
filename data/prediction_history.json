@@ -3833,7 +3833,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261212&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-07T07:17:42.625927+00:00",
-      "result": null
+      "result": {
+        "home_score": 27.0,
+        "away_score": 24.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-15T00:41:04.516629+00:00"
+      }
     },
     "NFL:401873117": {
       "forecast": {
@@ -4294,6 +4300,91 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261220&limit=500"
       },
       "first_recorded_at": "2026-12-14T03:21:42.785022+00:00",
+      "result": null
+    },
+    "NFL:401873125": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873125",
+        "date": "2026-12-19T22:00Z",
+        "home_team": "Philadelphia Eagles",
+        "away_team": "Seattle Seahawks",
+        "predicted_winner": "Seattle Seahawks",
+        "home_win_probability": 0.108,
+        "away_win_probability": 0.892,
+        "projected_home_margin": -16.89,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=500"
+      },
+      "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
+      "result": null
+    },
+    "NFL:401873137": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873137",
+        "date": "2026-12-20T21:25Z",
+        "home_team": "Las Vegas Raiders",
+        "away_team": "Denver Broncos",
+        "predicted_winner": "Denver Broncos",
+        "home_win_probability": 0.1296,
+        "away_win_probability": 0.8704,
+        "projected_home_margin": -15.24,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
+      },
+      "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
+      "result": null
+    },
+    "NBA:401910161": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910161",
+        "date": "2026-12-22T00:00Z",
+        "home_team": "Orlando Magic",
+        "away_team": "Sacramento Kings",
+        "predicted_winner": "Orlando Magic",
+        "home_win_probability": 0.8545,
+        "away_win_probability": 0.1455,
+        "projected_home_margin": 14.16,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261221&limit=500"
+      },
+      "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
+      "result": null
+    },
+    "NFL:401873133": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873133",
+        "date": "2026-12-20T18:00Z",
+        "home_team": "Green Bay Packers",
+        "away_team": "Miami Dolphins",
+        "predicted_winner": "Green Bay Packers",
+        "home_win_probability": 0.8314,
+        "away_win_probability": 0.1686,
+        "projected_home_margin": 12.77,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
+      },
+      "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
+      "result": null
+    },
+    "NFL:401873124": {
+      "forecast": {
+        "sport": "NFL",
+        "game_id": "401873124",
+        "date": "2026-12-18T01:15Z",
+        "home_team": "Los Angeles Chargers",
+        "away_team": "San Francisco 49ers",
+        "predicted_winner": "San Francisco 49ers",
+        "home_win_probability": 0.1712,
+        "away_win_probability": 0.8288,
+        "projected_home_margin": -12.62,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261217&limit=500"
+      },
+      "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
       "result": null
     }
   },
