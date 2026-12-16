@@ -1,401 +1,383 @@
 {
-  "generated_at": "2026-12-15T00:39:57.639575+00:00",
+  "generated_at": "2026-12-16T01:56:25.872460+00:00",
   "ratings": {
     "NFL": {
-      "Jacksonville Jaguars": {
-        "rating": 103.052,
-        "games": 7,
-        "avg_scored": 28.0,
-        "avg_allowed": 21.57
-      },
-      "Philadelphia Eagles": {
-        "rating": 91.311,
-        "games": 7,
-        "avg_scored": 15.57,
-        "avg_allowed": 24.57
-      },
-      "Green Bay Packers": {
-        "rating": 102.279,
-        "games": 7,
-        "avg_scored": 28.0,
-        "avg_allowed": 22.43
-      },
-      "Chicago Bears": {
-        "rating": 105.35,
-        "games": 6,
-        "avg_scored": 23.67,
-        "avg_allowed": 20.5
-      },
-      "Tennessee Titans": {
-        "rating": 93.895,
-        "games": 9,
-        "avg_scored": 23.67,
-        "avg_allowed": 32.78
-      },
-      "Houston Texans": {
-        "rating": 101.047,
-        "games": 8,
-        "avg_scored": 25.5,
-        "avg_allowed": 21.0
-      },
-      "Miami Dolphins": {
-        "rating": 91.012,
-        "games": 9,
-        "avg_scored": 17.33,
-        "avg_allowed": 26.89
-      },
-      "Cincinnati Bengals": {
-        "rating": 105.606,
-        "games": 8,
-        "avg_scored": 30.0,
-        "avg_allowed": 20.5
-      },
-      "New England Patriots": {
-        "rating": 100.648,
-        "games": 8,
-        "avg_scored": 25.25,
-        "avg_allowed": 22.38
-      },
-      "Las Vegas Raiders": {
-        "rating": 92.013,
-        "games": 9,
-        "avg_scored": 21.56,
-        "avg_allowed": 33.0
-      },
-      "New Orleans Saints": {
-        "rating": 93.295,
-        "games": 9,
-        "avg_scored": 19.33,
-        "avg_allowed": 25.89
-      },
-      "Minnesota Vikings": {
-        "rating": 103.394,
-        "games": 8,
-        "avg_scored": 20.25,
-        "avg_allowed": 15.88
-      },
-      "New York Jets": {
-        "rating": 96.851,
-        "games": 9,
-        "avg_scored": 21.11,
-        "avg_allowed": 25.56
-      },
-      "Cleveland Browns": {
-        "rating": 102.534,
-        "games": 9,
-        "avg_scored": 19.33,
-        "avg_allowed": 18.22
-      },
-      "Pittsburgh Steelers": {
-        "rating": 100.725,
-        "games": 7,
-        "avg_scored": 21.43,
-        "avg_allowed": 17.71
-      },
-      "Indianapolis Colts": {
-        "rating": 99.282,
-        "games": 8,
-        "avg_scored": 20.38,
-        "avg_allowed": 25.12
-      },
-      "Washington Commanders": {
-        "rating": 100.738,
-        "games": 6,
-        "avg_scored": 22.67,
-        "avg_allowed": 20.0
-      },
-      "New York Giants": {
-        "rating": 95.97,
-        "games": 8,
-        "avg_scored": 23.75,
-        "avg_allowed": 26.5
-      },
-      "Los Angeles Chargers": {
-        "rating": 95.294,
-        "games": 8,
-        "avg_scored": 17.62,
-        "avg_allowed": 26.62
-      },
-      "Denver Broncos": {
-        "rating": 108.749,
-        "games": 7,
-        "avg_scored": 30.0,
-        "avg_allowed": 19.14
-      },
-      "Arizona Cardinals": {
-        "rating": 90.797,
-        "games": 9,
-        "avg_scored": 17.78,
-        "avg_allowed": 30.11
-      },
-      "Detroit Lions": {
-        "rating": 107.725,
-        "games": 8,
-        "avg_scored": 27.5,
-        "avg_allowed": 16.12
-      },
-      "Seattle Seahawks": {
-        "rating": 109.705,
-        "games": 6,
-        "avg_scored": 23.67,
-        "avg_allowed": 13.5
-      },
-      "San Francisco 49ers": {
-        "rating": 109.412,
-        "games": 8,
-        "avg_scored": 31.38,
-        "avg_allowed": 22.12
-      },
-      "Atlanta Falcons": {
-        "rating": 90.953,
-        "games": 9,
-        "avg_scored": 16.0,
-        "avg_allowed": 26.78
-      },
-      "Baltimore Ravens": {
-        "rating": 94.607,
-        "games": 7,
-        "avg_scored": 21.57,
-        "avg_allowed": 28.71
-      },
-      "Carolina Panthers": {
-        "rating": 99.557,
-        "games": 7,
-        "avg_scored": 26.14,
-        "avg_allowed": 28.29
-      },
-      "Tampa Bay Buccaneers": {
-        "rating": 102.449,
-        "games": 7,
-        "avg_scored": 25.14,
-        "avg_allowed": 20.14
-      },
       "Los Angeles Rams": {
-        "rating": 105.428,
-        "games": 6,
-        "avg_scored": 23.5,
-        "avg_allowed": 15.67
-      },
-      "Kansas City Chiefs": {
-        "rating": 107.307,
-        "games": 7,
-        "avg_scored": 24.71,
-        "avg_allowed": 16.57
+        "rating": 92.746,
+        "games": 2,
+        "avg_scored": 23.0,
+        "avg_allowed": 32.0
       },
       "Buffalo Bills": {
-        "rating": 106.708,
-        "games": 6,
-        "avg_scored": 31.67,
+        "rating": 105.491,
+        "games": 3,
+        "avg_scored": 33.33,
+        "avg_allowed": 25.67
+      },
+      "San Francisco 49ers": {
+        "rating": 108.7,
+        "games": 2,
+        "avg_scored": 25.0,
+        "avg_allowed": 14.5
+      },
+      "Washington Commanders": {
+        "rating": 101.281,
+        "games": 3,
+        "avg_scored": 20.33,
         "avg_allowed": 20.67
       },
+      "Philadelphia Eagles": {
+        "rating": 82.935,
+        "games": 2,
+        "avg_scored": 10.5,
+        "avg_allowed": 32.5
+      },
       "Dallas Cowboys": {
-        "rating": 103.955,
-        "games": 5,
-        "avg_scored": 32.2,
+        "rating": 91.351,
+        "games": 2,
+        "avg_scored": 24.0,
+        "avg_allowed": 28.5
+      },
+      "Seattle Seahawks": {
+        "rating": 113.57,
+        "games": 3,
+        "avg_scored": 30.33,
+        "avg_allowed": 18.0
+      },
+      "Chicago Bears": {
+        "rating": 108.23,
+        "games": 2,
+        "avg_scored": 31.5,
+        "avg_allowed": 20.0
+      },
+      "Minnesota Vikings": {
+        "rating": 96.169,
+        "games": 2,
+        "avg_scored": 8.0,
+        "avg_allowed": 16.0
+      },
+      "Baltimore Ravens": {
+        "rating": 98.913,
+        "games": 2,
+        "avg_scored": 26.0,
+        "avg_allowed": 28.0
+      },
+      "Los Angeles Chargers": {
+        "rating": 110.802,
+        "games": 2,
+        "avg_scored": 32.0,
+        "avg_allowed": 19.0
+      },
+      "Cincinnati Bengals": {
+        "rating": 103.91,
+        "games": 2,
+        "avg_scored": 25.0,
+        "avg_allowed": 21.0
+      },
+      "Tampa Bay Buccaneers": {
+        "rating": 96.404,
+        "games": 2,
+        "avg_scored": 26.5,
+        "avg_allowed": 35.0
+      },
+      "Carolina Panthers": {
+        "rating": 112.11,
+        "games": 2,
+        "avg_scored": 45.0,
+        "avg_allowed": 27.5
+      },
+      "New England Patriots": {
+        "rating": 98.42,
+        "games": 1,
+        "avg_scored": 9.0,
+        "avg_allowed": 10.0
+      },
+      "Kansas City Chiefs": {
+        "rating": 92.798,
+        "games": 1,
+        "avg_scored": 20.0,
+        "avg_allowed": 30.0
+      },
+      "Cleveland Browns": {
+        "rating": 109.296,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 13.0
+      },
+      "Atlanta Falcons": {
+        "rating": 90.704,
+        "games": 1,
+        "avg_scored": 13.0,
+        "avg_allowed": 27.0
+      },
+      "Detroit Lions": {
+        "rating": 104.648,
+        "games": 1,
+        "avg_scored": 31.0,
+        "avg_allowed": 24.0
+      },
+      "Tennessee Titans": {
+        "rating": 95.352,
+        "games": 1,
+        "avg_scored": 24.0,
         "avg_allowed": 31.0
+      },
+      "Miami Dolphins": {
+        "rating": 96.838,
+        "games": 1,
+        "avg_scored": 23.0,
+        "avg_allowed": 29.0
+      },
+      "New York Jets": {
+        "rating": 98.672,
+        "games": 1,
+        "avg_scored": 22.0,
+        "avg_allowed": 24.0
+      },
+      "Denver Broncos": {
+        "rating": 101.328,
+        "games": 1,
+        "avg_scored": 24.0,
+        "avg_allowed": 22.0
+      },
+      "Indianapolis Colts": {
+        "rating": 118.153,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 0.0
+      },
+      "Houston Texans": {
+        "rating": 97.845,
+        "games": 1,
+        "avg_scored": 19.0,
+        "avg_allowed": 22.0
+      },
+      "New Orleans Saints": {
+        "rating": 88.859,
+        "games": 1,
+        "avg_scored": 35.0,
+        "avg_allowed": 52.0
+      },
+      "Las Vegas Raiders": {
+        "rating": 83.797,
+        "games": 1,
+        "avg_scored": 18.0,
+        "avg_allowed": 41.0
+      },
+      "New York Giants": {
+        "rating": 80.349,
+        "games": 1,
+        "avg_scored": 10.0,
+        "avg_allowed": 38.0
+      },
+      "Green Bay Packers": {
+        "rating": 98.716,
+        "games": 1,
+        "avg_scored": 37.0,
+        "avg_allowed": 40.0
+      },
+      "Jacksonville Jaguars": {
+        "rating": 111.952,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 9.0
+      },
+      "Pittsburgh Steelers": {
+        "rating": 88.048,
+        "games": 1,
+        "avg_scored": 9.0,
+        "avg_allowed": 27.0
       }
     },
     "NBA": {
-      "Houston Rockets": {
-        "rating": 106.352,
-        "games": 27,
-        "avg_scored": 120.58,
-        "avg_allowed": 111.83
-      },
-      "Dallas Mavericks": {
-        "rating": 101.953,
-        "games": 26,
-        "avg_scored": 110.67,
-        "avg_allowed": 113.5
-      },
-      "Cleveland Cavaliers": {
-        "rating": 90.307,
-        "games": 27,
-        "avg_scored": 112.83,
-        "avg_allowed": 120.25
-      },
-      "Orlando Magic": {
-        "rating": 103.772,
-        "games": 26,
-        "avg_scored": 108.17,
-        "avg_allowed": 104.58
-      },
-      "Charlotte Hornets": {
-        "rating": 97.82,
-        "games": 26,
-        "avg_scored": 105.67,
-        "avg_allowed": 109.5
-      },
-      "Milwaukee Bucks": {
-        "rating": 92.852,
-        "games": 29,
-        "avg_scored": 115.0,
-        "avg_allowed": 121.83
-      },
-      "Denver Nuggets": {
-        "rating": 96.895,
-        "games": 26,
-        "avg_scored": 115.92,
-        "avg_allowed": 119.17
-      },
-      "Chicago Bulls": {
-        "rating": 99.069,
-        "games": 27,
-        "avg_scored": 113.92,
-        "avg_allowed": 113.42
-      },
       "Portland Trail Blazers": {
-        "rating": 96.895,
+        "rating": 96.821,
         "games": 28,
         "avg_scored": 109.67,
         "avg_allowed": 109.67
       },
       "London Lions": {
-        "rating": 56.977,
+        "rating": 56.963,
         "games": 1,
         "avg_scored": 66.0,
         "avg_allowed": 119.0
       },
       "Atlanta Hawks": {
-        "rating": 102.381,
-        "games": 26,
-        "avg_scored": 110.67,
-        "avg_allowed": 107.17
+        "rating": 99.685,
+        "games": 27,
+        "avg_scored": 109.75,
+        "avg_allowed": 107.08
       },
       "Oklahoma City Thunder": {
-        "rating": 100.997,
+        "rating": 101.028,
         "games": 28,
         "avg_scored": 115.42,
         "avg_allowed": 114.25
       },
       "Washington Wizards": {
-        "rating": 96.641,
-        "games": 27,
-        "avg_scored": 108.17,
-        "avg_allowed": 114.33
+        "rating": 94.004,
+        "games": 28,
+        "avg_scored": 106.83,
+        "avg_allowed": 113.25
       },
       "Brooklyn Nets": {
-        "rating": 99.487,
-        "games": 26,
-        "avg_scored": 111.92,
-        "avg_allowed": 117.17
+        "rating": 100.486,
+        "games": 27,
+        "avg_scored": 110.67,
+        "avg_allowed": 114.75
       },
       "New York Knicks": {
-        "rating": 98.095,
-        "games": 28,
-        "avg_scored": 108.42,
-        "avg_allowed": 108.67
+        "rating": 98.91,
+        "games": 29,
+        "avg_scored": 108.58,
+        "avg_allowed": 109.08
       },
       "Minnesota Timberwolves": {
-        "rating": 104.105,
-        "games": 29,
-        "avg_scored": 114.0,
-        "avg_allowed": 107.83
+        "rating": 103.958,
+        "games": 30,
+        "avg_scored": 115.08,
+        "avg_allowed": 108.67
       },
       "Utah Jazz": {
-        "rating": 99.299,
-        "games": 28,
-        "avg_scored": 114.25,
-        "avg_allowed": 113.17
+        "rating": 98.909,
+        "games": 29,
+        "avg_scored": 112.83,
+        "avg_allowed": 114.17
       },
       "San Antonio Spurs": {
-        "rating": 104.837,
+        "rating": 104.973,
         "games": 30,
         "avg_scored": 114.58,
         "avg_allowed": 106.75
       },
+      "Orlando Magic": {
+        "rating": 106.931,
+        "games": 26,
+        "avg_scored": 110.33,
+        "avg_allowed": 104.75
+      },
+      "Cleveland Cavaliers": {
+        "rating": 90.37,
+        "games": 26,
+        "avg_scored": 112.83,
+        "avg_allowed": 120.25
+      },
       "Toronto Raptors": {
-        "rating": 101.461,
-        "games": 27,
-        "avg_scored": 112.25,
-        "avg_allowed": 111.17
+        "rating": 99.965,
+        "games": 28,
+        "avg_scored": 111.5,
+        "avg_allowed": 111.0
       },
       "Indiana Pacers": {
-        "rating": 104.199,
+        "rating": 103.958,
         "games": 27,
         "avg_scored": 115.67,
         "avg_allowed": 115.0
       },
       "Los Angeles Lakers": {
-        "rating": 101.953,
-        "games": 26,
-        "avg_scored": 112.75,
-        "avg_allowed": 109.67
+        "rating": 102.481,
+        "games": 27,
+        "avg_scored": 111.75,
+        "avg_allowed": 108.92
       },
       "Golden State Warriors": {
-        "rating": 100.397,
-        "games": 26,
-        "avg_scored": 106.25,
-        "avg_allowed": 112.67
+        "rating": 100.606,
+        "games": 27,
+        "avg_scored": 109.92,
+        "avg_allowed": 113.67
       },
       "Sacramento Kings": {
-        "rating": 91.612,
+        "rating": 91.676,
         "games": 26,
         "avg_scored": 104.42,
         "avg_allowed": 116.25
       },
       "Miami Heat": {
-        "rating": 105.157,
-        "games": 26,
-        "avg_scored": 120.33,
-        "avg_allowed": 112.58
+        "rating": 104.715,
+        "games": 27,
+        "avg_scored": 119.33,
+        "avg_allowed": 112.83
       },
       "Boston Celtics": {
-        "rating": 106.724,
-        "games": 28,
-        "avg_scored": 106.08,
-        "avg_allowed": 100.67
+        "rating": 109.657,
+        "games": 29,
+        "avg_scored": 108.83,
+        "avg_allowed": 100.5
+      },
+      "Charlotte Hornets": {
+        "rating": 99.569,
+        "games": 26,
+        "avg_scored": 106.83,
+        "avg_allowed": 109.33
       },
       "Phoenix Suns": {
-        "rating": 95.56,
+        "rating": 97.866,
+        "games": 27,
+        "avg_scored": 112.25,
+        "avg_allowed": 112.83
+      },
+      "Dallas Mavericks": {
+        "rating": 104.08,
         "games": 26,
-        "avg_scored": 111.67,
-        "avg_allowed": 112.75
+        "avg_scored": 112.75,
+        "avg_allowed": 111.08
       },
       "New Orleans Pelicans": {
-        "rating": 98.885,
-        "games": 28,
-        "avg_scored": 113.42,
-        "avg_allowed": 115.0
+        "rating": 98.283,
+        "games": 29,
+        "avg_scored": 112.42,
+        "avg_allowed": 116.42
+      },
+      "Milwaukee Bucks": {
+        "rating": 91.894,
+        "games": 29,
+        "avg_scored": 112.83,
+        "avg_allowed": 120.33
+      },
+      "Chicago Bulls": {
+        "rating": 98.682,
+        "games": 27,
+        "avg_scored": 114.33,
+        "avg_allowed": 113.33
       },
       "Detroit Pistons": {
-        "rating": 102.047,
-        "games": 26,
-        "avg_scored": 106.17,
-        "avg_allowed": 102.17
+        "rating": 101.295,
+        "games": 27,
+        "avg_scored": 106.25,
+        "avg_allowed": 103.42
       },
       "LA Clippers": {
-        "rating": 96.482,
+        "rating": 96.468,
         "games": 25,
         "avg_scored": 106.33,
         "avg_allowed": 114.0
       },
-      "Philadelphia 76ers": {
-        "rating": 96.049,
+      "Denver Nuggets": {
+        "rating": 96.79,
+        "games": 25,
+        "avg_scored": 115.92,
+        "avg_allowed": 119.17
+      },
+      "Houston Rockets": {
+        "rating": 104.533,
         "games": 27,
-        "avg_scored": 110.58,
-        "avg_allowed": 112.75
+        "avg_scored": 117.25,
+        "avg_allowed": 111.33
+      },
+      "Philadelphia 76ers": {
+        "rating": 92.523,
+        "games": 28,
+        "avg_scored": 107.75,
+        "avg_allowed": 113.58
       },
       "Memphis Grizzlies": {
-        "rating": 103.309,
-        "games": 27,
-        "avg_scored": 108.42,
-        "avg_allowed": 103.58
+        "rating": 103.418,
+        "games": 28,
+        "avg_scored": 109.33,
+        "avg_allowed": 104.25
       }
     },
     "CFB": {
-      "Oklahoma Sooners": {
-        "rating": 104.648,
-        "games": 1,
-        "avg_scored": 24.0,
-        "avg_allowed": 17.0
-      },
-      "Ole Miss Rebels": {
-        "rating": 95.352,
-        "games": 1,
-        "avg_scored": 17.0,
-        "avg_allowed": 24.0
-      },
       "Army Black Knights": {
         "rating": 101.992,
         "games": 1,
