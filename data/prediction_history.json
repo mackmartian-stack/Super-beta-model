@@ -4063,7 +4063,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
       },
       "first_recorded_at": "2026-12-09T03:18:04.216143+00:00",
-      "result": null
+      "result": {
+        "home_score": 113.0,
+        "away_score": 117.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-16T16:45:33.115554+00:00"
+      }
     },
     "NBA:401937108": {
       "forecast": {
@@ -4126,7 +4132,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
       },
       "first_recorded_at": "2026-12-09T20:01:16.487791+00:00",
-      "result": null
+      "result": {
+        "home_score": 111.0,
+        "away_score": 120.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-16T16:45:33.115562+00:00"
+      }
     },
     "NBA:401910128": {
       "forecast": {
@@ -4489,6 +4501,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
       },
       "first_recorded_at": "2026-12-16T01:58:34.985281+00:00",
+      "result": null
+    },
+    "NBA:401910130": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910130",
+        "date": "2026-12-18T00:00Z",
+        "home_team": "Indiana Pacers",
+        "away_team": "Portland Trail Blazers",
+        "predicted_winner": "Indiana Pacers",
+        "home_win_probability": 0.7843,
+        "away_win_probability": 0.2157,
+        "projected_home_margin": 10.33,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
+      },
+      "first_recorded_at": "2026-12-16T16:45:33.073230+00:00",
       "result": null
     }
   },

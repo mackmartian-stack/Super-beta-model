@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:56:25.872460+00:00",
+  "generated_at": "2026-12-16T16:44:22.269635+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4807,6 +4807,50 @@
       "away_score": 103.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874403",
+      "date": "2026-12-15T22:30Z",
+      "home_team": "Tulsa Golden Hurricane",
+      "away_team": "Kennesaw State Owls",
+      "home_score": 29.0,
+      "away_score": 23.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910115",
+      "date": "2026-12-16T01:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "home_score": 113.0,
+      "away_score": 117.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874404",
+      "date": "2026-12-16T02:00Z",
+      "home_team": "North Texas Mean Green",
+      "away_team": "Buffalo Bulls",
+      "home_score": 44.0,
+      "away_score": 35.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910116",
+      "date": "2026-12-16T04:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_score": 111.0,
+      "away_score": 120.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
     }
   ]
 }
