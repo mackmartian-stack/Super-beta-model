@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:46:25.736533+00:00",
+  "generated_at": "2026-12-17T12:26:57.644812+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5025,6 +5025,17 @@
       "away_team": "Milwaukee Bucks",
       "home_score": 122.0,
       "away_score": 111.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910129",
+      "date": "2026-12-17T02:47Z",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Los Angeles Lakers",
+      "home_score": 118.0,
+      "away_score": 121.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
     }
