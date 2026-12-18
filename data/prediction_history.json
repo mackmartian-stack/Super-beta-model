@@ -4537,7 +4537,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
       },
       "first_recorded_at": "2026-12-16T01:58:34.985281+00:00",
-      "result": null
+      "result": {
+        "home_score": 111.0,
+        "away_score": 108.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-18T04:05:22.122313+00:00"
+      }
     },
     "NBA:401910130": {
       "forecast": {
@@ -4554,7 +4560,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
       },
       "first_recorded_at": "2026-12-16T16:45:33.073230+00:00",
-      "result": null
+      "result": {
+        "home_score": 100.0,
+        "away_score": 108.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-18T04:05:22.122303+00:00"
+      }
     },
     "NBA:401910175": {
       "forecast": {
