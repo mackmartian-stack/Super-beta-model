@@ -593,6 +593,28 @@
       "away_rating": 98.452,
       "home_advantage_points": 2.0,
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401909097",
+      "date": "2026-12-25T17:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "home_rating": 99.22,
+      "away_rating": 104.902,
+      "home_advantage_points": 2.0,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401909098",
+      "date": "2026-12-25T19:30Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "home_rating": 109.111,
+      "away_rating": 103.578,
+      "home_advantage_points": 2.0,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     }
   ],
   "players": [
@@ -2473,11 +2495,11 @@
       "player": "Daniel Gafford",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 14.8571,
+      "per_opportunity_rate": 17.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2485,11 +2507,11 @@
       "player": "Daniel Gafford",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
-      "per_opportunity_rate": 7.8571,
+      "per_opportunity_rate": 9.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2497,11 +2519,11 @@
       "player": "Daniel Gafford",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 1.8571,
+      "per_opportunity_rate": 1.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2509,11 +2531,11 @@
       "player": "Daniel Gafford",
       "team": "Dallas Mavericks",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.8571,
+      "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2521,11 +2543,11 @@
       "player": "Morez Johnson Jr.",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 6.8571,
+      "per_opportunity_rate": 6.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2533,11 +2555,11 @@
       "player": "Morez Johnson Jr.",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.2857,
+      "per_opportunity_rate": 4.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2545,11 +2567,11 @@
       "player": "Morez Johnson Jr.",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 1.2857,
+      "per_opportunity_rate": 1.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2561,7 +2583,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2569,11 +2591,11 @@
       "player": "Cooper Flagg",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 28.1429,
+      "per_opportunity_rate": 30.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2581,11 +2603,11 @@
       "player": "Cooper Flagg",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
-      "per_opportunity_rate": 8.1429,
+      "per_opportunity_rate": 8.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2593,11 +2615,11 @@
       "player": "Cooper Flagg",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 10.0,
+      "per_opportunity_rate": 10.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2605,11 +2627,11 @@
       "player": "Cooper Flagg",
       "team": "Dallas Mavericks",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.2857,
+      "per_opportunity_rate": 1.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2617,167 +2639,167 @@
       "player": "Zaccharie Risacher",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 8.7143,
+      "per_opportunity_rate": 9.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
       "sport": "NBA",
       "player": "Zaccharie Risacher",
-      "team": "Dallas Mavericks",
-      "stat": "rebounds",
-      "per_opportunity_rate": 2.4286,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Zaccharie Risacher",
-      "team": "Dallas Mavericks",
-      "stat": "assists",
-      "per_opportunity_rate": 0.8571,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Zaccharie Risacher",
-      "team": "Dallas Mavericks",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Naji Marshall",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "per_opportunity_rate": 9.1429,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Naji Marshall",
-      "team": "Dallas Mavericks",
-      "stat": "rebounds",
-      "per_opportunity_rate": 2.1429,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Naji Marshall",
-      "team": "Dallas Mavericks",
-      "stat": "assists",
-      "per_opportunity_rate": 1.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Naji Marshall",
-      "team": "Dallas Mavericks",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.7143,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Santi Aldama",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "per_opportunity_rate": 9.7143,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Santi Aldama",
-      "team": "Dallas Mavericks",
-      "stat": "rebounds",
-      "per_opportunity_rate": 4.1429,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Santi Aldama",
-      "team": "Dallas Mavericks",
-      "stat": "assists",
-      "per_opportunity_rate": 1.7143,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Santi Aldama",
-      "team": "Dallas Mavericks",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.1429,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Moussa Cisse",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "per_opportunity_rate": 1.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Moussa Cisse",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
       "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Zaccharie Risacher",
+      "team": "Dallas Mavericks",
+      "stat": "assists",
+      "per_opportunity_rate": 0.8333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Zaccharie Risacher",
+      "team": "Dallas Mavericks",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 1.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Naji Marshall",
+      "team": "Dallas Mavericks",
+      "stat": "points",
+      "per_opportunity_rate": 9.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Naji Marshall",
+      "team": "Dallas Mavericks",
+      "stat": "rebounds",
+      "per_opportunity_rate": 2.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Naji Marshall",
+      "team": "Dallas Mavericks",
+      "stat": "assists",
+      "per_opportunity_rate": 1.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Naji Marshall",
+      "team": "Dallas Mavericks",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 0.8333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Santi Aldama",
+      "team": "Dallas Mavericks",
+      "stat": "points",
+      "per_opportunity_rate": 8.5,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Santi Aldama",
+      "team": "Dallas Mavericks",
+      "stat": "rebounds",
+      "per_opportunity_rate": 4.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Santi Aldama",
+      "team": "Dallas Mavericks",
+      "stat": "assists",
+      "per_opportunity_rate": 2.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Santi Aldama",
+      "team": "Dallas Mavericks",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 1.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Moussa Cisse",
+      "team": "Dallas Mavericks",
+      "stat": "points",
+      "per_opportunity_rate": 1.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 3,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Moussa Cisse",
+      "team": "Dallas Mavericks",
+      "stat": "rebounds",
+      "per_opportunity_rate": 3.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2789,7 +2811,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2801,54 +2823,6 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Marcus Sasser",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Marcus Sasser",
-      "team": "Dallas Mavericks",
-      "stat": "rebounds",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Marcus Sasser",
-      "team": "Dallas Mavericks",
-      "stat": "assists",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Marcus Sasser",
-      "team": "Dallas Mavericks",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
@@ -2857,71 +2831,71 @@
       "player": "Max Christie",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 5.5714,
+      "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
       "sport": "NBA",
       "player": "Max Christie",
-      "team": "Dallas Mavericks",
-      "stat": "rebounds",
-      "per_opportunity_rate": 1.4286,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Max Christie",
-      "team": "Dallas Mavericks",
-      "stat": "assists",
-      "per_opportunity_rate": 0.2857,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Max Christie",
-      "team": "Dallas Mavericks",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.5714,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Walter Clayton Jr.",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "per_opportunity_rate": 6.2857,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Walter Clayton Jr.",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Max Christie",
+      "team": "Dallas Mavericks",
+      "stat": "assists",
+      "per_opportunity_rate": 0.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Max Christie",
+      "team": "Dallas Mavericks",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 1.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Walter Clayton Jr.",
+      "team": "Dallas Mavericks",
+      "stat": "points",
+      "per_opportunity_rate": 7.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Walter Clayton Jr.",
+      "team": "Dallas Mavericks",
+      "stat": "rebounds",
+      "per_opportunity_rate": 0.8333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2929,11 +2903,11 @@
       "player": "Walter Clayton Jr.",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 1.7143,
+      "per_opportunity_rate": 1.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2941,11 +2915,11 @@
       "player": "Walter Clayton Jr.",
       "team": "Dallas Mavericks",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.1429,
+      "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -6459,7 +6433,7 @@
       "stat": "points",
       "per_opportunity_rate": 23.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6471,7 +6445,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 12.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6483,7 +6457,7 @@
       "stat": "assists",
       "per_opportunity_rate": 5.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6495,7 +6469,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6507,7 +6481,7 @@
       "stat": "points",
       "per_opportunity_rate": 20.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6519,7 +6493,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 8.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6531,7 +6505,7 @@
       "stat": "assists",
       "per_opportunity_rate": 3.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6543,7 +6517,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6555,7 +6529,7 @@
       "stat": "points",
       "per_opportunity_rate": 14.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6567,7 +6541,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6579,7 +6553,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6591,7 +6565,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 3.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6603,7 +6577,7 @@
       "stat": "points",
       "per_opportunity_rate": 13.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6615,7 +6589,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6627,7 +6601,7 @@
       "stat": "assists",
       "per_opportunity_rate": 9.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6639,7 +6613,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6651,7 +6625,7 @@
       "stat": "points",
       "per_opportunity_rate": 8.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6663,7 +6637,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6675,7 +6649,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6687,7 +6661,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6699,7 +6673,7 @@
       "stat": "points",
       "per_opportunity_rate": 7.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6711,7 +6685,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6723,7 +6697,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6735,7 +6709,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6747,7 +6721,7 @@
       "stat": "points",
       "per_opportunity_rate": 7.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6759,7 +6733,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 5.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6771,7 +6745,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6783,7 +6757,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6795,7 +6769,7 @@
       "stat": "points",
       "per_opportunity_rate": 6.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6807,7 +6781,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6819,7 +6793,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6831,7 +6805,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6843,7 +6817,7 @@
       "stat": "points",
       "per_opportunity_rate": 1.8,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6855,7 +6829,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6867,7 +6841,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6879,7 +6853,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.2,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6891,7 +6865,7 @@
       "stat": "points",
       "per_opportunity_rate": 12.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6903,7 +6877,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6915,7 +6889,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -6927,7 +6901,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7467,7 +7441,7 @@
       "stat": "points",
       "per_opportunity_rate": 19.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7479,7 +7453,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 7.2,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7491,7 +7465,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.8,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7503,7 +7477,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 3.4,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7515,7 +7489,7 @@
       "stat": "points",
       "per_opportunity_rate": 20.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7527,7 +7501,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 12.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7539,7 +7513,7 @@
       "stat": "assists",
       "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7551,7 +7525,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7563,7 +7537,7 @@
       "stat": "points",
       "per_opportunity_rate": 11.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7575,7 +7549,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 5.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7587,7 +7561,7 @@
       "stat": "assists",
       "per_opportunity_rate": 4.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7599,7 +7573,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7611,7 +7585,7 @@
       "stat": "points",
       "per_opportunity_rate": 17.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7623,7 +7597,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7635,7 +7609,7 @@
       "stat": "assists",
       "per_opportunity_rate": 4.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7647,7 +7621,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7659,7 +7633,7 @@
       "stat": "points",
       "per_opportunity_rate": 23.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7671,7 +7645,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7683,7 +7657,7 @@
       "stat": "assists",
       "per_opportunity_rate": 6.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7695,7 +7669,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7707,7 +7681,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7719,7 +7693,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7731,7 +7705,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7743,7 +7717,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7755,7 +7729,7 @@
       "stat": "points",
       "per_opportunity_rate": 3.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7767,7 +7741,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7779,7 +7753,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7791,7 +7765,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7803,7 +7777,7 @@
       "stat": "points",
       "per_opportunity_rate": 12.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7815,7 +7789,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7827,7 +7801,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7839,7 +7813,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7851,7 +7825,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7863,7 +7837,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7875,7 +7849,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7887,7 +7861,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7899,7 +7873,7 @@
       "stat": "points",
       "per_opportunity_rate": 4.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7911,7 +7885,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 0.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7923,7 +7897,7 @@
       "stat": "assists",
       "per_opportunity_rate": 3.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -7935,7 +7909,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.25,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -9481,11 +9455,11 @@
       "player": "Kyrie Irving",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 13.8,
+      "per_opportunity_rate": 13.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -9493,11 +9467,11 @@
       "player": "Kyrie Irving",
       "team": "Dallas Mavericks",
       "stat": "rebounds",
-      "per_opportunity_rate": 3.4,
+      "per_opportunity_rate": 3.75,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -9505,11 +9479,11 @@
       "player": "Kyrie Irving",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 5.6,
+      "per_opportunity_rate": 6.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -9517,11 +9491,11 @@
       "player": "Kyrie Irving",
       "team": "Dallas Mavericks",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.8,
+      "per_opportunity_rate": 0.75,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -10011,7 +9985,7 @@
       "stat": "points",
       "per_opportunity_rate": 4.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10023,7 +9997,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 4.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10035,7 +10009,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10047,7 +10021,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10059,7 +10033,7 @@
       "stat": "points",
       "per_opportunity_rate": 35.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10071,7 +10045,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 12.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10083,7 +10057,7 @@
       "stat": "assists",
       "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10095,7 +10069,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10107,7 +10081,7 @@
       "stat": "points",
       "per_opportunity_rate": 13.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10119,7 +10093,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10131,7 +10105,7 @@
       "stat": "assists",
       "per_opportunity_rate": 2.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10143,7 +10117,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10155,7 +10129,7 @@
       "stat": "points",
       "per_opportunity_rate": 18.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10167,7 +10141,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 5.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10179,7 +10153,7 @@
       "stat": "assists",
       "per_opportunity_rate": 6.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10191,7 +10165,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10203,7 +10177,7 @@
       "stat": "points",
       "per_opportunity_rate": 19.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10215,7 +10189,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.2,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10227,7 +10201,7 @@
       "stat": "assists",
       "per_opportunity_rate": 4.4,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10239,7 +10213,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10251,7 +10225,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10263,7 +10237,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10275,7 +10249,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10287,7 +10261,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10299,7 +10273,7 @@
       "stat": "points",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10311,7 +10285,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10323,7 +10297,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10335,7 +10309,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10347,7 +10321,7 @@
       "stat": "points",
       "per_opportunity_rate": 4.7143,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10359,7 +10333,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10371,7 +10345,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10383,7 +10357,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.8571,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10395,7 +10369,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.8,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10407,7 +10381,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 4.2,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10419,7 +10393,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10431,7 +10405,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10443,7 +10417,7 @@
       "stat": "points",
       "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10455,7 +10429,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10467,7 +10441,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10479,7 +10453,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10491,7 +10465,7 @@
       "stat": "points",
       "per_opportunity_rate": 5.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10503,7 +10477,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10515,7 +10489,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -10527,7 +10501,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -11497,11 +11471,11 @@
       "player": "Jayson Tatum",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 26.4286,
+      "per_opportunity_rate": 27.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11509,11 +11483,11 @@
       "player": "Jayson Tatum",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 9.2857,
+      "per_opportunity_rate": 9.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11521,11 +11495,11 @@
       "player": "Jayson Tatum",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 7.1429,
+      "per_opportunity_rate": 6.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11533,11 +11507,11 @@
       "player": "Jayson Tatum",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 3.1429,
+      "per_opportunity_rate": 3.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11545,11 +11519,11 @@
       "player": "Sam Hauser",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 8.125,
+      "per_opportunity_rate": 8.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11557,11 +11531,11 @@
       "player": "Sam Hauser",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.375,
+      "per_opportunity_rate": 2.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11569,11 +11543,11 @@
       "player": "Sam Hauser",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 1.5,
+      "per_opportunity_rate": 1.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11581,11 +11555,11 @@
       "player": "Sam Hauser",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.125,
+      "per_opportunity_rate": 2.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11595,9 +11569,9 @@
       "stat": "points",
       "per_opportunity_rate": 12.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11605,11 +11579,11 @@
       "player": "Neemias Queta",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 6.2857,
+      "per_opportunity_rate": 6.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11617,11 +11591,11 @@
       "player": "Neemias Queta",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 2.8571,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11629,9 +11603,21 @@
       "player": "Neemias Queta",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.5714,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jordan Walsh",
+      "team": "Boston Celtics",
+      "stat": "points",
+      "per_opportunity_rate": 7.4286,
+      "projected_opportunities": 1,
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -11640,24 +11626,12 @@
       "sport": "NBA",
       "player": "Jordan Walsh",
       "team": "Boston Celtics",
-      "stat": "points",
-      "per_opportunity_rate": 8.625,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jordan Walsh",
-      "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 3.125,
+      "per_opportunity_rate": 3.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11665,11 +11639,11 @@
       "player": "Jordan Walsh",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 0.25,
+      "per_opportunity_rate": 0.2857,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11677,11 +11651,11 @@
       "player": "Jordan Walsh",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.5,
+      "per_opportunity_rate": 1.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11689,11 +11663,11 @@
       "player": "Mitchell Robinson",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 5.7143,
+      "per_opportunity_rate": 5.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11701,11 +11675,11 @@
       "player": "Mitchell Robinson",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 7.2857,
+      "per_opportunity_rate": 7.1667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11713,11 +11687,11 @@
       "player": "Mitchell Robinson",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 0.4286,
+      "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11727,9 +11701,9 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11737,11 +11711,11 @@
       "player": "Mike Conley",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 5.2,
+      "per_opportunity_rate": 5.25,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11749,11 +11723,11 @@
       "player": "Mike Conley",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.4,
+      "per_opportunity_rate": 1.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11761,11 +11735,11 @@
       "player": "Mike Conley",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 4.8,
+      "per_opportunity_rate": 4.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11773,11 +11747,11 @@
       "player": "Mike Conley",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.8,
+      "per_opportunity_rate": 0.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11785,11 +11759,11 @@
       "player": "Ron Harper Jr.",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 3.8,
+      "per_opportunity_rate": 4.25,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11797,35 +11771,35 @@
       "player": "Ron Harper Jr.",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 0.8,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Ron Harper Jr.",
-      "team": "Boston Celtics",
-      "stat": "assists",
-      "per_opportunity_rate": 0.6,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Ron Harper Jr.",
-      "team": "Boston Celtics",
-      "stat": "three_pointers_made",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Ron Harper Jr.",
+      "team": "Boston Celtics",
+      "stat": "assists",
+      "per_opportunity_rate": 0.75,
+      "projected_opportunities": 1,
+      "date": "2026-12-25T19:30Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 4,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Ron Harper Jr.",
+      "team": "Boston Celtics",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 1.25,
+      "projected_opportunities": 1,
+      "date": "2026-12-25T19:30Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11833,11 +11807,11 @@
       "player": "Baylor Scheierman",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 11.5,
+      "per_opportunity_rate": 10.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11845,11 +11819,11 @@
       "player": "Baylor Scheierman",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 6.5,
+      "per_opportunity_rate": 6.5714,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11857,11 +11831,11 @@
       "player": "Baylor Scheierman",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 2.5,
+      "per_opportunity_rate": 2.4286,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11869,11 +11843,11 @@
       "player": "Baylor Scheierman",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.25,
+      "per_opportunity_rate": 2.1429,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 8,
+      "sample_games": 7,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11881,11 +11855,11 @@
       "player": "Hugo Gonzalez",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 4.1429,
+      "per_opportunity_rate": 3.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11893,11 +11867,11 @@
       "player": "Hugo Gonzalez",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 3.5714,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11905,11 +11879,11 @@
       "player": "Hugo Gonzalez",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 1.1429,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11917,11 +11891,11 @@
       "player": "Hugo Gonzalez",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.5714,
+      "per_opportunity_rate": 0.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16251,7 +16225,7 @@
       "stat": "points",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16263,7 +16237,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16275,7 +16249,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16287,7 +16261,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16299,7 +16273,7 @@
       "stat": "points",
       "per_opportunity_rate": 5.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16311,7 +16285,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16323,7 +16297,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16335,7 +16309,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16393,11 +16367,11 @@
       "player": "P.J. Washington",
       "team": "Dallas Mavericks",
       "stat": "points",
-      "per_opportunity_rate": 15.4,
+      "per_opportunity_rate": 16.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16409,7 +16383,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16417,11 +16391,11 @@
       "player": "P.J. Washington",
       "team": "Dallas Mavericks",
       "stat": "assists",
-      "per_opportunity_rate": 1.0,
+      "per_opportunity_rate": 0.75,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16429,11 +16403,11 @@
       "player": "P.J. Washington",
       "team": "Dallas Mavericks",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.8,
+      "per_opportunity_rate": 3.25,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16539,7 +16513,7 @@
       "stat": "points",
       "per_opportunity_rate": 15.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16551,7 +16525,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 5.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16563,7 +16537,7 @@
       "stat": "assists",
       "per_opportunity_rate": 4.4,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16575,7 +16549,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16585,11 +16559,11 @@
       "player": "Derrick White",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 17.4286,
+      "per_opportunity_rate": 18.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16597,11 +16571,11 @@
       "player": "Derrick White",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.5714,
+      "per_opportunity_rate": 2.8333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16609,11 +16583,11 @@
       "player": "Derrick White",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 5.7143,
+      "per_opportunity_rate": 5.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16621,11 +16595,11 @@
       "player": "Derrick White",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.8571,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16633,11 +16607,11 @@
       "player": "Luka Garza",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 5.2,
+      "per_opportunity_rate": 6.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16647,9 +16621,9 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16657,11 +16631,11 @@
       "player": "Luka Garza",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 0.8,
+      "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16669,11 +16643,11 @@
       "player": "Luka Garza",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.6,
+      "per_opportunity_rate": 0.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16971,7 +16945,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16983,7 +16957,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 1.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -16995,7 +16969,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17007,7 +16981,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17403,7 +17377,7 @@
       "stat": "points",
       "per_opportunity_rate": 2.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17415,7 +17389,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17427,7 +17401,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17439,7 +17413,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17451,7 +17425,7 @@
       "stat": "points",
       "per_opportunity_rate": 3.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17463,7 +17437,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 2.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17475,7 +17449,7 @@
       "stat": "assists",
       "per_opportunity_rate": 0.6,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17487,7 +17461,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.4,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17739,7 +17713,7 @@
       "stat": "points",
       "per_opportunity_rate": 13.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17751,7 +17725,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 5.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17763,7 +17737,7 @@
       "stat": "assists",
       "per_opportunity_rate": 7.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17775,7 +17749,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -17785,11 +17759,11 @@
       "player": "Payton Pritchard",
       "team": "Boston Celtics",
       "stat": "points",
-      "per_opportunity_rate": 16.6,
+      "per_opportunity_rate": 16.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17797,11 +17771,11 @@
       "player": "Payton Pritchard",
       "team": "Boston Celtics",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.6,
+      "per_opportunity_rate": 1.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17809,11 +17783,11 @@
       "player": "Payton Pritchard",
       "team": "Boston Celtics",
       "stat": "assists",
-      "per_opportunity_rate": 3.8,
+      "per_opportunity_rate": 4.25,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17821,11 +17795,11 @@
       "player": "Payton Pritchard",
       "team": "Boston Celtics",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.0,
+      "per_opportunity_rate": 1.5,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T19:30Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -18219,7 +18193,7 @@
       "stat": "points",
       "per_opportunity_rate": 4.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18231,7 +18205,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.75,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18243,7 +18217,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18255,7 +18229,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 1.25,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18267,7 +18241,7 @@
       "stat": "points",
       "per_opportunity_rate": 5.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18279,7 +18253,7 @@
       "stat": "rebounds",
       "per_opportunity_rate": 3.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18291,7 +18265,7 @@
       "stat": "assists",
       "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18303,7 +18277,7 @@
       "stat": "three_pointers_made",
       "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
-      "date": "2026-12-24T00:30Z",
+      "date": "2026-12-25T17:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -18453,7 +18427,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-18T12:01:51.540230+00:00",
+  "generated_at": "2026-12-18T21:38:01.623035+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",

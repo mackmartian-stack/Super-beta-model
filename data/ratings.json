@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:01:51.540230+00:00",
+  "generated_at": "2026-12-18T21:38:01.623035+00:00",
   "ratings": {
     "NFL": {
       "Los Angeles Rams": {
@@ -479,6 +479,18 @@
         "games": 1,
         "avg_scored": 7.0,
         "avg_allowed": 38.0
+      },
+      "Florida Atlantic Owls": {
+        "rating": 83.4,
+        "games": 1,
+        "avg_scored": 17.0,
+        "avg_allowed": 42.0
+      },
+      "UConn Huskies": {
+        "rating": 116.6,
+        "games": 1,
+        "avg_scored": 42.0,
+        "avg_allowed": 17.0
       }
     }
   },

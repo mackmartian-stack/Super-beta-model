@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:01:51.540230+00:00",
+  "generated_at": "2026-12-18T21:38:01.623035+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4983,6 +4983,17 @@
       "away_score": 122.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874405",
+      "date": "2026-12-18T16:00Z",
+      "home_team": "Florida Atlantic Owls",
+      "away_team": "UConn Huskies",
+      "home_score": 17.0,
+      "away_score": 42.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218&limit=500&groups=80"
     }
   ]
 }

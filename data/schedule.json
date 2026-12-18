@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T12:01:51.540230+00:00",
+  "collected_at": "2026-12-18T21:38:01.623035+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4084,7 +4084,7 @@
       "date": "2026-12-18T16:00Z",
       "home_team": "Florida Atlantic Owls",
       "away_team": "UConn Huskies",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218&limit=500&groups=80"
     },
     {
@@ -4093,7 +4093,7 @@
       "date": "2026-12-18T19:30Z",
       "home_team": "Alabama Crimson Tide",
       "away_team": "Cincinnati Bearcats",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218&limit=500&groups=80"
     },
     {
