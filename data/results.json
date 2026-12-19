@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:34:47.947704+00:00",
+  "generated_at": "2026-12-19T20:54:28.131749+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5192,6 +5192,17 @@
       "away_score": 111.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874296",
+      "date": "2026-12-19T17:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Iowa Hawkeyes",
+      "home_score": 24.0,
+      "away_score": 25.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219&limit=500&groups=80"
     }
   ]
 }

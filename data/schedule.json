@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T16:34:47.947704+00:00",
+  "collected_at": "2026-12-19T20:54:28.131749+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4255,7 +4255,7 @@
       "date": "2026-12-19T17:00Z",
       "home_team": "Tennessee Volunteers",
       "away_team": "Iowa Hawkeyes",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219&limit=500&groups=80"
     },
     {
@@ -4264,7 +4264,7 @@
       "date": "2026-12-19T20:30Z",
       "home_team": "Texas Longhorns",
       "away_team": "Boise State Broncos",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219&limit=500&groups=80"
     },
     {

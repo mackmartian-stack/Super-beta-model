@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:34:47.947704+00:00",
+  "generated_at": "2026-12-19T20:54:28.131749+00:00",
   "ratings": {
     "NFL": {
       "Denver Broncos": {
@@ -575,6 +575,18 @@
         "games": 1,
         "avg_scored": 21.0,
         "avg_allowed": 31.0
+      },
+      "Tennessee Volunteers": {
+        "rating": 99.336,
+        "games": 1,
+        "avg_scored": 24.0,
+        "avg_allowed": 25.0
+      },
+      "Iowa Hawkeyes": {
+        "rating": 100.664,
+        "games": 1,
+        "avg_scored": 25.0,
+        "avg_allowed": 24.0
       }
     }
   },
