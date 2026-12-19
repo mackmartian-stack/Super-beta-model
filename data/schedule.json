@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T03:59:10.143702+00:00",
+  "collected_at": "2026-12-19T11:31:39.942328+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4192,7 +4192,7 @@
       "date": "2026-12-19T01:00Z",
       "home_team": "BYU Cougars",
       "away_team": "Indiana Hoosiers",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218&limit=500&groups=80"
     },
     {

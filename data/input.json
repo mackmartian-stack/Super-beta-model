@@ -2588,11 +2588,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 23.2857,
+      "per_opportunity_rate": 23.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2600,11 +2600,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.4286,
+      "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2612,11 +2612,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 1.7143,
+      "per_opportunity_rate": 1.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2624,11 +2624,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.2857,
+      "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2636,11 +2636,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 17.1429,
+      "per_opportunity_rate": 17.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2648,11 +2648,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 5.5714,
+      "per_opportunity_rate": 5.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2660,11 +2660,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 2.4286,
+      "per_opportunity_rate": 2.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2672,11 +2672,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.1429,
+      "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2684,11 +2684,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 9.4286,
+      "per_opportunity_rate": 9.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2696,11 +2696,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 8.7143,
+      "per_opportunity_rate": 8.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2708,11 +2708,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 1.0,
+      "per_opportunity_rate": 1.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2724,7 +2724,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2732,11 +2732,11 @@
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 30.0,
+      "per_opportunity_rate": 29.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2744,11 +2744,11 @@
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.8571,
+      "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2756,11 +2756,11 @@
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 4.4286,
+      "per_opportunity_rate": 4.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2768,11 +2768,11 @@
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.5714,
+      "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2828,11 +2828,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 3.2857,
+      "per_opportunity_rate": 3.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2840,11 +2840,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 3.5714,
+      "per_opportunity_rate": 3.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2852,11 +2852,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 2.2857,
+      "per_opportunity_rate": 2.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2868,7 +2868,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2876,131 +2876,131 @@
       "player": "Ryan Dunn",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 4.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Ryan Dunn",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 4.4286,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Ryan Dunn",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 1.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Ryan Dunn",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.5714,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Rasheer Fleming",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 1.5714,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Rasheer Fleming",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 0.7143,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Rasheer Fleming",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Rasheer Fleming",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.1429,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jordan Goodwin",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 5.8571,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jordan Goodwin",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 5.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jordan Goodwin",
-      "team": "Phoenix Suns",
-      "stat": "assists",
       "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Ryan Dunn",
+      "team": "Phoenix Suns",
+      "stat": "rebounds",
+      "per_opportunity_rate": 4.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Ryan Dunn",
+      "team": "Phoenix Suns",
+      "stat": "assists",
+      "per_opportunity_rate": 1.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Ryan Dunn",
+      "team": "Phoenix Suns",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 0.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "stat": "points",
+      "per_opportunity_rate": 1.8333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "stat": "rebounds",
+      "per_opportunity_rate": 0.6667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "stat": "assists",
+      "per_opportunity_rate": 0.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 0.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jordan Goodwin",
+      "team": "Phoenix Suns",
+      "stat": "points",
+      "per_opportunity_rate": 6.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jordan Goodwin",
+      "team": "Phoenix Suns",
+      "stat": "rebounds",
+      "per_opportunity_rate": 4.6667,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jordan Goodwin",
+      "team": "Phoenix Suns",
+      "stat": "assists",
+      "per_opportunity_rate": 2.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -3012,7 +3012,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -3020,11 +3020,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 3.2857,
+      "per_opportunity_rate": 3.8333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -3032,11 +3032,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.1429,
+      "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -3044,11 +3044,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 1.8571,
+      "per_opportunity_rate": 2.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -3056,11 +3056,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.1429,
+      "per_opportunity_rate": 0.1667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4316,11 +4316,11 @@
       "player": "Domantas Sabonis",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 12.3333,
+      "per_opportunity_rate": 10.6,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4328,11 +4328,11 @@
       "player": "Domantas Sabonis",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 12.1667,
+      "per_opportunity_rate": 12.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4340,11 +4340,11 @@
       "player": "Domantas Sabonis",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 2.8333,
+      "per_opportunity_rate": 2.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4356,7 +4356,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4364,11 +4364,11 @@
       "player": "De'Andre Hunter",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 16.6667,
+      "per_opportunity_rate": 18.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4376,11 +4376,11 @@
       "player": "De'Andre Hunter",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 5.1667,
+      "per_opportunity_rate": 5.8,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4392,7 +4392,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4400,11 +4400,11 @@
       "player": "De'Andre Hunter",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.6667,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4412,11 +4412,11 @@
       "player": "Precious Achiuwa",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 10.1667,
+      "per_opportunity_rate": 11.8,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4424,11 +4424,11 @@
       "player": "Precious Achiuwa",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 6.5,
+      "per_opportunity_rate": 7.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4436,11 +4436,11 @@
       "player": "Precious Achiuwa",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 1.0,
+      "per_opportunity_rate": 1.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4448,11 +4448,11 @@
       "player": "Precious Achiuwa",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.1667,
+      "per_opportunity_rate": 0.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4508,11 +4508,11 @@
       "player": "Darius Acuff Jr.",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 23.3333,
+      "per_opportunity_rate": 23.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4520,11 +4520,11 @@
       "player": "Darius Acuff Jr.",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.1667,
+      "per_opportunity_rate": 4.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4532,11 +4532,11 @@
       "player": "Darius Acuff Jr.",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 6.5,
+      "per_opportunity_rate": 7.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4544,23 +4544,23 @@
       "player": "Darius Acuff Jr.",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
+      "per_opportunity_rate": 2.8,
+      "projected_opportunities": 1,
+      "date": "2026-12-24T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Leaky Black",
+      "team": "Sacramento Kings",
+      "stat": "points",
       "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Leaky Black",
-      "team": "Sacramento Kings",
-      "stat": "points",
-      "per_opportunity_rate": 4.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T03:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4568,11 +4568,11 @@
       "player": "Leaky Black",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.6667,
+      "per_opportunity_rate": 2.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4580,11 +4580,11 @@
       "player": "Leaky Black",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 1.3333,
+      "per_opportunity_rate": 1.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4592,11 +4592,11 @@
       "player": "Leaky Black",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.1667,
+      "per_opportunity_rate": 0.0,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4604,11 +4604,11 @@
       "player": "Maxime Raynaud",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 8.8333,
+      "per_opportunity_rate": 9.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4616,11 +4616,11 @@
       "player": "Maxime Raynaud",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.3333,
+      "per_opportunity_rate": 4.8,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4628,11 +4628,11 @@
       "player": "Maxime Raynaud",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 2.6667,
+      "per_opportunity_rate": 2.8,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4640,11 +4640,11 @@
       "player": "Maxime Raynaud",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.3333,
+      "per_opportunity_rate": 0.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4652,11 +4652,11 @@
       "player": "Gabe Vincent",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 3.8333,
+      "per_opportunity_rate": 3.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4664,11 +4664,11 @@
       "player": "Gabe Vincent",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 0.6667,
+      "per_opportunity_rate": 0.8,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4676,11 +4676,11 @@
       "player": "Gabe Vincent",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 2.3333,
+      "per_opportunity_rate": 2.6,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4688,11 +4688,11 @@
       "player": "Gabe Vincent",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.6667,
+      "per_opportunity_rate": 0.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4748,11 +4748,11 @@
       "player": "Emanuel Sharp",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 6.3333,
+      "per_opportunity_rate": 4.2,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4760,11 +4760,11 @@
       "player": "Emanuel Sharp",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.0,
+      "per_opportunity_rate": 1.6,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4772,11 +4772,11 @@
       "player": "Emanuel Sharp",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 0.5,
+      "per_opportunity_rate": 0.4,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -4784,11 +4784,11 @@
       "player": "Emanuel Sharp",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.0,
+      "per_opportunity_rate": 0.6,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15356,11 +15356,11 @@
       "player": "Keegan Murray",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 9.5,
+      "per_opportunity_rate": 10.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15372,7 +15372,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15380,11 +15380,11 @@
       "player": "Keegan Murray",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 1.75,
+      "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15392,11 +15392,11 @@
       "player": "Keegan Murray",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.75,
+      "per_opportunity_rate": 2.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15404,11 +15404,11 @@
       "player": "Dylan Cardwell",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 0.5,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15416,11 +15416,11 @@
       "player": "Dylan Cardwell",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 0.75,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15432,7 +15432,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15444,7 +15444,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15452,11 +15452,11 @@
       "player": "Daeqwon Plowden",
       "team": "Sacramento Kings",
       "stat": "points",
-      "per_opportunity_rate": 3.25,
+      "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15464,11 +15464,11 @@
       "player": "Daeqwon Plowden",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.25,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15476,11 +15476,11 @@
       "player": "Daeqwon Plowden",
       "team": "Sacramento Kings",
       "stat": "assists",
-      "per_opportunity_rate": 0.5,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15488,11 +15488,11 @@
       "player": "Daeqwon Plowden",
       "team": "Sacramento Kings",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.5,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16217,54 +16217,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Duop Reath",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 0.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Duop Reath",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 1.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Duop Reath",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Duop Reath",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-24T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
       "player": "Pat Spencer",
       "team": "Phoenix Suns",
       "stat": "points",
@@ -16272,7 +16224,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16280,11 +16232,11 @@
       "player": "Pat Spencer",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 0.25,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16292,11 +16244,11 @@
       "player": "Pat Spencer",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 0.25,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16308,7 +16260,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17084,11 +17036,11 @@
       "player": "Collin Gillespie",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 12.6,
+      "per_opportunity_rate": 11.5,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17096,11 +17048,11 @@
       "player": "Collin Gillespie",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.2,
+      "per_opportunity_rate": 3.25,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17108,11 +17060,11 @@
       "player": "Collin Gillespie",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 5.4,
+      "per_opportunity_rate": 5.75,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17120,11 +17072,11 @@
       "player": "Collin Gillespie",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 3.2,
+      "per_opportunity_rate": 3.25,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17852,11 +17804,11 @@
       "player": "Koa Peat",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 2.5,
+      "per_opportunity_rate": 3.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17864,11 +17816,11 @@
       "player": "Koa Peat",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 0.75,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17876,11 +17828,11 @@
       "player": "Koa Peat",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 0.25,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -17892,7 +17844,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-24T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -18232,7 +18184,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-19T03:59:10.143702+00:00",
+  "generated_at": "2026-12-19T11:31:39.942328+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",

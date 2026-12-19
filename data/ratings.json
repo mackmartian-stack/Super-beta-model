@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:59:10.143702+00:00",
+  "generated_at": "2026-12-19T11:31:39.942328+00:00",
   "ratings": {
     "NFL": {
       "Denver Broncos": {
@@ -563,6 +563,18 @@
         "games": 1,
         "avg_scored": 27.0,
         "avg_allowed": 37.0
+      },
+      "BYU Cougars": {
+        "rating": 106.64,
+        "games": 1,
+        "avg_scored": 31.0,
+        "avg_allowed": 21.0
+      },
+      "Indiana Hoosiers": {
+        "rating": 93.36,
+        "games": 1,
+        "avg_scored": 21.0,
+        "avg_allowed": 31.0
       }
     }
   },
