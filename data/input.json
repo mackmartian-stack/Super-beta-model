@@ -3560,7 +3560,7 @@
       "player": "Luka Doncic",
       "team": "Los Angeles Lakers",
       "stat": "rebounds",
-      "per_opportunity_rate": 7.0,
+      "per_opportunity_rate": 7.3333,
       "projected_opportunities": 1,
       "date": "2026-12-25T22:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -3608,7 +3608,7 @@
       "player": "Austin Reaves",
       "team": "Los Angeles Lakers",
       "stat": "rebounds",
-      "per_opportunity_rate": 5.6,
+      "per_opportunity_rate": 5.4,
       "projected_opportunities": 1,
       "date": "2026-12-25T22:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -18184,7 +18184,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-19T11:31:39.942328+00:00",
+  "generated_at": "2026-12-19T16:34:47.947704+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",
