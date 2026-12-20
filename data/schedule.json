@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T03:47:58.163651+00:00",
+  "collected_at": "2026-12-20T11:41:11.112276+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4444,7 +4444,7 @@
       "date": "2026-12-20T00:30Z",
       "home_team": "Miami Hurricanes",
       "away_team": "Texas Tech Red Raiders",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219&limit=500&groups=80"
     },
     {
@@ -4462,7 +4462,7 @@
       "date": "2026-12-20T01:20Z",
       "home_team": "Buffalo Bills",
       "away_team": "Chicago Bears",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=500"
     },
     {
@@ -4471,7 +4471,7 @@
       "date": "2026-12-20T02:00Z",
       "home_team": "Denver Nuggets",
       "away_team": "Los Angeles Lakers",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219&limit=500"
     },
     {
