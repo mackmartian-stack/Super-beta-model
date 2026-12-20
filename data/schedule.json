@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T16:52:49.666311+00:00",
+  "collected_at": "2026-12-20T21:08:27.926536+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4476,20 +4476,11 @@
     },
     {
       "sport": "NFL",
-      "game_id": "401873133",
-      "date": "2026-12-20T18:00Z",
-      "home_team": "Green Bay Packers",
-      "away_team": "Miami Dolphins",
-      "status": "STATUS_SCHEDULED",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
-    },
-    {
-      "sport": "NFL",
       "game_id": "401873131",
       "date": "2026-12-20T18:00Z",
       "home_team": "Tennessee Titans",
       "away_team": "Indianapolis Colts",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4498,7 +4489,7 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "New York Giants",
       "away_team": "Cleveland Browns",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4507,7 +4498,7 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "Pittsburgh Steelers",
       "away_team": "Baltimore Ravens",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_END_PERIOD",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4516,7 +4507,7 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "Tampa Bay Buccaneers",
       "away_team": "New Orleans Saints",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4525,7 +4516,7 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "Washington Commanders",
       "away_team": "Atlanta Falcons",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4534,7 +4525,7 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "Carolina Panthers",
       "away_team": "Cincinnati Bengals",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4543,7 +4534,16 @@
       "date": "2026-12-20T18:00Z",
       "home_team": "Houston Texans",
       "away_team": "Jacksonville Jaguars",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873133",
+      "date": "2026-12-20T18:00Z",
+      "home_team": "Green Bay Packers",
+      "away_team": "Miami Dolphins",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4552,7 +4552,7 @@
       "date": "2026-12-20T20:00Z",
       "home_team": "Brooklyn Nets",
       "away_team": "Washington Wizards",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4561,7 +4561,7 @@
       "date": "2026-12-20T20:30Z",
       "home_team": "Toronto Raptors",
       "away_team": "Houston Rockets",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_END_PERIOD",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -4579,7 +4579,7 @@
       "date": "2026-12-20T21:05Z",
       "home_team": "Arizona Cardinals",
       "away_team": "New York Jets",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {

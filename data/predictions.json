@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-20T20:49:59.543761+00:00",
+  "generated_at": "2026-12-20T21:09:50.909954+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -166,6 +166,16 @@
   "player_predictions": [
     {
       "sport": "NBA",
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "stat": "points",
+      "projection": 34.25,
+      "date": "2026-12-27T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "confidence": "uncalibrated"
+    },
+    {
+      "sport": "NBA",
       "player": "Victor Wembanyama",
       "team": "San Antonio Spurs",
       "stat": "points",
@@ -186,16 +196,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Cooper Flagg",
-      "team": "Dallas Mavericks",
-      "stat": "points",
-      "projection": 32.4,
-      "date": "2026-12-27T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "confidence": "uncalibrated"
-    },
-    {
-      "sport": "NBA",
       "player": "Jayson Tatum",
       "team": "Boston Celtics",
       "stat": "points",
@@ -211,16 +211,6 @@
       "stat": "points",
       "projection": 29.6,
       "date": "2026-12-27T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "confidence": "uncalibrated"
-    },
-    {
-      "sport": "NBA",
-      "player": "Julius Randle",
-      "team": "Brooklyn Nets",
-      "stat": "points",
-      "projection": 27.0,
-      "date": "2026-12-26T23:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -256,6 +246,16 @@
     },
     {
       "sport": "NBA",
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
+      "stat": "points",
+      "projection": 26.25,
+      "date": "2026-12-24T00:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "confidence": "uncalibrated"
+    },
+    {
+      "sport": "NBA",
       "player": "Jamal Murray",
       "team": "Denver Nuggets",
       "stat": "points",
@@ -270,16 +270,16 @@
       "team": "Oklahoma City Thunder",
       "stat": "points",
       "projection": 26.0,
-      "date": "2026-12-26T01:00Z",
+      "date": "2026-12-27T20:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
     {
       "sport": "NBA",
-      "player": "Zion Williamson",
-      "team": "New Orleans Pelicans",
+      "player": "Julius Randle",
+      "team": "Brooklyn Nets",
       "stat": "points",
-      "projection": 25.2,
+      "projection": 25.75,
       "date": "2026-12-26T23:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"

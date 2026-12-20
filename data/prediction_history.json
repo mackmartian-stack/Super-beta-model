@@ -4476,7 +4476,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
       },
       "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
-      "result": null
+      "result": {
+        "home_score": 28.0,
+        "away_score": 7.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-20T21:09:50.950637+00:00"
+      }
     },
     "NFL:401873124": {
       "forecast": {
