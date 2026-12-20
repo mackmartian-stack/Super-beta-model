@@ -4419,7 +4419,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=500"
       },
       "first_recorded_at": "2026-12-15T00:41:04.469227+00:00",
-      "result": null
+      "result": {
+        "home_score": 17.0,
+        "away_score": 25.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-20T03:48:47.989263+00:00"
+      }
     },
     "NFL:401873137": {
       "forecast": {
@@ -4732,7 +4738,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219&limit=500"
       },
       "first_recorded_at": "2026-12-19T04:00:08.286823+00:00",
-      "result": null
+      "result": {
+        "home_score": 108.0,
+        "away_score": 119.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-20T03:48:47.989272+00:00"
+      }
     },
     "NBA:401910184": {
       "forecast": {
@@ -4766,6 +4778,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
       },
       "first_recorded_at": "2026-12-19T04:00:08.286823+00:00",
+      "result": null
+    },
+    "NBA:401910189": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910189",
+        "date": "2026-12-26T22:00Z",
+        "home_team": "Utah Jazz",
+        "away_team": "Indiana Pacers",
+        "predicted_winner": "Indiana Pacers",
+        "home_win_probability": 0.2319,
+        "away_win_probability": 0.7681,
+        "projected_home_margin": -9.58,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
+      },
+      "first_recorded_at": "2026-12-20T03:48:47.941662+00:00",
       "result": null
     }
   },
