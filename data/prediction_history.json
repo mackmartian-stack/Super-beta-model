@@ -4734,7 +4734,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261220&limit=500"
       },
       "first_recorded_at": "2026-12-17T12:27:46.257352+00:00",
-      "result": null
+      "result": {
+        "home_score": 124.0,
+        "away_score": 132.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-21T14:22:30.433357+00:00"
+      }
     },
     "NBA:401909099": {
       "forecast": {

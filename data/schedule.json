@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T04:08:15.360405+00:00",
+  "collected_at": "2026-12-21T14:21:06.069870+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -7333,7 +7333,7 @@
       "date": "2026-12-21T01:20Z",
       "home_team": "Minnesota Vikings",
       "away_team": "Detroit Lions",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=500"
     },
     {
@@ -7342,7 +7342,7 @@
       "date": "2026-12-21T03:00Z",
       "home_team": "LA Clippers",
       "away_team": "Indiana Pacers",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261220&limit=500"
     },
     {

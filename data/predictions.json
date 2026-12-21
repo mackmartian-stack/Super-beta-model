@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-21T13:39:34.393537+00:00",
+  "generated_at": "2026-12-21T14:22:30.395624+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -78,9 +78,9 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Philadelphia 76ers",
       "predicted_winner": "Los Angeles Lakers",
-      "home_win_probability": 0.8344,
-      "away_win_probability": 0.1656,
-      "projected_home_margin": 12.94,
+      "home_win_probability": 0.8343,
+      "away_win_probability": 0.1657,
+      "projected_home_margin": 12.93,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     },
@@ -91,9 +91,9 @@
       "home_team": "Boston Celtics",
       "away_team": "Portland Trail Blazers",
       "predicted_winner": "Boston Celtics",
-      "home_win_probability": 0.8302,
-      "away_win_probability": 0.1698,
-      "projected_home_margin": 12.69,
+      "home_win_probability": 0.83,
+      "away_win_probability": 0.17,
+      "projected_home_margin": 12.68,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
     },
@@ -143,8 +143,8 @@
       "home_team": "Philadelphia 76ers",
       "away_team": "Houston Rockets",
       "predicted_winner": "Houston Rockets",
-      "home_win_probability": 0.211,
-      "away_win_probability": 0.789,
+      "home_win_probability": 0.2111,
+      "away_win_probability": 0.7889,
       "projected_home_margin": -10.55,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
@@ -156,9 +156,9 @@
       "home_team": "Utah Jazz",
       "away_team": "Indiana Pacers",
       "predicted_winner": "Indiana Pacers",
-      "home_win_probability": 0.2309,
-      "away_win_probability": 0.7691,
-      "projected_home_margin": -9.63,
+      "home_win_probability": 0.2224,
+      "away_win_probability": 0.7776,
+      "projected_home_margin": -10.01,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     }
