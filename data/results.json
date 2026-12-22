@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:32:48.003893+00:00",
+  "generated_at": "2026-12-22T22:46:19.120344+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -6270,6 +6270,17 @@
       "away_score": 126.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261221&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874409",
+      "date": "2026-12-22T18:30Z",
+      "home_team": "Miami (OH) RedHawks",
+      "away_team": "Delaware Blue Hens",
+      "home_score": 28.0,
+      "away_score": 9.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261222&limit=500&groups=80"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:32:48.003893+00:00",
+  "generated_at": "2026-12-22T22:46:19.120344+00:00",
   "ratings": {
     "NFL": {
       "Jacksonville Jaguars": {
@@ -521,6 +521,18 @@
         "games": 1,
         "avg_scored": 17.0,
         "avg_allowed": 65.0
+      },
+      "Miami (OH) RedHawks": {
+        "rating": 112.616,
+        "games": 1,
+        "avg_scored": 28.0,
+        "avg_allowed": 9.0
+      },
+      "Delaware Blue Hens": {
+        "rating": 87.384,
+        "games": 1,
+        "avg_scored": 9.0,
+        "avg_allowed": 28.0
       }
     }
   },
