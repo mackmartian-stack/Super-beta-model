@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:55:08.162899+00:00",
+  "generated_at": "2026-12-23T13:10:05.428070+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -5201,6 +5201,28 @@
       "away_team": "Detroit Pistons",
       "home_score": 117.0,
       "away_score": 127.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874411",
+      "date": "2026-12-23T01:40Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Arizona State Sun Devils",
+      "home_score": 41.0,
+      "away_score": 23.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261222&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910171",
+      "date": "2026-12-23T03:30Z",
+      "home_team": "Golden State Warriors",
+      "away_team": "Dallas Mavericks",
+      "home_score": 118.0,
+      "away_score": 128.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=500"
     }

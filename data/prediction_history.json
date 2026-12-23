@@ -5117,6 +5117,23 @@
       },
       "first_recorded_at": "2026-12-23T04:56:26.392638+00:00",
       "result": null
+    },
+    "NBA:401910194": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910194",
+        "date": "2026-12-27T03:30Z",
+        "home_team": "LA Clippers",
+        "away_team": "Memphis Grizzlies",
+        "predicted_winner": "Memphis Grizzlies",
+        "home_win_probability": 0.2722,
+        "away_win_probability": 0.7278,
+        "projected_home_margin": -7.87,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
+      },
+      "first_recorded_at": "2026-12-23T13:11:21.912804+00:00",
+      "result": null
     }
   },
   "players": {},
