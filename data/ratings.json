@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:10:05.428070+00:00",
+  "generated_at": "2026-12-23T22:36:41.660347+00:00",
   "ratings": {
     "NFL": {
       "San Francisco 49ers": {
@@ -521,6 +521,18 @@
         "games": 1,
         "avg_scored": 23.0,
         "avg_allowed": 41.0
+      },
+      "Jacksonville State Gamecocks": {
+        "rating": 96.016,
+        "games": 1,
+        "avg_scored": 25.0,
+        "avg_allowed": 31.0
+      },
+      "Louisiana Ragin' Cajuns": {
+        "rating": 103.984,
+        "games": 1,
+        "avg_scored": 31.0,
+        "avg_allowed": 25.0
       }
     }
   },

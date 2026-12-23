@@ -1982,11 +1982,11 @@
       "player": "Isaiah Hartenstein",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 12.5,
+      "per_opportunity_rate": 13.3333,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -1994,11 +1994,11 @@
       "player": "Isaiah Hartenstein",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
-      "per_opportunity_rate": 11.25,
+      "per_opportunity_rate": 11.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2006,11 +2006,11 @@
       "player": "Isaiah Hartenstein",
       "team": "Oklahoma City Thunder",
       "stat": "assists",
-      "per_opportunity_rate": 2.75,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2018,11 +2018,11 @@
       "player": "Isaiah Hartenstein",
       "team": "Oklahoma City Thunder",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.75,
+      "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2030,199 +2030,7 @@
       "player": "Kenrich Williams",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 10.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Kenrich Williams",
-      "team": "Oklahoma City Thunder",
-      "stat": "rebounds",
-      "per_opportunity_rate": 3.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Kenrich Williams",
-      "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 1.8333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Kenrich Williams",
-      "team": "Oklahoma City Thunder",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "stat": "points",
-      "per_opportunity_rate": 28.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "stat": "rebounds",
-      "per_opportunity_rate": 4.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 4.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jared McCain",
-      "team": "Oklahoma City Thunder",
-      "stat": "points",
-      "per_opportunity_rate": 19.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jared McCain",
-      "team": "Oklahoma City Thunder",
-      "stat": "rebounds",
-      "per_opportunity_rate": 1.8333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jared McCain",
-      "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 2.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Jared McCain",
-      "team": "Oklahoma City Thunder",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 3.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Bennett Stirtz",
-      "team": "Oklahoma City Thunder",
-      "stat": "points",
-      "per_opportunity_rate": 10.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Bennett Stirtz",
-      "team": "Oklahoma City Thunder",
-      "stat": "rebounds",
-      "per_opportunity_rate": 2.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Bennett Stirtz",
-      "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 2.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Bennett Stirtz",
-      "team": "Oklahoma City Thunder",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.1667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Brooks Barnhizer",
-      "team": "Oklahoma City Thunder",
-      "stat": "points",
-      "per_opportunity_rate": 0.0,
+      "per_opportunity_rate": 10.4,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -2231,9 +2039,33 @@
     },
     {
       "sport": "NBA",
-      "player": "Brooks Barnhizer",
+      "player": "Kenrich Williams",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
+      "per_opportunity_rate": 3.4,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Kenrich Williams",
+      "team": "Oklahoma City Thunder",
+      "stat": "assists",
+      "per_opportunity_rate": 2.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Kenrich Williams",
+      "team": "Oklahoma City Thunder",
+      "stat": "three_pointers_made",
       "per_opportunity_rate": 1.2,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
@@ -2243,14 +2075,182 @@
     },
     {
       "sport": "NBA",
-      "player": "Brooks Barnhizer",
+      "player": "Shai Gilgeous-Alexander",
       "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 0.2,
+      "stat": "points",
+      "per_opportunity_rate": 28.8,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "Oklahoma City Thunder",
+      "stat": "rebounds",
+      "per_opportunity_rate": 3.2,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "Oklahoma City Thunder",
+      "stat": "assists",
+      "per_opportunity_rate": 4.6,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "Oklahoma City Thunder",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 1.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "stat": "points",
+      "per_opportunity_rate": 19.2,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "stat": "rebounds",
+      "per_opportunity_rate": 2.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "stat": "assists",
+      "per_opportunity_rate": 2.4,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 3.4,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Bennett Stirtz",
+      "team": "Oklahoma City Thunder",
+      "stat": "points",
+      "per_opportunity_rate": 8.4,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Bennett Stirtz",
+      "team": "Oklahoma City Thunder",
+      "stat": "rebounds",
+      "per_opportunity_rate": 2.6,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Bennett Stirtz",
+      "team": "Oklahoma City Thunder",
+      "stat": "assists",
+      "per_opportunity_rate": 2.6,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Bennett Stirtz",
+      "team": "Oklahoma City Thunder",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 2.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 5,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Brooks Barnhizer",
+      "team": "Oklahoma City Thunder",
+      "stat": "points",
+      "per_opportunity_rate": 0.0,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 4,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Brooks Barnhizer",
+      "team": "Oklahoma City Thunder",
+      "stat": "rebounds",
+      "per_opportunity_rate": 1.25,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 4,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Brooks Barnhizer",
+      "team": "Oklahoma City Thunder",
+      "stat": "assists",
+      "per_opportunity_rate": 0.25,
+      "projected_opportunities": 1,
+      "date": "2026-12-30T01:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2262,7 +2262,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2270,11 +2270,11 @@
       "player": "Aday Mara",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 13.6667,
+      "per_opportunity_rate": 14.4,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2282,11 +2282,11 @@
       "player": "Aday Mara",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
-      "per_opportunity_rate": 8.3333,
+      "per_opportunity_rate": 7.6,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2294,11 +2294,11 @@
       "player": "Aday Mara",
       "team": "Oklahoma City Thunder",
       "stat": "assists",
-      "per_opportunity_rate": 2.8333,
+      "per_opportunity_rate": 3.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2310,7 +2310,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2318,11 +2318,11 @@
       "player": "Nique Clifford",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 5.3333,
+      "per_opportunity_rate": 6.4,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2330,11 +2330,11 @@
       "player": "Nique Clifford",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.3333,
+      "per_opportunity_rate": 2.6,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2342,11 +2342,11 @@
       "player": "Nique Clifford",
       "team": "Oklahoma City Thunder",
       "stat": "assists",
-      "per_opportunity_rate": 0.5,
+      "per_opportunity_rate": 0.6,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2354,11 +2354,11 @@
       "player": "Nique Clifford",
       "team": "Oklahoma City Thunder",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.6667,
+      "per_opportunity_rate": 0.8,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2414,11 +2414,11 @@
       "player": "Nikola Topic",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 5.5,
+      "per_opportunity_rate": 6.6,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2426,11 +2426,11 @@
       "player": "Nikola Topic",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.6667,
+      "per_opportunity_rate": 2.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2438,11 +2438,11 @@
       "player": "Nikola Topic",
       "team": "Oklahoma City Thunder",
       "stat": "assists",
-      "per_opportunity_rate": 1.6667,
+      "per_opportunity_rate": 1.8,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -2450,11 +2450,11 @@
       "player": "Nikola Topic",
       "team": "Oklahoma City Thunder",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.3333,
+      "per_opportunity_rate": 0.4,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 6,
+      "sample_games": 5,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5198,11 +5198,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 19.4286,
+      "per_opportunity_rate": 20.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5210,11 +5210,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 5.2857,
+      "per_opportunity_rate": 5.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5222,11 +5222,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 1.8571,
+      "per_opportunity_rate": 1.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5234,11 +5234,11 @@
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.2857,
+      "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5246,11 +5246,11 @@
       "player": "Ryan Dunn",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 3.1429,
+      "per_opportunity_rate": 2.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5258,11 +5258,11 @@
       "player": "Ryan Dunn",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.1429,
+      "per_opportunity_rate": 3.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5270,11 +5270,11 @@
       "player": "Ryan Dunn",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 1.1429,
+      "per_opportunity_rate": 1.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5282,11 +5282,11 @@
       "player": "Ryan Dunn",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.2857,
+      "per_opportunity_rate": 0.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5294,11 +5294,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 7.2857,
+      "per_opportunity_rate": 7.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5306,11 +5306,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 8.0,
+      "per_opportunity_rate": 7.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5318,11 +5318,11 @@
       "player": "Khaman Maluach",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 0.8571,
+      "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5334,7 +5334,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5342,71 +5342,71 @@
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 31.8571,
+      "per_opportunity_rate": 34.0,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
       "sport": "NBA",
       "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "stat": "rebounds",
+      "per_opportunity_rate": 4.1667,
+      "projected_opportunities": 1,
+      "date": "2026-12-29T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "stat": "assists",
+      "per_opportunity_rate": 4.5,
+      "projected_opportunities": 1,
+      "date": "2026-12-29T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "stat": "three_pointers_made",
+      "per_opportunity_rate": 2.8333,
+      "projected_opportunities": 1,
+      "date": "2026-12-29T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Dejounte Murray",
+      "team": "Phoenix Suns",
+      "stat": "points",
+      "per_opportunity_rate": 11.3333,
+      "projected_opportunities": 1,
+      "date": "2026-12-29T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "sample_games": 6,
+      "method": "mean of available recent appearances; no minutes/injury adjustment"
+    },
+    {
+      "sport": "NBA",
+      "player": "Dejounte Murray",
       "team": "Phoenix Suns",
       "stat": "rebounds",
       "per_opportunity_rate": 4.0,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Devin Booker",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 4.8571,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Devin Booker",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.5714,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Dejounte Murray",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 11.4286,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Dejounte Murray",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 3.7143,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5414,11 +5414,11 @@
       "player": "Dejounte Murray",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 3.0,
+      "per_opportunity_rate": 3.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5426,11 +5426,11 @@
       "player": "Dejounte Murray",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.7143,
+      "per_opportunity_rate": 0.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5438,11 +5438,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 3.5714,
+      "per_opportunity_rate": 3.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5450,11 +5450,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 5.1429,
+      "per_opportunity_rate": 5.3333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5462,11 +5462,11 @@
       "player": "Oso Ighodaro",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 2.1429,
+      "per_opportunity_rate": 2.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5478,7 +5478,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5486,11 +5486,11 @@
       "player": "Rasheer Fleming",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 2.1429,
+      "per_opportunity_rate": 2.5,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5498,11 +5498,11 @@
       "player": "Rasheer Fleming",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.8571,
+      "per_opportunity_rate": 2.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5514,7 +5514,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5522,11 +5522,11 @@
       "player": "Rasheer Fleming",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.2857,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5534,11 +5534,11 @@
       "player": "Jordan Goodwin",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 8.1429,
+      "per_opportunity_rate": 7.1667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5546,11 +5546,11 @@
       "player": "Jordan Goodwin",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 4.5714,
+      "per_opportunity_rate": 4.0,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5558,11 +5558,11 @@
       "player": "Jordan Goodwin",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 2.4286,
+      "per_opportunity_rate": 2.8333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5570,11 +5570,11 @@
       "player": "Jordan Goodwin",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 1.7143,
+      "per_opportunity_rate": 1.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5582,11 +5582,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 4.8571,
+      "per_opportunity_rate": 5.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5594,11 +5594,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.1429,
+      "per_opportunity_rate": 1.3333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5606,11 +5606,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "assists",
-      "per_opportunity_rate": 2.2857,
+      "per_opportunity_rate": 2.6667,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -5618,11 +5618,11 @@
       "player": "Jamaree Bouyea",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.2857,
+      "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 7,
+      "sample_games": 6,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -11978,7 +11978,7 @@
       "player": "Leaky Black",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.5,
+      "per_opportunity_rate": 2.6667,
       "projected_opportunities": 1,
       "date": "2026-12-30T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -12122,7 +12122,7 @@
       "player": "Gabe Vincent",
       "team": "Sacramento Kings",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.1667,
+      "per_opportunity_rate": 1.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -15614,11 +15614,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "points",
-      "per_opportunity_rate": 22.2,
+      "per_opportunity_rate": 19.5,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15626,11 +15626,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "rebounds",
-      "per_opportunity_rate": 2.4,
+      "per_opportunity_rate": 2.25,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15642,7 +15642,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -15650,11 +15650,11 @@
       "player": "Dillon Brooks",
       "team": "Phoenix Suns",
       "stat": "three_pointers_made",
-      "per_opportunity_rate": 2.2,
+      "per_opportunity_rate": 1.5,
       "projected_opportunities": 1,
       "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 5,
+      "sample_games": 4,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16046,11 +16046,11 @@
       "player": "Ajay Mitchell",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "per_opportunity_rate": 16.75,
+      "per_opportunity_rate": 14.0,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16058,11 +16058,11 @@
       "player": "Ajay Mitchell",
       "team": "Oklahoma City Thunder",
       "stat": "rebounds",
-      "per_opportunity_rate": 3.25,
+      "per_opportunity_rate": 3.3333,
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16074,7 +16074,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16086,7 +16086,7 @@
       "projected_opportunities": 1,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -16667,54 +16667,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Alex Caruso",
-      "team": "Oklahoma City Thunder",
-      "stat": "points",
-      "per_opportunity_rate": 6.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Alex Caruso",
-      "team": "Oklahoma City Thunder",
-      "stat": "rebounds",
-      "per_opportunity_rate": 4.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Alex Caruso",
-      "team": "Oklahoma City Thunder",
-      "stat": "assists",
-      "per_opportunity_rate": 2.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Alex Caruso",
-      "team": "Oklahoma City Thunder",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.6667,
-      "projected_opportunities": 1,
-      "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
       "player": "Scottie Barnes",
       "team": "Toronto Raptors",
       "stat": "points",
@@ -16955,54 +16907,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Pat Spencer",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Pat Spencer",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 0.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Pat Spencer",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 0.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Pat Spencer",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 0.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
       "player": "Tyrese Proctor",
       "team": "Cleveland Cavaliers",
       "stat": "points",
@@ -17099,54 +17003,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Collin Gillespie",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "per_opportunity_rate": 11.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Collin Gillespie",
-      "team": "Phoenix Suns",
-      "stat": "rebounds",
-      "per_opportunity_rate": 2.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Collin Gillespie",
-      "team": "Phoenix Suns",
-      "stat": "assists",
-      "per_opportunity_rate": 5.0,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
-      "player": "Collin Gillespie",
-      "team": "Phoenix Suns",
-      "stat": "three_pointers_made",
-      "per_opportunity_rate": 3.3333,
-      "projected_opportunities": 1,
-      "date": "2026-12-29T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NBA",
       "player": "Darryn Peterson",
       "team": "Utah Jazz",
       "stat": "points",
@@ -17194,7 +17050,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-23T13:10:05.428070+00:00",
+  "generated_at": "2026-12-23T22:36:41.660347+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",

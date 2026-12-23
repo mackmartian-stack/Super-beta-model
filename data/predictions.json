@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-23T22:20:47.284584+00:00",
+  "generated_at": "2026-12-23T22:38:00.603445+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -176,6 +176,16 @@
     },
     {
       "sport": "NBA",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "stat": "points",
+      "projection": 34.0,
+      "date": "2026-12-29T02:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "confidence": "uncalibrated"
+    },
+    {
+      "sport": "NBA",
       "player": "Cooper Flagg",
       "team": "Dallas Mavericks",
       "stat": "points",
@@ -191,16 +201,6 @@
       "stat": "points",
       "projection": 32.67,
       "date": "2026-12-30T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "confidence": "uncalibrated"
-    },
-    {
-      "sport": "NBA",
-      "player": "Devin Booker",
-      "team": "Phoenix Suns",
-      "stat": "points",
-      "projection": 31.86,
-      "date": "2026-12-29T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -239,7 +239,7 @@
       "player": "Shai Gilgeous-Alexander",
       "team": "Oklahoma City Thunder",
       "stat": "points",
-      "projection": 28.17,
+      "projection": 28.8,
       "date": "2026-12-30T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"

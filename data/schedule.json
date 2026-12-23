@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T13:10:05.428070+00:00",
+  "collected_at": "2026-12-23T22:36:41.660347+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -4282,7 +4282,7 @@
       "date": "2026-12-23T19:00Z",
       "home_team": "Jacksonville State Gamecocks",
       "away_team": "Louisiana Ragin' Cajuns",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261223&limit=500&groups=80"
     },
     {
@@ -4291,7 +4291,7 @@
       "date": "2026-12-23T22:30Z",
       "home_team": "Air Force Falcons",
       "away_team": "UTSA Roadrunners",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261223&limit=500&groups=80"
     },
     {
