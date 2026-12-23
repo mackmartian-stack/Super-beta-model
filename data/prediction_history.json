@@ -4883,7 +4883,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261222&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-21T04:09:07.818655+00:00",
-      "result": null
+      "result": {
+        "home_score": 21.0,
+        "away_score": 13.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-23T04:56:26.431330+00:00"
+      }
     },
     "NBA:401910199": {
       "forecast": {
@@ -5076,6 +5082,40 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-22T13:33:59.942192+00:00",
+      "result": null
+    },
+    "NBA:401910213": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910213",
+        "date": "2026-12-30T00:00Z",
+        "home_team": "Indiana Pacers",
+        "away_team": "LA Clippers",
+        "predicted_winner": "Indiana Pacers",
+        "home_win_probability": 0.8924,
+        "away_win_probability": 0.1076,
+        "projected_home_margin": 16.93,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+      },
+      "first_recorded_at": "2026-12-23T04:56:26.392638+00:00",
+      "result": null
+    },
+    "NBA:401910216": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910216",
+        "date": "2026-12-30T01:00Z",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Milwaukee Bucks",
+        "predicted_winner": "Oklahoma City Thunder",
+        "home_win_probability": 0.8263,
+        "away_win_probability": 0.1737,
+        "projected_home_margin": 12.48,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+      },
+      "first_recorded_at": "2026-12-23T04:56:26.392638+00:00",
       "result": null
     }
   },
