@@ -4661,7 +4661,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-17T04:47:44.217821+00:00",
-      "result": null
+      "result": {
+        "home_score": 107.0,
+        "away_score": 104.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-24T05:00:57.605655+00:00"
+      }
     },
     "NBA:401910159": {
       "forecast": {
@@ -4701,7 +4707,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-17T04:47:44.217821+00:00",
-      "result": null
+      "result": {
+        "home_score": 97.0,
+        "away_score": 124.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-24T05:00:57.605664+00:00"
+      }
     },
     "NBA:401910185": {
       "forecast": {
@@ -4735,7 +4747,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-17T04:47:44.217821+00:00",
-      "result": null
+      "result": {
+        "home_score": 96.0,
+        "away_score": 104.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-24T05:00:57.605667+00:00"
+      }
     },
     "NBA:401910158": {
       "forecast": {
@@ -5133,6 +5151,40 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
       },
       "first_recorded_at": "2026-12-23T13:11:21.912804+00:00",
+      "result": null
+    },
+    "NBA:401910223": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910223",
+        "date": "2026-12-31T02:00Z",
+        "home_team": "Phoenix Suns",
+        "away_team": "Philadelphia 76ers",
+        "predicted_winner": "Phoenix Suns",
+        "home_win_probability": 0.7795,
+        "away_win_probability": 0.2205,
+        "projected_home_margin": 10.1,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=500"
+      },
+      "first_recorded_at": "2026-12-24T05:00:57.571021+00:00",
+      "result": null
+    },
+    "NBA:401910193": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910193",
+        "date": "2026-12-27T01:00Z",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Phoenix Suns",
+        "predicted_winner": "Dallas Mavericks",
+        "home_win_probability": 0.7574,
+        "away_win_probability": 0.2426,
+        "projected_home_margin": 9.11,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
+      },
+      "first_recorded_at": "2026-12-24T05:00:57.571021+00:00",
       "result": null
     }
   },
