@@ -4730,7 +4730,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-17T04:47:44.217821+00:00",
-      "result": null
+      "result": {
+        "home_score": 111.0,
+        "away_score": 117.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-24T13:20:14.380776+00:00"
+      }
     },
     "NBA:401910181": {
       "forecast": {
@@ -4833,7 +4839,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-19T04:00:08.286823+00:00",
-      "result": null
+      "result": {
+        "home_score": 110.0,
+        "away_score": 132.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-24T13:20:14.380771+00:00"
+      }
     },
     "NBA:401909098": {
       "forecast": {
@@ -4958,7 +4970,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261223&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-21T04:09:07.818655+00:00",
-      "result": null
+      "result": {
+        "home_score": 34.0,
+        "away_score": 20.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-24T13:20:14.380760+00:00"
+      }
     },
     "NFL:401873148": {
       "forecast": {
@@ -5100,7 +5118,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
       },
       "first_recorded_at": "2026-12-22T13:33:59.942192+00:00",
-      "result": null
+      "result": {
+        "home_score": 114.0,
+        "away_score": 109.0,
+        "correct_winner": false,
+        "actual_home_win": true,
+        "settled_at": "2026-12-24T13:20:14.380779+00:00"
+      }
     },
     "NBA:401910213": {
       "forecast": {

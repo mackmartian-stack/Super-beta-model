@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:59:38.316398+00:00",
+  "generated_at": "2026-12-24T13:18:32.585265+00:00",
   "ratings": {
     "NFL": {
       "Los Angeles Chargers": {
@@ -197,49 +197,49 @@
     },
     "NBA": {
       "Detroit Pistons": {
-        "rating": 97.552,
+        "rating": 97.568,
         "games": 30,
         "avg_scored": 108.92,
         "avg_allowed": 110.75
       },
       "Boston Celtics": {
-        "rating": 108.1,
+        "rating": 108.103,
         "games": 31,
         "avg_scored": 116.17,
         "avg_allowed": 106.67
       },
       "New York Knicks": {
-        "rating": 96.603,
+        "rating": 96.604,
         "games": 30,
         "avg_scored": 108.58,
         "avg_allowed": 113.42
       },
       "Philadelphia 76ers": {
-        "rating": 90.867,
+        "rating": 90.903,
         "games": 30,
         "avg_scored": 102.75,
         "avg_allowed": 110.75
       },
       "San Antonio Spurs": {
-        "rating": 105.008,
+        "rating": 105.03,
         "games": 33,
         "avg_scored": 110.75,
         "avg_allowed": 105.0
       },
       "Oklahoma City Thunder": {
-        "rating": 101.669,
+        "rating": 101.65,
         "games": 30,
         "avg_scored": 113.0,
         "avg_allowed": 111.75
       },
       "Orlando Magic": {
-        "rating": 104.024,
+        "rating": 104.053,
         "games": 29,
         "avg_scored": 112.67,
         "avg_allowed": 104.83
       },
       "Atlanta Hawks": {
-        "rating": 102.441,
+        "rating": 102.512,
         "games": 29,
         "avg_scored": 110.75,
         "avg_allowed": 108.42
@@ -251,37 +251,37 @@
         "avg_allowed": 113.25
       },
       "Milwaukee Bucks": {
-        "rating": 90.424,
+        "rating": 90.397,
         "games": 32,
         "avg_scored": 110.33,
         "avg_allowed": 119.92
       },
       "Miami Heat": {
-        "rating": 100.643,
+        "rating": 100.707,
         "games": 30,
         "avg_scored": 117.67,
         "avg_allowed": 114.67
       },
       "Minnesota Timberwolves": {
-        "rating": 99.589,
+        "rating": 99.496,
         "games": 31,
         "avg_scored": 114.5,
         "avg_allowed": 112.67
       },
       "Brooklyn Nets": {
-        "rating": 102.13,
+        "rating": 102.127,
         "games": 30,
         "avg_scored": 109.33,
         "avg_allowed": 106.67
       },
       "Charlotte Hornets": {
-        "rating": 104.731,
+        "rating": 104.769,
         "games": 29,
         "avg_scored": 110.33,
         "avg_allowed": 105.83
       },
       "Toronto Raptors": {
-        "rating": 93.841,
+        "rating": 93.831,
         "games": 30,
         "avg_scored": 109.92,
         "avg_allowed": 114.5
@@ -293,88 +293,88 @@
         "avg_allowed": 113.33
       },
       "Memphis Grizzlies": {
-        "rating": 104.37,
+        "rating": 104.349,
         "games": 32,
         "avg_scored": 108.42,
         "avg_allowed": 105.67
       },
       "Utah Jazz": {
-        "rating": 96.358,
+        "rating": 96.363,
         "games": 31,
         "avg_scored": 116.92,
         "avg_allowed": 120.42
       },
       "New Orleans Pelicans": {
-        "rating": 94.755,
+        "rating": 94.707,
         "games": 32,
         "avg_scored": 109.5,
         "avg_allowed": 113.67
       },
       "Indiana Pacers": {
-        "rating": 108.058,
+        "rating": 108.001,
         "games": 30,
         "avg_scored": 115.83,
         "avg_allowed": 108.17
       },
       "Houston Rockets": {
-        "rating": 107.695,
+        "rating": 107.698,
         "games": 30,
         "avg_scored": 118.42,
         "avg_allowed": 107.25
       },
       "Dallas Mavericks": {
-        "rating": 106.077,
-        "games": 28,
-        "avg_scored": 117.0,
-        "avg_allowed": 111.25
+        "rating": 105.848,
+        "games": 29,
+        "avg_scored": 117.08,
+        "avg_allowed": 111.0
       },
       "Los Angeles Lakers": {
-        "rating": 104.308,
-        "games": 29,
-        "avg_scored": 113.67,
-        "avg_allowed": 108.75
+        "rating": 101.183,
+        "games": 30,
+        "avg_scored": 113.75,
+        "avg_allowed": 111.92
       },
       "Golden State Warriors": {
-        "rating": 99.317,
-        "games": 29,
-        "avg_scored": 116.42,
-        "avg_allowed": 116.08
+        "rating": 98.523,
+        "games": 30,
+        "avg_scored": 114.75,
+        "avg_allowed": 116.42
       },
       "Portland Trail Blazers": {
-        "rating": 96.687,
+        "rating": 96.742,
         "games": 30,
         "avg_scored": 107.0,
         "avg_allowed": 110.33
       },
       "Phoenix Suns": {
-        "rating": 98.969,
+        "rating": 98.98,
         "games": 30,
         "avg_scored": 109.75,
         "avg_allowed": 111.58
       },
       "LA Clippers": {
-        "rating": 90.342,
-        "games": 28,
-        "avg_scored": 104.75,
-        "avg_allowed": 114.17
+        "rating": 92.086,
+        "games": 29,
+        "avg_scored": 106.17,
+        "avg_allowed": 113.67
       },
       "Sacramento Kings": {
-        "rating": 90.822,
-        "games": 28,
-        "avg_scored": 106.42,
-        "avg_allowed": 118.33
+        "rating": 91.778,
+        "games": 29,
+        "avg_scored": 106.75,
+        "avg_allowed": 117.83
       },
       "Cleveland Cavaliers": {
-        "rating": 99.331,
+        "rating": 99.321,
         "games": 31,
         "avg_scored": 112.08,
         "avg_allowed": 116.58
       },
       "Denver Nuggets": {
-        "rating": 101.745,
-        "games": 27,
-        "avg_scored": 113.67,
-        "avg_allowed": 114.83
+        "rating": 104.694,
+        "games": 28,
+        "avg_scored": 116.25,
+        "avg_allowed": 114.0
       }
     },
     "CFB": {
@@ -641,6 +641,18 @@
         "games": 1,
         "avg_scored": 50.0,
         "avg_allowed": 35.0
+      },
+      "New Mexico Lobos": {
+        "rating": 109.296,
+        "games": 1,
+        "avg_scored": 34.0,
+        "avg_allowed": 20.0
+      },
+      "Liberty Flames": {
+        "rating": 90.704,
+        "games": 1,
+        "avg_scored": 20.0,
+        "avg_allowed": 34.0
       }
     }
   },

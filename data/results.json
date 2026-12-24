@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:59:38.316398+00:00",
+  "generated_at": "2026-12-24T13:18:32.585265+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5458,6 +5458,17 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
     },
     {
+      "sport": "CFB",
+      "game_id": "401874414",
+      "date": "2026-12-24T02:00Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "Liberty Flames",
+      "home_score": 34.0,
+      "away_score": 20.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261223&limit=500&groups=80"
+    },
+    {
       "sport": "NBA",
       "game_id": "401910183",
       "date": "2026-12-24T02:00Z",
@@ -5465,6 +5476,39 @@
       "away_team": "Indiana Pacers",
       "home_score": 82.0,
       "away_score": 111.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910184",
+      "date": "2026-12-24T03:00Z",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Denver Nuggets",
+      "home_score": 110.0,
+      "away_score": 132.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910185",
+      "date": "2026-12-24T03:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Dallas Mavericks",
+      "home_score": 111.0,
+      "away_score": 117.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910186",
+      "date": "2026-12-24T03:30Z",
+      "home_team": "LA Clippers",
+      "away_team": "Golden State Warriors",
+      "home_score": 114.0,
+      "away_score": 109.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500"
     }
