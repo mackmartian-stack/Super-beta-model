@@ -5210,6 +5210,23 @@
       },
       "first_recorded_at": "2026-12-24T05:00:57.571021+00:00",
       "result": null
+    },
+    "NBA:401910227": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910227",
+        "date": "2026-12-31T20:00Z",
+        "home_team": "Atlanta Hawks",
+        "away_team": "Milwaukee Bucks",
+        "predicted_winner": "Atlanta Hawks",
+        "home_win_probability": 0.8538,
+        "away_win_probability": 0.1462,
+        "projected_home_margin": 14.11,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
+      },
+      "first_recorded_at": "2026-12-24T22:32:53.119427+00:00",
+      "result": null
     }
   },
   "players": {},

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T13:18:32.585265+00:00",
+  "collected_at": "2026-12-24T22:31:21.251385+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4516,7 +4516,7 @@
       "date": "2026-12-24T19:30Z",
       "home_team": "Tulane Green Wave",
       "away_team": "Wyoming Cowboys",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261224&limit=500&groups=80"
     },
     {

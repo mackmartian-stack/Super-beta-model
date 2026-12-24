@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-24T22:15:53.858780+00:00",
+  "generated_at": "2026-12-24T22:32:53.119427+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -31,6 +31,19 @@
       "projected_home_margin": 15.66,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910227",
+      "date": "2026-12-31T20:00Z",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Milwaukee Bucks",
+      "predicted_winner": "Atlanta Hawks",
+      "home_win_probability": 0.8538,
+      "away_win_probability": 0.1462,
+      "projected_home_margin": 14.11,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
     },
     {
       "sport": "NBA",
@@ -148,19 +161,6 @@
       "projected_home_margin": 9.4,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401910193",
-      "date": "2026-12-27T01:00Z",
-      "home_team": "Dallas Mavericks",
-      "away_team": "Phoenix Suns",
-      "predicted_winner": "Dallas Mavericks",
-      "home_win_probability": 0.7518,
-      "away_win_probability": 0.2482,
-      "projected_home_margin": 8.87,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     }
   ],
   "player_predictions": [
@@ -210,7 +210,7 @@
       "team": "San Antonio Spurs",
       "stat": "points",
       "projection": 31.83,
-      "date": "2026-12-30T01:00Z",
+      "date": "2026-12-31T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -230,7 +230,7 @@
       "team": "Denver Nuggets",
       "stat": "points",
       "projection": 27.2,
-      "date": "2026-12-29T03:30Z",
+      "date": "2026-12-31T21:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -280,7 +280,7 @@
       "team": "Minnesota Timberwolves",
       "stat": "points",
       "projection": 25.8,
-      "date": "2026-12-29T03:30Z",
+      "date": "2026-12-31T21:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     }
