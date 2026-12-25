@@ -1,60 +1,6 @@
 {
-  "collected_at": "2026-12-24T22:31:21.251385+00:00",
+  "collected_at": "2026-12-25T04:47:51.845881+00:00",
   "games": [
-    {
-      "sport": "NBA",
-      "game_id": "401909088",
-      "date": "2026-10-20T19:00Z",
-      "home_team": "Detroit Pistons",
-      "away_team": "Boston Celtics",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261020&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401871055",
-      "date": "2026-10-20T23:00Z",
-      "home_team": "Florida International Panthers",
-      "away_team": "Middle Tennessee Blue Raiders",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261020&limit=500&groups=80"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401871069",
-      "date": "2026-10-20T23:00Z",
-      "home_team": "Delaware Blue Hens",
-      "away_team": "Missouri State Bears",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261020&limit=500&groups=80"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401909089",
-      "date": "2026-10-20T23:00Z",
-      "home_team": "New York Knicks",
-      "away_team": "Philadelphia 76ers",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261020&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401871092",
-      "date": "2026-10-20T23:30Z",
-      "home_team": "Marshall Thundering Herd",
-      "away_team": "South Alabama Jaguars",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261020&limit=500&groups=80"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401909090",
-      "date": "2026-10-21T01:50Z",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Oklahoma City Thunder",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261020&limit=500"
-    },
     {
       "sport": "NBA",
       "game_id": "401909834",
@@ -99,6 +45,15 @@
       "away_team": "Chicago Bulls",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261021&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401871070",
+      "date": "2026-10-22T00:00Z",
+      "home_team": "Sam Houston Bearkats",
+      "away_team": "New Mexico State Aggies",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261021&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -497,15 +452,6 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261026&limit=500"
     },
     {
-      "sport": "CFB",
-      "game_id": "401871071",
-      "date": "2026-10-27T23:00Z",
-      "home_team": "Western Kentucky Hilltoppers",
-      "away_team": "Delaware Blue Hens",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261027&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401909877",
       "date": "2026-10-27T23:30Z",
@@ -513,15 +459,6 @@
       "away_team": "Brooklyn Nets",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261027&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401871072",
-      "date": "2026-10-28T00:00Z",
-      "home_team": "Missouri State Bears",
-      "away_team": "Sam Houston Bearkats",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261027&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -549,6 +486,15 @@
       "away_team": "Portland Trail Blazers",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261027&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401871058",
+      "date": "2026-10-28T23:00Z",
+      "home_team": "Middle Tennessee Blue Raiders",
+      "away_team": "Kennesaw State Owls",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261028&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -594,6 +540,15 @@
       "away_team": "Orlando Magic",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261028&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401871057",
+      "date": "2026-10-29T00:00Z",
+      "home_team": "New Mexico State Aggies",
+      "away_team": "Jacksonville State Gamecocks",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261028&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -1011,21 +966,21 @@
     },
     {
       "sport": "CFB",
-      "game_id": "401866453",
-      "date": "2026-11-04T00:00Z",
-      "home_team": "Akron Zips",
-      "away_team": "Ohio Bobcats",
+      "game_id": "401866455",
+      "date": "2026-11-05T00:00Z",
+      "home_team": "Massachusetts Minutemen",
+      "away_team": "Ball State Cardinals",
       "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261103&limit=500&groups=80"
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261104&limit=500&groups=80"
     },
     {
       "sport": "CFB",
-      "game_id": "401866454",
-      "date": "2026-11-04T01:00Z",
-      "home_team": "Miami (OH) RedHawks",
-      "away_team": "Buffalo Bulls",
+      "game_id": "401866457",
+      "date": "2026-11-05T00:00Z",
+      "home_team": "Sacramento State Hornets",
+      "away_team": "Toledo Rockets",
       "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261103&limit=500&groups=80"
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261104&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -1044,6 +999,15 @@
       "away_team": "Atlanta Hawks",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261104&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401866456",
+      "date": "2026-11-05T00:30Z",
+      "home_team": "Eastern Michigan Eagles",
+      "away_team": "Central Michigan Chippewas",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261104&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -1451,24 +1415,6 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261109&limit=500"
     },
     {
-      "sport": "CFB",
-      "game_id": "401866458",
-      "date": "2026-11-11T00:00Z",
-      "home_team": "Akron Zips",
-      "away_team": "Western Michigan Broncos",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261110&limit=500&groups=80"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401866459",
-      "date": "2026-11-11T00:00Z",
-      "home_team": "Bowling Green Falcons",
-      "away_team": "Kent State Golden Flashes",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261110&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401909960",
       "date": "2026-11-11T00:30Z",
@@ -1476,15 +1422,6 @@
       "away_team": "Milwaukee Bucks",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261110&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401866460",
-      "date": "2026-11-11T01:00Z",
-      "home_team": "Miami (OH) RedHawks",
-      "away_team": "Ohio Bobcats",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261110&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -1557,6 +1494,33 @@
       "away_team": "Boston Celtics",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261111&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401866461",
+      "date": "2026-11-12T00:30Z",
+      "home_team": "Ball State Cardinals",
+      "away_team": "Buffalo Bulls",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261111&limit=500&groups=80"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401866462",
+      "date": "2026-11-12T00:30Z",
+      "home_team": "Central Michigan Chippewas",
+      "away_team": "Sacramento State Hornets",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261111&limit=500&groups=80"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401866463",
+      "date": "2026-11-12T00:30Z",
+      "home_team": "Toledo Rockets",
+      "away_team": "Massachusetts Minutemen",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261111&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -1937,33 +1901,6 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261116&limit=500"
     },
     {
-      "sport": "CFB",
-      "game_id": "401866465",
-      "date": "2026-11-17T23:00Z",
-      "home_team": "Western Michigan Broncos",
-      "away_team": "Eastern Michigan Eagles",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261117&limit=500&groups=80"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401866464",
-      "date": "2026-11-18T00:00Z",
-      "home_team": "Ohio Bobcats",
-      "away_team": "Ball State Cardinals",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261117&limit=500&groups=80"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401866466",
-      "date": "2026-11-18T00:00Z",
-      "home_team": "Kent State Golden Flashes",
-      "away_team": "Miami (OH) RedHawks",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261117&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401910002",
       "date": "2026-11-18T00:30Z",
@@ -2009,6 +1946,15 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261117&limit=500"
     },
     {
+      "sport": "CFB",
+      "game_id": "401866467",
+      "date": "2026-11-19T00:00Z",
+      "home_team": "Massachusetts Minutemen",
+      "away_team": "Akron Zips",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261118&limit=500&groups=80"
+    },
+    {
       "sport": "NBA",
       "game_id": "401910007",
       "date": "2026-11-19T00:00Z",
@@ -2043,6 +1989,15 @@
       "away_team": "Philadelphia 76ers",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261118&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401866469",
+      "date": "2026-11-19T00:30Z",
+      "home_team": "Buffalo Bulls",
+      "away_team": "Central Michigan Chippewas",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261118&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -2441,24 +2396,6 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261123&limit=500"
     },
     {
-      "sport": "CFB",
-      "game_id": "401866470",
-      "date": "2026-11-25T00:00Z",
-      "home_team": "Eastern Michigan Eagles",
-      "away_team": "Kent State Golden Flashes",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261124&limit=500&groups=80"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401866471",
-      "date": "2026-11-25T00:00Z",
-      "home_team": "Western Michigan Broncos",
-      "away_team": "Miami (OH) RedHawks",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261124&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401909314",
       "date": "2026-11-25T00:00Z",
@@ -2538,6 +2475,15 @@
       "away_team": "Brooklyn Nets",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261125&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873079",
+      "date": "2026-11-26T01:00Z",
+      "home_team": "Los Angeles Rams",
+      "away_team": "Green Bay Packers",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261125&limit=500"
     },
     {
       "sport": "NBA",
@@ -3566,15 +3512,6 @@
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=500"
     },
     {
-      "sport": "CFB",
-      "game_id": "401874403",
-      "date": "2026-12-15T22:30Z",
-      "home_team": "Tulsa Golden Hurricane",
-      "away_team": "Kennesaw State Owls",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80"
-    },
-    {
       "sport": "NBA",
       "game_id": "401910115",
       "date": "2026-12-16T01:00Z",
@@ -3582,15 +3519,6 @@
       "away_team": "San Antonio Spurs",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=500"
-    },
-    {
-      "sport": "CFB",
-      "game_id": "401874404",
-      "date": "2026-12-16T02:00Z",
-      "home_team": "North Texas Mean Green",
-      "away_team": "Buffalo Bulls",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -3645,6 +3573,15 @@
       "away_team": "Cleveland Cavaliers",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401932016",
+      "date": "2026-12-17T00:30Z",
+      "home_team": "Fresno State Bulldogs",
+      "away_team": "South Alabama Jaguars",
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261216&limit=500&groups=80"
     },
     {
       "sport": "NBA",
@@ -3735,15 +3672,6 @@
       "away_team": "Dallas Mavericks",
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217&limit=500"
-    },
-    {
-      "sport": "NFL",
-      "game_id": "401873124",
-      "date": "2026-12-18T01:15Z",
-      "home_team": "Los Angeles Chargers",
-      "away_team": "San Francisco 49ers",
-      "status": "STATUS_FINAL",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261217&limit=500"
     },
     {
       "sport": "NBA",
@@ -4516,7 +4444,7 @@
       "date": "2026-12-24T19:30Z",
       "home_team": "Tulane Green Wave",
       "away_team": "Wyoming Cowboys",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261224&limit=500&groups=80"
     },
     {
@@ -4525,7 +4453,7 @@
       "date": "2026-12-25T00:00Z",
       "home_team": "UNLV Rebels",
       "away_team": "San Diego State Aztecs",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261224&limit=500&groups=80"
     },
     {
@@ -4534,7 +4462,7 @@
       "date": "2026-12-25T01:15Z",
       "home_team": "Philadelphia Eagles",
       "away_team": "Houston Texans",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=500"
     },
     {
@@ -5310,6 +5238,87 @@
       "away_team": "New York Knicks",
       "status": "STATUS_SCHEDULED",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874320",
+      "date": "2027-01-01T17:00Z",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Iowa Hawkeyes",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270101&limit=500&groups=80"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874342",
+      "date": "2027-01-01T21:00Z",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "BYU Cougars",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270101&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910235",
+      "date": "2027-01-01T22:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910236",
+      "date": "2027-01-02T00:30Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910237",
+      "date": "2027-01-02T00:30Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "LA Clippers",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874321",
+      "date": "2027-01-02T01:00Z",
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Texas Longhorns",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270101&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910238",
+      "date": "2027-01-02T01:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910239",
+      "date": "2027-01-02T01:30Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910240",
+      "date": "2027-01-02T02:30Z",
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "status": "STATUS_SCHEDULED",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
     }
   ],
   "errors": []

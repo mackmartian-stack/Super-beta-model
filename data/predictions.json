@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-25T03:35:50.206010+00:00",
+  "generated_at": "2026-12-25T04:49:12.637091+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -170,7 +170,7 @@
       "team": "Los Angeles Lakers",
       "stat": "points",
       "projection": 36.75,
-      "date": "2026-12-30T03:30Z",
+      "date": "2027-01-01T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -180,7 +180,7 @@
       "team": "Phoenix Suns",
       "stat": "points",
       "projection": 34.67,
-      "date": "2026-12-31T02:00Z",
+      "date": "2027-01-01T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -240,7 +240,7 @@
       "team": "Los Angeles Lakers",
       "stat": "points",
       "projection": 27.0,
-      "date": "2026-12-30T03:30Z",
+      "date": "2027-01-01T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -250,7 +250,7 @@
       "team": "Oklahoma City Thunder",
       "stat": "points",
       "projection": 26.4,
-      "date": "2026-12-30T01:00Z",
+      "date": "2027-01-01T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -270,7 +270,7 @@
       "team": "Miami Heat",
       "stat": "points",
       "projection": 25.83,
-      "date": "2026-12-30T01:00Z",
+      "date": "2027-01-01T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
