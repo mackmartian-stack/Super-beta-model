@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:07:41.624523+00:00",
+  "generated_at": "2026-12-25T22:30:18.104411+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5456,6 +5456,39 @@
       "away_score": 17.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401909097",
+      "date": "2026-12-25T17:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "home_score": 91.0,
+      "away_score": 93.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873141",
+      "date": "2026-12-25T18:00Z",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "home_score": 21.0,
+      "away_score": 19.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401909098",
+      "date": "2026-12-25T19:30Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "home_score": 131.0,
+      "away_score": 85.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     }
   ]
 }

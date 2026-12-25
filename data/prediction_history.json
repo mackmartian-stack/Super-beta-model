@@ -4862,7 +4862,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
       },
       "first_recorded_at": "2026-12-19T04:00:08.286823+00:00",
-      "result": null
+      "result": {
+        "home_score": 131.0,
+        "away_score": 85.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-25T22:31:11.545592+00:00"
+      }
     },
     "NBA:401910189": {
       "forecast": {
@@ -5226,6 +5232,40 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
       },
       "first_recorded_at": "2026-12-24T22:32:53.119427+00:00",
+      "result": null
+    },
+    "NBA:401910214": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910214",
+        "date": "2026-12-30T01:00Z",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Miami Heat",
+        "predicted_winner": "Dallas Mavericks",
+        "home_win_probability": 0.8327,
+        "away_win_probability": 0.1673,
+        "projected_home_margin": 12.84,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+      },
+      "first_recorded_at": "2026-12-25T22:31:11.496053+00:00",
+      "result": null
+    },
+    "NBA:401910228": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910228",
+        "date": "2026-12-31T20:00Z",
+        "home_team": "Cleveland Cavaliers",
+        "away_team": "LA Clippers",
+        "predicted_winner": "Cleveland Cavaliers",
+        "home_win_probability": 0.7618,
+        "away_win_probability": 0.2382,
+        "projected_home_margin": 9.3,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
+      },
+      "first_recorded_at": "2026-12-25T22:31:11.496053+00:00",
       "result": null
     }
   },

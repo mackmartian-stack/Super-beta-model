@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T13:07:41.624523+00:00",
+  "collected_at": "2026-12-25T22:30:18.104411+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4471,7 +4471,7 @@
       "date": "2026-12-25T17:00Z",
       "home_team": "New York Knicks",
       "away_team": "San Antonio Spurs",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     },
     {
@@ -4480,7 +4480,7 @@
       "date": "2026-12-25T18:00Z",
       "home_team": "Chicago Bears",
       "away_team": "Green Bay Packers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=500"
     },
     {
@@ -4489,7 +4489,7 @@
       "date": "2026-12-25T19:30Z",
       "home_team": "Boston Celtics",
       "away_team": "Miami Heat",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     },
     {
@@ -4498,7 +4498,7 @@
       "date": "2026-12-25T21:30Z",
       "home_team": "Denver Broncos",
       "away_team": "Buffalo Bills",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=500"
     },
     {
@@ -4507,7 +4507,7 @@
       "date": "2026-12-25T22:00Z",
       "home_team": "Los Angeles Lakers",
       "away_team": "Philadelphia 76ers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     },
     {
