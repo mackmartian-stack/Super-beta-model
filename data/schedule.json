@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T12:30:04.753102+00:00",
+  "collected_at": "2026-12-26T21:25:39.941609+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4498,7 +4498,7 @@
       "date": "2026-12-26T17:00Z",
       "home_team": "Northwestern Wildcats",
       "away_team": "Virginia Cavaliers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
     },
     {
@@ -4507,7 +4507,7 @@
       "date": "2026-12-26T18:00Z",
       "home_team": "Washington Wizards",
       "away_team": "Portland Trail Blazers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     },
     {
@@ -4516,7 +4516,7 @@
       "date": "2026-12-26T19:00Z",
       "home_team": "Pittsburgh Panthers",
       "away_team": "James Madison Dukes",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
     },
     {
@@ -4525,7 +4525,7 @@
       "date": "2026-12-26T20:30Z",
       "home_team": "North Carolina Tar Heels",
       "away_team": "Illinois Fighting Illini",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
     },
     {
@@ -4534,7 +4534,7 @@
       "date": "2026-12-26T20:30Z",
       "home_team": "Atlanta Hawks",
       "away_team": "Charlotte Hornets",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     },
     {

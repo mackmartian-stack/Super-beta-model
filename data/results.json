@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:30:04.753102+00:00",
+  "generated_at": "2026-12-26T21:25:39.941609+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5489,6 +5489,28 @@
       "away_score": 116.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874417",
+      "date": "2026-12-26T17:00Z",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Virginia Cavaliers",
+      "home_score": 20.0,
+      "away_score": 14.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910187",
+      "date": "2026-12-26T18:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "Portland Trail Blazers",
+      "home_score": 123.0,
+      "away_score": 113.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     }
   ]
 }
