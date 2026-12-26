@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:44:14.085982+00:00",
+  "generated_at": "2026-12-26T12:30:04.753102+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5478,6 +5478,17 @@
       "away_score": 13.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401909101",
+      "date": "2026-12-26T03:30Z",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "home_score": 108.0,
+      "away_score": 116.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
     }
   ]
 }
