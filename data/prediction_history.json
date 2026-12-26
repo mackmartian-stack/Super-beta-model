@@ -4799,7 +4799,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=500"
       },
       "first_recorded_at": "2026-12-19T04:00:08.286823+00:00",
-      "result": null
+      "result": {
+        "home_score": 104.0,
+        "away_score": 126.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-26T04:45:38.890430+00:00"
+      }
     },
     "NBA:401910145": {
       "forecast": {
@@ -5266,6 +5272,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
       },
       "first_recorded_at": "2026-12-25T22:31:11.496053+00:00",
+      "result": null
+    },
+    "NBA:401910240": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910240",
+        "date": "2027-01-02T02:30Z",
+        "home_team": "Utah Jazz",
+        "away_team": "Boston Celtics",
+        "predicted_winner": "Boston Celtics",
+        "home_win_probability": 0.1474,
+        "away_win_probability": 0.8526,
+        "projected_home_margin": -14.04,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+      },
+      "first_recorded_at": "2026-12-26T04:45:38.843050+00:00",
       "result": null
     }
   },
