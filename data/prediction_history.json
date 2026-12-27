@@ -4891,7 +4891,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
       },
       "first_recorded_at": "2026-12-20T03:48:47.941662+00:00",
-      "result": null
+      "result": {
+        "home_score": 114.0,
+        "away_score": 118.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-27T04:32:39.404490+00:00"
+      }
     },
     "CFB:401874418": {
       "forecast": {
@@ -4908,7 +4914,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-21T04:09:07.818655+00:00",
-      "result": null
+      "result": {
+        "home_score": 17.0,
+        "away_score": 31.0,
+        "correct_winner": true,
+        "actual_home_win": false,
+        "settled_at": "2026-12-27T04:32:39.404476+00:00"
+      }
     },
     "CFB:401874410": {
       "forecast": {
@@ -4965,7 +4977,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-21T04:09:07.818655+00:00",
-      "result": null
+      "result": {
+        "home_score": 14.0,
+        "away_score": 35.0,
+        "correct_winner": false,
+        "actual_home_win": false,
+        "settled_at": "2026-12-27T04:32:39.404486+00:00"
+      }
     },
     "CFB:401874414": {
       "forecast": {
@@ -5096,7 +5114,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
       },
       "first_recorded_at": "2026-12-22T13:33:59.942192+00:00",
-      "result": null
+      "result": {
+        "home_score": 113.0,
+        "away_score": 110.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-27T04:32:39.404494+00:00"
+      }
     },
     "NBA:401910191": {
       "forecast": {
@@ -5113,7 +5137,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
       },
       "first_recorded_at": "2026-12-22T13:33:59.942192+00:00",
-      "result": null
+      "result": {
+        "home_score": 94.0,
+        "away_score": 84.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-27T04:32:39.404497+00:00"
+      }
     },
     "NBA:401910186": {
       "forecast": {
@@ -5221,7 +5251,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
       },
       "first_recorded_at": "2026-12-24T05:00:57.571021+00:00",
-      "result": null
+      "result": {
+        "home_score": 117.0,
+        "away_score": 109.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-27T04:32:39.404503+00:00"
+      }
     },
     "NBA:401910227": {
       "forecast": {
@@ -5289,6 +5325,74 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
       },
       "first_recorded_at": "2026-12-26T04:45:38.843050+00:00",
+      "result": null
+    },
+    "NBA:401910250": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910250",
+        "date": "2027-01-03T03:00Z",
+        "home_team": "Portland Trail Blazers",
+        "away_team": "Boston Celtics",
+        "predicted_winner": "Boston Celtics",
+        "home_win_probability": 0.1385,
+        "away_win_probability": 0.8615,
+        "projected_home_margin": -14.62,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
+      },
+      "first_recorded_at": "2026-12-27T04:32:39.352683+00:00",
+      "result": null
+    },
+    "NBA:401910243": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910243",
+        "date": "2027-01-03T00:00Z",
+        "home_team": "Indiana Pacers",
+        "away_team": "Minnesota Timberwolves",
+        "predicted_winner": "Indiana Pacers",
+        "home_win_probability": 0.7967,
+        "away_win_probability": 0.2033,
+        "projected_home_margin": 10.92,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
+      },
+      "first_recorded_at": "2026-12-27T04:32:39.352683+00:00",
+      "result": null
+    },
+    "NBA:401910242": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910242",
+        "date": "2027-01-02T22:00Z",
+        "home_team": "Denver Nuggets",
+        "away_team": "New York Knicks",
+        "predicted_winner": "Denver Nuggets",
+        "home_win_probability": 0.7814,
+        "away_win_probability": 0.2186,
+        "projected_home_margin": 10.19,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
+      },
+      "first_recorded_at": "2026-12-27T04:32:39.352683+00:00",
+      "result": null
+    },
+    "NBA:401910233": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910233",
+        "date": "2027-01-01T01:00Z",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Miami Heat",
+        "predicted_winner": "Oklahoma City Thunder",
+        "home_win_probability": 0.7643,
+        "away_win_probability": 0.2357,
+        "projected_home_margin": 9.41,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
+      },
+      "first_recorded_at": "2026-12-27T04:32:39.352683+00:00",
       "result": null
     }
   },
