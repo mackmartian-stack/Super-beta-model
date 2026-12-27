@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-27T21:37:45.303012+00:00",
+  "generated_at": "2026-12-27T21:55:45.769832+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -176,31 +176,21 @@
     },
     {
       "sport": "NBA",
-      "player": "Luka Doncic",
-      "team": "Los Angeles Lakers",
-      "stat": "points",
-      "projection": 35.0,
-      "date": "2027-01-03T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "confidence": "uncalibrated"
-    },
-    {
-      "sport": "NBA",
       "player": "Devin Booker",
       "team": "Phoenix Suns",
       "stat": "points",
-      "projection": 33.2,
+      "projection": 33.0,
       "date": "2027-01-03T02:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
     {
       "sport": "NBA",
-      "player": "Jayson Tatum",
-      "team": "Boston Celtics",
+      "player": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
       "stat": "points",
-      "projection": 31.5,
-      "date": "2027-01-03T03:00Z",
+      "projection": 31.0,
+      "date": "2027-01-01T22:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -216,11 +206,11 @@
     },
     {
       "sport": "NBA",
-      "player": "Victor Wembanyama",
-      "team": "San Antonio Spurs",
+      "player": "Jayson Tatum",
+      "team": "Boston Celtics",
       "stat": "points",
-      "projection": 30.25,
-      "date": "2027-01-01T22:00Z",
+      "projection": 30.33,
+      "date": "2027-01-03T03:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
@@ -241,6 +231,16 @@
       "stat": "points",
       "projection": 27.5,
       "date": "2027-01-02T22:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "confidence": "uncalibrated"
+    },
+    {
+      "sport": "NBA",
+      "player": "Desmond Bane",
+      "team": "Orlando Magic",
+      "stat": "points",
+      "projection": 27.25,
+      "date": "2027-01-02T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },

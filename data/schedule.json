@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T12:43:16.411708+00:00",
+  "collected_at": "2026-12-27T21:54:15.607690+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4768,7 +4768,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "Atlanta Falcons",
       "away_team": "Tampa Bay Buccaneers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4777,7 +4777,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "Miami Dolphins",
       "away_team": "Los Angeles Chargers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4786,7 +4786,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "New Orleans Saints",
       "away_team": "Arizona Cardinals",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4795,7 +4795,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "New York Jets",
       "away_team": "New England Patriots",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4804,7 +4804,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "Pittsburgh Steelers",
       "away_team": "Carolina Panthers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4813,7 +4813,7 @@
       "date": "2026-12-27T18:00Z",
       "home_team": "Baltimore Ravens",
       "away_team": "Cleveland Browns",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4822,7 +4822,7 @@
       "date": "2026-12-27T20:30Z",
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_HALFTIME",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4831,7 +4831,7 @@
       "date": "2026-12-27T21:05Z",
       "home_team": "Las Vegas Raiders",
       "away_team": "Tennessee Titans",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {
@@ -4840,7 +4840,7 @@
       "date": "2026-12-27T21:25Z",
       "home_team": "Kansas City Chiefs",
       "away_team": "San Francisco 49ers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:43:16.411708+00:00",
+  "generated_at": "2026-12-27T21:54:15.607690+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5819,6 +5819,72 @@
       "away_score": 122.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873146",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_score": 9.0,
+      "away_score": 26.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873150",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "Miami Dolphins",
+      "away_team": "Los Angeles Chargers",
+      "home_score": 20.0,
+      "away_score": 22.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873148",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "New Orleans Saints",
+      "away_team": "Arizona Cardinals",
+      "home_score": 41.0,
+      "away_score": 16.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873151",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "New York Jets",
+      "away_team": "New England Patriots",
+      "home_score": 34.0,
+      "away_score": 0.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873144",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Carolina Panthers",
+      "home_score": 6.0,
+      "away_score": 16.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
+    },
+    {
+      "sport": "NFL",
+      "game_id": "401873149",
+      "date": "2026-12-27T18:00Z",
+      "home_team": "Baltimore Ravens",
+      "away_team": "Cleveland Browns",
+      "home_score": 23.0,
+      "away_score": 20.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=500"
     }
   ]
 }
