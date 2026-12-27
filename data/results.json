@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:31:17.698892+00:00",
+  "generated_at": "2026-12-27T12:43:16.411708+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5808,6 +5808,17 @@
       "away_score": 17.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910194",
+      "date": "2026-12-27T03:30Z",
+      "home_team": "LA Clippers",
+      "away_team": "Memphis Grizzlies",
+      "home_score": 100.0,
+      "away_score": 122.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=500"
     }
   ]
 }
