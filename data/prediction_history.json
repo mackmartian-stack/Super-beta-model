@@ -4960,7 +4960,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227&limit=500"
       },
       "first_recorded_at": "2026-12-21T04:09:07.818655+00:00",
-      "result": null
+      "result": {
+        "home_score": 113.0,
+        "away_score": 92.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-28T04:57:53.815715+00:00"
+      }
     },
     "CFB:401874419": {
       "forecast": {
@@ -5069,7 +5075,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227&limit=500"
       },
       "first_recorded_at": "2026-12-22T00:06:31.076057+00:00",
-      "result": null
+      "result": {
+        "home_score": 110.0,
+        "away_score": 98.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-28T04:57:53.815727+00:00"
+      }
     },
     "NBA:401910208": {
       "forecast": {
@@ -5405,6 +5417,91 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
       },
       "first_recorded_at": "2026-12-27T04:32:39.352683+00:00",
+      "result": null
+    },
+    "CFB:401874342": {
+      "forecast": {
+        "sport": "CFB",
+        "game_id": "401874342",
+        "date": "2027-01-01T21:00Z",
+        "home_team": "Georgia Bulldogs",
+        "away_team": "BYU Cougars",
+        "predicted_winner": "Georgia Bulldogs",
+        "home_win_probability": 0.9151,
+        "away_win_probability": 0.0849,
+        "projected_home_margin": 19.02,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270101&limit=500&groups=80"
+      },
+      "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
+      "result": null
+    },
+    "NBA:401910258": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910258",
+        "date": "2027-01-04T01:00Z",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Sacramento Kings",
+        "predicted_winner": "Oklahoma City Thunder",
+        "home_win_probability": 0.8496,
+        "away_win_probability": 0.1504,
+        "projected_home_margin": 13.85,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270103&limit=500"
+      },
+      "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
+      "result": null
+    },
+    "NBA:401910252": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910252",
+        "date": "2027-01-03T22:30Z",
+        "home_team": "Milwaukee Bucks",
+        "away_team": "Charlotte Hornets",
+        "predicted_winner": "Charlotte Hornets",
+        "home_win_probability": 0.1514,
+        "away_win_probability": 0.8486,
+        "projected_home_margin": -13.79,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270103&limit=500"
+      },
+      "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
+      "result": null
+    },
+    "CFB:401874429": {
+      "forecast": {
+        "sport": "CFB",
+        "game_id": "401874429",
+        "date": "2026-12-31T17:00Z",
+        "home_team": "Nebraska Cornhuskers",
+        "away_team": "Florida Gators",
+        "predicted_winner": "Nebraska Cornhuskers",
+        "home_win_probability": 0.8184,
+        "away_win_probability": 0.1816,
+        "projected_home_margin": 12.05,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&limit=500&groups=80"
+      },
+      "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
+      "result": null
+    },
+    "NBA:401910210": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910210",
+        "date": "2026-12-29T03:30Z",
+        "home_team": "Denver Nuggets",
+        "away_team": "Minnesota Timberwolves",
+        "predicted_winner": "Denver Nuggets",
+        "home_win_probability": 0.8145,
+        "away_win_probability": 0.1855,
+        "projected_home_margin": 11.84,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=500"
+      },
+      "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
       "result": null
     }
   },
