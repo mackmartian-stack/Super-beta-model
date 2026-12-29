@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T01:30:43.005602+00:00",
+  "collected_at": "2026-12-29T14:37:19.225280+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -5227,7 +5227,7 @@
       "date": "2026-12-28T22:00Z",
       "home_team": "Arizona Wildcats",
       "away_team": "Duke Blue Devils",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261228&limit=500&groups=80"
     },
     {
@@ -5236,7 +5236,7 @@
       "date": "2026-12-29T00:30Z",
       "home_team": "Toronto Raptors",
       "away_team": "New Orleans Pelicans",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=500"
     },
     {
@@ -5245,7 +5245,7 @@
       "date": "2026-12-29T01:00Z",
       "home_team": "Boston Celtics",
       "away_team": "Cleveland Cavaliers",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=500"
     },
     {
@@ -5254,7 +5254,7 @@
       "date": "2026-12-29T01:15Z",
       "home_team": "Detroit Lions",
       "away_team": "New York Giants",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261228&limit=500"
     },
     {
@@ -5263,7 +5263,7 @@
       "date": "2026-12-29T02:00Z",
       "home_team": "Phoenix Suns",
       "away_team": "Golden State Warriors",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=500"
     },
     {
@@ -5272,7 +5272,7 @@
       "date": "2026-12-29T03:30Z",
       "home_team": "Denver Nuggets",
       "away_team": "Minnesota Timberwolves",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=500"
     },
     {
