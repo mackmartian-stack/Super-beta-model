@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T14:37:19.225280+00:00",
+  "collected_at": "2026-12-29T23:08:33.668680+00:00",
   "games": [
     {
       "sport": "NFL",
@@ -5281,7 +5281,7 @@
       "date": "2026-12-29T19:00Z",
       "home_team": "South Carolina Gamecocks",
       "away_team": "East Carolina Pirates",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261229&limit=500&groups=80"
     },
     {
@@ -5290,7 +5290,7 @@
       "date": "2026-12-29T22:30Z",
       "home_team": "Clemson Tigers",
       "away_team": "Oklahoma State Cowboys",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261229&limit=500&groups=80"
     },
     {

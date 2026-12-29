@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:37:19.225280+00:00",
+  "generated_at": "2026-12-29T23:08:33.668680+00:00",
   "ratings": {
     "NFL": {
       "New Orleans Saints": {
@@ -581,6 +581,18 @@
         "games": 1,
         "avg_scored": 14.0,
         "avg_allowed": 24.0
+      },
+      "South Carolina Gamecocks": {
+        "rating": 105.312,
+        "games": 1,
+        "avg_scored": 35.0,
+        "avg_allowed": 27.0
+      },
+      "East Carolina Pirates": {
+        "rating": 94.688,
+        "games": 1,
+        "avg_scored": 27.0,
+        "avg_allowed": 35.0
       }
     }
   },

@@ -1737,11 +1737,11 @@
       "player": "J.J. McCarthy",
       "team": "New York Giants",
       "stat": "passing_yards",
-      "per_opportunity_rate": 179.75,
+      "per_opportunity_rate": 160.3333,
       "projected_opportunities": 1,
       "date": "2027-01-03T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -1770,38 +1770,14 @@
     },
     {
       "sport": "NFL",
-      "player": "Devin Singletary",
-      "team": "New York Giants",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 14.6667,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T18:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "J.J. McCarthy",
-      "team": "New York Giants",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 15.0,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T18:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
       "player": "Isaiah Likely",
       "team": "New York Giants",
       "stat": "receiving_yards",
-      "per_opportunity_rate": 59.75,
+      "per_opportunity_rate": 60.6667,
       "projected_opportunities": 1,
       "date": "2027-01-03T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -1809,11 +1785,11 @@
       "player": "Malik Nabers",
       "team": "New York Giants",
       "stat": "receiving_yards",
-      "per_opportunity_rate": 55.25,
+      "per_opportunity_rate": 64.6667,
       "projected_opportunities": 1,
       "date": "2027-01-03T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
+      "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
@@ -1833,19 +1809,7 @@
       "player": "Malachi Fields",
       "team": "New York Giants",
       "stat": "receiving_yards",
-      "per_opportunity_rate": 9.5,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T18:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 4,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Cam Skattebo",
-      "team": "New York Giants",
-      "stat": "receiving_yards",
-      "per_opportunity_rate": 6.3333,
+      "per_opportunity_rate": 4.6667,
       "projected_opportunities": 1,
       "date": "2027-01-03T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -1854,10 +1818,10 @@
     },
     {
       "sport": "NFL",
-      "player": "Xavier Gipson",
+      "player": "Cam Skattebo",
       "team": "New York Giants",
       "stat": "receiving_yards",
-      "per_opportunity_rate": 9.3333,
+      "per_opportunity_rate": 6.3333,
       "projected_opportunities": 1,
       "date": "2027-01-03T18:00Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -3792,90 +3756,6 @@
       "per_opportunity_rate": 0.3333,
       "projected_opportunities": 1,
       "date": "2027-01-05T02:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Brock Purdy",
-      "team": "San Francisco 49ers",
-      "stat": "passing_yards",
-      "per_opportunity_rate": 243.6667,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Christian McCaffrey",
-      "team": "San Francisco 49ers",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 61.3333,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Kaelon Black",
-      "team": "San Francisco 49ers",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 29.6667,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Brock Purdy",
-      "team": "San Francisco 49ers",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 14.0,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Keenan Allen",
-      "team": "San Francisco 49ers",
-      "stat": "receiving_yards",
-      "per_opportunity_rate": 69.0,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "George Kittle",
-      "team": "San Francisco 49ers",
-      "stat": "receiving_yards",
-      "per_opportunity_rate": 35.0,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
-      "sport": "NFL",
-      "player": "Christian McCaffrey",
-      "team": "San Francisco 49ers",
-      "stat": "receiving_yards",
-      "per_opportunity_rate": 35.6667,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T21:25Z",
       "source": "ESPN public game boxscores (unofficial)",
       "sample_games": 3,
       "method": "mean of available recent appearances; no minutes/injury adjustment"
@@ -15905,18 +15785,6 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     },
     {
-      "sport": "NFL",
-      "player": "Jameis Winston",
-      "team": "New York Giants",
-      "stat": "rushing_yards",
-      "per_opportunity_rate": 2.0,
-      "projected_opportunities": 1,
-      "date": "2027-01-03T18:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "sample_games": 3,
-      "method": "mean of available recent appearances; no minutes/injury adjustment"
-    },
-    {
       "sport": "NBA",
       "player": "Isaiah Hartenstein",
       "team": "Oklahoma City Thunder",
@@ -16253,7 +16121,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2026-12-29T14:37:19.225280+00:00",
+  "generated_at": "2026-12-29T23:08:33.668680+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",
