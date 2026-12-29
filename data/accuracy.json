@@ -1,5 +1,5 @@
 {
-  "recorded_forecasts": 244,
+  "recorded_forecasts": 246,
   "settled_games": 226,
   "winner_accuracy": 0.7345,
   "note": "Accuracy on tracked games only; not out-of-sample calibration or betting ROI."
