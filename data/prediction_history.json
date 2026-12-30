@@ -5213,7 +5213,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
       },
       "first_recorded_at": "2026-12-23T04:56:26.392638+00:00",
-      "result": null
+      "result": {
+        "home_score": 120.0,
+        "away_score": 118.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-30T05:06:35.940854+00:00"
+      }
     },
     "NBA:401910216": {
       "forecast": {
@@ -5230,7 +5236,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
       },
       "first_recorded_at": "2026-12-23T04:56:26.392638+00:00",
-      "result": null
+      "result": {
+        "home_score": 116.0,
+        "away_score": 104.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-30T05:06:35.940865+00:00"
+      }
     },
     "NBA:401910194": {
       "forecast": {
@@ -5327,7 +5339,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
       },
       "first_recorded_at": "2026-12-25T22:31:11.496053+00:00",
-      "result": null
+      "result": {
+        "home_score": 115.0,
+        "away_score": 99.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-30T05:06:35.940862+00:00"
+      }
     },
     "NBA:401910228": {
       "forecast": {
@@ -5571,6 +5589,91 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270104&limit=500"
       },
       "first_recorded_at": "2026-12-29T14:38:46.553994+00:00",
+      "result": null
+    },
+    "NBA:401910270": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910270",
+        "date": "2027-01-06T01:00Z",
+        "home_team": "Chicago Bulls",
+        "away_team": "Milwaukee Bucks",
+        "predicted_winner": "Chicago Bulls",
+        "home_win_probability": 0.8611,
+        "away_win_probability": 0.1389,
+        "projected_home_margin": 14.6,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
+      "result": null
+    },
+    "NBA:401910267": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910267",
+        "date": "2027-01-06T00:00Z",
+        "home_team": "Orlando Magic",
+        "away_team": "LA Clippers",
+        "predicted_winner": "Orlando Magic",
+        "home_win_probability": 0.827,
+        "away_win_probability": 0.173,
+        "projected_home_margin": 12.52,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
+      "result": null
+    },
+    "NBA:401910261": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910261",
+        "date": "2027-01-05T01:00Z",
+        "home_team": "New Orleans Pelicans",
+        "away_team": "Dallas Mavericks",
+        "predicted_winner": "Dallas Mavericks",
+        "home_win_probability": 0.1944,
+        "away_win_probability": 0.8056,
+        "projected_home_margin": -11.37,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270104&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
+      "result": null
+    },
+    "NBA:401910235": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910235",
+        "date": "2027-01-01T22:00Z",
+        "home_team": "Washington Wizards",
+        "away_team": "San Antonio Spurs",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.1963,
+        "away_win_probability": 0.8037,
+        "projected_home_margin": -11.28,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
+      "result": null
+    },
+    "NBA:401910265": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910265",
+        "date": "2027-01-06T00:00Z",
+        "home_team": "Charlotte Hornets",
+        "away_team": "Atlanta Hawks",
+        "predicted_winner": "Charlotte Hornets",
+        "home_win_probability": 0.8008,
+        "away_win_probability": 0.1992,
+        "projected_home_margin": 11.13,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
       "result": null
     }
   },
