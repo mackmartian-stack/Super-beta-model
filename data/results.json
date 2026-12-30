@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:05:09.494915+00:00",
+  "generated_at": "2026-12-30T13:43:37.418542+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5355,6 +5355,50 @@
       "away_team": "Milwaukee Bucks",
       "home_score": 116.0,
       "away_score": 104.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874426",
+      "date": "2026-12-30T02:00Z",
+      "home_team": "Oregon Ducks",
+      "away_team": "Houston Cougars",
+      "home_score": 38.0,
+      "away_score": 16.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261229&limit=500&groups=80"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910217",
+      "date": "2026-12-30T03:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Brooklyn Nets",
+      "home_score": 132.0,
+      "away_score": 118.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910218",
+      "date": "2026-12-30T03:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Philadelphia 76ers",
+      "home_score": 85.0,
+      "away_score": 128.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910219",
+      "date": "2026-12-30T03:30Z",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Houston Rockets",
+      "home_score": 131.0,
+      "away_score": 113.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
     }

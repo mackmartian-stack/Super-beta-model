@@ -5675,6 +5675,23 @@
       },
       "first_recorded_at": "2026-12-30T05:06:35.899284+00:00",
       "result": null
+    },
+    "NBA:401910249": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910249",
+        "date": "2027-01-03T02:00Z",
+        "home_team": "Phoenix Suns",
+        "away_team": "Sacramento Kings",
+        "predicted_winner": "Phoenix Suns",
+        "home_win_probability": 0.8266,
+        "away_win_probability": 0.1734,
+        "projected_home_margin": 12.49,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
+      },
+      "first_recorded_at": "2026-12-30T13:44:55.106654+00:00",
+      "result": null
     }
   },
   "players": {},

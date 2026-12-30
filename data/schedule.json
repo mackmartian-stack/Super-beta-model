@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T05:05:09.494915+00:00",
+  "collected_at": "2026-12-30T13:43:37.418542+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4390,7 +4390,7 @@
       "date": "2026-12-30T02:00Z",
       "home_team": "Oregon Ducks",
       "away_team": "Houston Cougars",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261229&limit=500&groups=80"
     },
     {
@@ -4399,7 +4399,7 @@
       "date": "2026-12-30T03:00Z",
       "home_team": "Portland Trail Blazers",
       "away_team": "Brooklyn Nets",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
     },
     {
@@ -4408,7 +4408,7 @@
       "date": "2026-12-30T03:00Z",
       "home_team": "Sacramento Kings",
       "away_team": "Philadelphia 76ers",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
     },
     {
@@ -4417,7 +4417,7 @@
       "date": "2026-12-30T03:30Z",
       "home_team": "Los Angeles Lakers",
       "away_team": "Houston Rockets",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
     },
     {
