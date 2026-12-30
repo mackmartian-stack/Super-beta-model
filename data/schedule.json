@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T13:43:37.418542+00:00",
+  "collected_at": "2026-12-30T23:18:02.295556+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -4426,7 +4426,7 @@
       "date": "2026-12-30T16:30Z",
       "home_team": "Auburn Tigers",
       "away_team": "Louisville Cardinals",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230&limit=500&groups=80"
     },
     {
@@ -4435,7 +4435,7 @@
       "date": "2026-12-30T20:00Z",
       "home_team": "Kentucky Wildcats",
       "away_team": "Penn State Nittany Lions",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230&limit=500&groups=80"
     },
     {

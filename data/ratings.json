@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:43:37.418542+00:00",
+  "generated_at": "2026-12-30T23:18:02.295556+00:00",
   "ratings": {
     "NFL": {
       "Philadelphia Eagles": {
@@ -593,6 +593,18 @@
         "games": 1,
         "avg_scored": 16.0,
         "avg_allowed": 38.0
+      },
+      "Auburn Tigers": {
+        "rating": 129.216,
+        "games": 1,
+        "avg_scored": 61.0,
+        "avg_allowed": 17.0
+      },
+      "Louisville Cardinals": {
+        "rating": 70.784,
+        "games": 1,
+        "avg_scored": 17.0,
+        "avg_allowed": 61.0
       }
     }
   },

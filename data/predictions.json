@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-30T23:00:37.493070+00:00",
+  "generated_at": "2026-12-30T23:19:09.643973+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -229,7 +229,7 @@
       "player": "Alperen Sengun",
       "team": "Houston Rockets",
       "stat": "points",
-      "projection": 28.4,
+      "projection": 29.25,
       "date": "2027-01-06T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"

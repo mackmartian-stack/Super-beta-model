@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:43:37.418542+00:00",
+  "generated_at": "2026-12-30T23:18:02.295556+00:00",
   "games": [
     {
       "sport": "NBA",
@@ -5401,6 +5401,17 @@
       "away_score": 113.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=500"
+    },
+    {
+      "sport": "CFB",
+      "game_id": "401874427",
+      "date": "2026-12-30T16:30Z",
+      "home_team": "Auburn Tigers",
+      "away_team": "Louisville Cardinals",
+      "home_score": 61.0,
+      "away_score": 17.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230&limit=500&groups=80"
     }
   ]
 }
