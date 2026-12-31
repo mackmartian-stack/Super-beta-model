@@ -5328,7 +5328,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
       },
       "first_recorded_at": "2026-12-24T22:32:53.119427+00:00",
-      "result": null
+      "result": {
+        "home_score": 128.0,
+        "away_score": 111.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-31T23:12:37.872273+00:00"
+      }
     },
     "NBA:401910214": {
       "forecast": {
@@ -5368,7 +5374,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
       },
       "first_recorded_at": "2026-12-25T22:31:11.496053+00:00",
-      "result": null
+      "result": {
+        "home_score": 135.0,
+        "away_score": 123.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-31T23:12:37.872276+00:00"
+      }
     },
     "NBA:401910240": {
       "forecast": {
@@ -5521,7 +5533,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&limit=500&groups=80"
       },
       "first_recorded_at": "2026-12-28T04:57:53.781147+00:00",
-      "result": null
+      "result": {
+        "home_score": 22.0,
+        "away_score": 18.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-31T23:12:37.872264+00:00"
+      }
     },
     "NBA:401910210": {
       "forecast": {
@@ -5714,6 +5732,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
       },
       "first_recorded_at": "2026-12-31T05:10:53.757725+00:00",
+      "result": null
+    },
+    "NBA:401910277": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910277",
+        "date": "2027-01-07T01:00Z",
+        "home_team": "San Antonio Spurs",
+        "away_team": "Indiana Pacers",
+        "predicted_winner": "San Antonio Spurs",
+        "home_win_probability": 0.8552,
+        "away_win_probability": 0.1448,
+        "projected_home_margin": 14.21,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270106&limit=500"
+      },
+      "first_recorded_at": "2026-12-31T23:12:37.835389+00:00",
       "result": null
     }
   },
