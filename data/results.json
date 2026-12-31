@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:09:46.786415+00:00",
+  "generated_at": "2026-12-31T13:56:24.030100+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -5410,6 +5410,17 @@
       "away_team": "New York Knicks",
       "home_score": 111.0,
       "away_score": 115.0,
+      "status": "STATUS_FINAL",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910225",
+      "date": "2026-12-31T03:00Z",
+      "home_team": "Golden State Warriors",
+      "away_team": "Houston Rockets",
+      "home_score": 106.0,
+      "away_score": 105.0,
       "status": "STATUS_FINAL",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=500"
     }

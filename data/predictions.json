@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2026-12-31T13:34:19.865717+00:00",
+  "generated_at": "2026-12-31T13:57:26.711786+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -13,9 +13,9 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Sacramento Kings",
       "predicted_winner": "Oklahoma City Thunder",
-      "home_win_probability": 0.9118,
-      "away_win_probability": 0.0882,
-      "projected_home_margin": 18.69,
+      "home_win_probability": 0.9117,
+      "away_win_probability": 0.0883,
+      "projected_home_margin": 18.67,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270103&limit=500"
     },
@@ -39,9 +39,9 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Miami Heat",
       "predicted_winner": "Oklahoma City Thunder",
-      "home_win_probability": 0.8528,
-      "away_win_probability": 0.1472,
-      "projected_home_margin": 14.05,
+      "home_win_probability": 0.8525,
+      "away_win_probability": 0.1475,
+      "projected_home_margin": 14.03,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500"
     },
@@ -65,8 +65,8 @@
       "home_team": "Phoenix Suns",
       "away_team": "Sacramento Kings",
       "predicted_winner": "Phoenix Suns",
-      "home_win_probability": 0.8432,
-      "away_win_probability": 0.1568,
+      "home_win_probability": 0.8433,
+      "away_win_probability": 0.1567,
       "projected_home_margin": 13.46,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
@@ -78,8 +78,8 @@
       "home_team": "Chicago Bulls",
       "away_team": "Milwaukee Bucks",
       "predicted_winner": "Chicago Bulls",
-      "home_win_probability": 0.8376,
-      "away_win_probability": 0.1624,
+      "home_win_probability": 0.8377,
+      "away_win_probability": 0.1623,
       "projected_home_margin": 13.13,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
@@ -91,9 +91,9 @@
       "home_team": "New Orleans Pelicans",
       "away_team": "Dallas Mavericks",
       "predicted_winner": "Dallas Mavericks",
-      "home_win_probability": 0.1672,
-      "away_win_probability": 0.8328,
-      "projected_home_margin": -12.84,
+      "home_win_probability": 0.1671,
+      "away_win_probability": 0.8329,
+      "projected_home_margin": -12.85,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270104&limit=500"
     },
@@ -158,7 +158,7 @@
       "predicted_winner": "Charlotte Hornets",
       "home_win_probability": 0.8029,
       "away_win_probability": 0.1971,
-      "projected_home_margin": 11.24,
+      "projected_home_margin": 11.23,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
     }
@@ -216,16 +216,6 @@
     },
     {
       "sport": "NBA",
-      "player": "Alperen Sengun",
-      "team": "Houston Rockets",
-      "stat": "points",
-      "projection": 29.25,
-      "date": "2027-01-06T01:00Z",
-      "source": "ESPN public game boxscores (unofficial)",
-      "confidence": "uncalibrated"
-    },
-    {
-      "sport": "NBA",
       "player": "Jamal Murray",
       "team": "Denver Nuggets",
       "stat": "points",
@@ -261,6 +251,16 @@
       "stat": "points",
       "projection": 27.25,
       "date": "2027-01-07T03:00Z",
+      "source": "ESPN public game boxscores (unofficial)",
+      "confidence": "uncalibrated"
+    },
+    {
+      "sport": "NBA",
+      "player": "Alperen Sengun",
+      "team": "Houston Rockets",
+      "stat": "points",
+      "projection": 26.8,
+      "date": "2027-01-06T01:00Z",
       "source": "ESPN public game boxscores (unofficial)",
       "confidence": "uncalibrated"
     },
