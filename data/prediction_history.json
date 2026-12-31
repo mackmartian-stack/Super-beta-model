@@ -5282,7 +5282,13 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=500"
       },
       "first_recorded_at": "2026-12-24T05:00:57.571021+00:00",
-      "result": null
+      "result": {
+        "home_score": 123.0,
+        "away_score": 117.0,
+        "correct_winner": true,
+        "actual_home_win": true,
+        "settled_at": "2026-12-31T05:10:53.794799+00:00"
+      }
     },
     "NBA:401910193": {
       "forecast": {
@@ -5691,6 +5697,23 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102&limit=500"
       },
       "first_recorded_at": "2026-12-30T13:44:55.106654+00:00",
+      "result": null
+    },
+    "NBA:401910273": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910273",
+        "date": "2027-01-06T03:00Z",
+        "home_team": "Sacramento Kings",
+        "away_team": "Detroit Pistons",
+        "predicted_winner": "Detroit Pistons",
+        "home_win_probability": 0.1918,
+        "away_win_probability": 0.8082,
+        "projected_home_margin": -11.51,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270105&limit=500"
+      },
+      "first_recorded_at": "2026-12-31T05:10:53.757725+00:00",
       "result": null
     }
   },
