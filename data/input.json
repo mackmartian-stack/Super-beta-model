@@ -17659,7 +17659,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2027-01-01T05:33:38.171741+00:00",
+  "generated_at": "2027-01-01T14:33:58.118910+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",
