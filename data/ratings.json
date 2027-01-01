@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:33:58.118910+00:00",
+  "generated_at": "2027-01-01T23:16:49.234891+00:00",
   "ratings": {
     "NFL": {
       "Los Angeles Rams": {
@@ -689,6 +689,18 @@
         "games": 1,
         "avg_scored": 28.0,
         "avg_allowed": 31.0
+      },
+      "Notre Dame Fighting Irish": {
+        "rating": 108.632,
+        "games": 1,
+        "avg_scored": 34.0,
+        "avg_allowed": 21.0
+      },
+      "Iowa Hawkeyes": {
+        "rating": 91.368,
+        "games": 1,
+        "avg_scored": 21.0,
+        "avg_allowed": 34.0
       }
     }
   },

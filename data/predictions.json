@@ -1,7 +1,7 @@
 {
   "model": "Super Beta Model 2.0",
   "status": "predictions_available",
-  "generated_at": "2027-01-01T22:57:24.219973+00:00",
+  "generated_at": "2027-01-01T23:17:57.706639+00:00",
   "experimental": true,
   "calibrated": false,
   "note": "No proven betting edge. Inputs must be verified and dated.",
@@ -57,19 +57,6 @@
       "projected_home_margin": 14.15,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270106&limit=500"
-    },
-    {
-      "sport": "NBA",
-      "game_id": "401910235",
-      "date": "2027-01-01T22:00Z",
-      "home_team": "Washington Wizards",
-      "away_team": "San Antonio Spurs",
-      "predicted_winner": "San Antonio Spurs",
-      "home_win_probability": 0.1477,
-      "away_win_probability": 0.8523,
-      "projected_home_margin": -14.02,
-      "confidence": "uncalibrated",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500"
     },
     {
       "sport": "NBA",
@@ -159,6 +146,19 @@
       "home_win_probability": 0.1907,
       "away_win_probability": 0.8093,
       "projected_home_margin": -11.57,
+      "confidence": "uncalibrated",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270107&limit=500"
+    },
+    {
+      "sport": "NBA",
+      "game_id": "401910285",
+      "date": "2027-01-08T01:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Portland Trail Blazers",
+      "predicted_winner": "Dallas Mavericks",
+      "home_win_probability": 0.8039,
+      "away_win_probability": 0.1961,
+      "projected_home_margin": 11.28,
       "confidence": "uncalibrated",
       "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270107&limit=500"
     }

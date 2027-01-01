@@ -5773,6 +5773,23 @@
       },
       "first_recorded_at": "2027-01-01T05:34:29.345869+00:00",
       "result": null
+    },
+    "NBA:401910285": {
+      "forecast": {
+        "sport": "NBA",
+        "game_id": "401910285",
+        "date": "2027-01-08T01:00Z",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Portland Trail Blazers",
+        "predicted_winner": "Dallas Mavericks",
+        "home_win_probability": 0.8039,
+        "away_win_probability": 0.1961,
+        "projected_home_margin": 11.28,
+        "confidence": "uncalibrated",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270107&limit=500"
+      },
+      "first_recorded_at": "2027-01-01T23:17:57.706639+00:00",
+      "result": null
     }
   },
   "players": {},
