@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-02T04:58:03.399712+00:00",
+  "collected_at": "2027-01-02T13:04:46.490100+00:00",
   "games": [
     {
       "sport": "CFB",
@@ -4499,7 +4499,7 @@
       "home_team": "Wake Forest Demon Deacons",
       "away_team": "Texas Longhorns",
       "status": "STATUS_SCHEDULED",
-      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270101&limit=500&groups=80"
+      "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20270102&limit=500&groups=80"
     },
     {
       "sport": "CFB",

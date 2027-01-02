@@ -1293,7 +1293,7 @@
       "player": "Svi Mykhailiuk",
       "team": "Utah Jazz",
       "stat": "assists",
-      "per_opportunity_rate": 2.0,
+      "per_opportunity_rate": 2.2,
       "projected_opportunities": 1,
       "date": "2027-01-09T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -1473,7 +1473,7 @@
       "player": "Mo Bamba",
       "team": "Utah Jazz",
       "stat": "rebounds",
-      "per_opportunity_rate": 7.3333,
+      "per_opportunity_rate": 7.0,
       "projected_opportunities": 1,
       "date": "2027-01-09T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -1569,7 +1569,7 @@
       "player": "Isaiah Collier",
       "team": "Utah Jazz",
       "stat": "rebounds",
-      "per_opportunity_rate": 1.0,
+      "per_opportunity_rate": 1.25,
       "projected_opportunities": 1,
       "date": "2027-01-09T00:30Z",
       "source": "ESPN public game boxscores (unofficial)",
@@ -17825,7 +17825,7 @@
       "method": "mean of available recent appearances; no minutes/injury adjustment"
     }
   ],
-  "generated_at": "2027-01-02T04:58:03.399712+00:00",
+  "generated_at": "2027-01-02T13:04:46.490100+00:00",
   "method": "Recent scoring margin plus opponent-strength adjustment; experimental, uncalibrated",
   "warnings": [
     "No verified injuries, lineups, coaching adjustments, or player projections.",
